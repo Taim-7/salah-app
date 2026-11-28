@@ -6,7 +6,7 @@ window.SalahLessons = [
     sections: [
       {
         title: 'How the Prophet ﷺ performed wudu', arTitle: 'صفة وضوء النبي ﷺ',
-        en: `Wudu means washing for prayer. Uthman ibn Affan showed people how he had seen the Prophet ﷺ do it. He washed his hands, rinsed his mouth and nose, washed his face and arms, wiped his head, then washed his feet. Al-Bukhari and Muslim record this account from Humran.
+        en: `Wudu means washing for prayer. Uthman ibn Affan showed people how he had seen the Prophet ﷺ do it. He washed his hands, rinsed his mouth and nose, washed his face and arms, wiped his head, then washed his feet.
 
 1. Intend to do wudu in your heart. You do not need to say the intention out loud.
 2. Say Bismillah, meaning ‘In the name of Allah’.
@@ -16,7 +16,7 @@ window.SalahLessons = [
 6. Wash each arm three times, including the elbow. Start with the right.
 7. Wipe your head once, from front to back and then back to the front. Wipe inside the ears with your index fingers and wipe the outside with your thumbs.
 8. Wash each foot three times, including the ankle. Start with the right and get water between the toes.`,
-        ar: `الوضوء طهارة للصلاة. توضأ عثمان بن عفان رضي الله عنه أمام الناس كما رأى النبي ﷺ يتوضأ. غسل كفيه، ثم تمضمض واستنشق، وغسل وجهه وذراعيه، ومسح رأسه، وغسل قدميه. روى البخاري ومسلم هذا الحديث عن حُمران.
+        ar: `الوضوء طهارة للصلاة. توضأ عثمان بن عفان رضي الله عنه أمام الناس كما رأى النبي ﷺ يتوضأ. غسل كفيه، ثم تمضمض واستنشق، وغسل وجهه وذراعيه، ومسح رأسه، وغسل قدميه.
 
 1. انوِ الوضوء بقلبك، ولا تتلفظ بالنية.
 2. قل: بسم الله.
@@ -62,8 +62,8 @@ Wash each part at least once so the water reaches it all. Washing up to three ti
                 arTitle: 'المالكية والشافعية، ورواية عند الحنابلة',
                 en: 'Saying Bismillah is Sunnah. Wudu is valid if you leave it out, whether deliberately or by forgetting.',
                 ar: 'التسمية سنة، ويصح الوضوء بتركها عمداً أو نسياناً.',
-                refs: [['IslamQA · Saying Bismillah before wudu', 'https://islamqa.info/en/answers/21241', 'الإسلام سؤال وجواب · حكم التسمية قبل الوضوء'],
-                  ['Abdullah al-Sa‘d · The hadiths about Bismillah', 'https://saaid.org/leqa/7.htm', 'عبد الله السعد · أحاديث التسمية على الوضوء']]
+                refs: [['Ibn Qudamah · Al-Mughni on Bismillah', 'https://www.islamweb.net/ar/library/content/15/111/مسألة-التسمية-عند-الوضوء', 'ابن قدامة · المغني، التسمية عند الوضوء'],
+                  ['Ibn ‘Uthaymin · Saying Bismillah before wudu', 'https://old.binothaimeen.net/content/10663', 'ابن عثيمين · حكم التسمية على الوضوء']]
               },
               {
                 title: 'The usual Hanbali ruling', arTitle: 'المشهور عند الحنابلة',
@@ -119,8 +119,8 @@ Many scholars hold that a nosebleed, bleeding from a cut or vomiting leaves wudu
                 arTitle: 'المالكية والشافعية، وقول عند الحنابلة',
                 en: 'Bleeding from a cut or nosebleed and vomiting leave wudu valid, whether the amount is small or large.',
                 ar: 'لا ينقض الوضوءَ دمُ الجرح أو الرعاف ولا القيء، قلّ أو كثر.',
-                refs: [['Dorar · Bleeding and vomiting', 'https://dorar.net/feqhia/412', 'الدرر السنية · حكم الدم والقيء'],
-                  ['Ibn Baz · Renewing wudu after bleeding', 'https://binbaz.org.sa/fatwas/8960/حكم-وضوء-من-خرج-منه-دم', 'ابن باز · حكم وضوء من خرج منه دم']]
+                refs: [['Ibn Qudamah · Al-Mughni on bleeding and vomiting', 'https://www.islamweb.net/ar/library/content/15/195/مسألة-القيء-الفاحش-والدم-والدود-الفاحش-يخرج-من-الجروح-هل-ينقض-الوضوء', 'ابن قدامة · المغني، نقض الوضوء بالدم والقيء'],
+                  ['Ibn Taymiyyah · Selected rulings on purification', 'https://ar.wikisource.org/wiki/الاختيارات_الفقهية_لشيخ_الإسلام_ابن_تيمية/كتاب_الطهارة', 'ابن تيمية · الاختيارات الفقهية، كتاب الطهارة']]
               },
               {
                 title: 'The usual Hanbali ruling', arTitle: 'المشهور عند الحنابلة',
@@ -128,6 +128,12 @@ Many scholars hold that a nosebleed, bleeding from a cut or vomiting leaves wudu
                 ar: 'ينقض الوضوء الدم أو القيء الكثير، ولا ينقضه القليل.',
                 refs: [['Ibn Qudamah · Al-Mughni on bleeding and vomiting', 'https://www.islamweb.net/ar/library/content/15/195/مسألة-القيء-الفاحش-والدم-والدود-الفاحش-يخرج-من-الجروح-هل-ينقض-الوضوء', 'ابن قدامة · المغني، نقض الوضوء بالدم والقيء'],
                   ['IslamQA · Does vomiting break wudu?', 'https://islamqa.info/en/answers/44633', 'الإسلام سؤال وجواب · هل القيء ينقض الوضوء؟']]
+              },
+              {
+                title: 'Renew wudu after heavy bleeding as a precaution', arTitle: 'تجديد الوضوء عند كثرة الدم احتياطاً',
+                en: 'Ibn Baz advised renewing wudu after heavy bleeding because scholars differ on it. He treated this as a precaution, since he found no sound hadith requiring a new wudu for bleeding.',
+                ar: 'نصح ابن باز بتجديد الوضوء عند كثرة الدم احتياطاً للخلاف، وذكر أنه لا يوجد حديث صحيح يدل على أن الدم ينقض الوضوء.',
+                refs: [['Ibn Baz · Renewing wudu after bleeding', 'https://binbaz.org.sa/fatwas/8960/حكم-وضوء-من-خرج-منه-دم', 'ابن باز · حكم وضوء من خرج منه دم']]
               }
             ]
           },
@@ -142,9 +148,9 @@ Many scholars hold that a nosebleed, bleeding from a cut or vomiting leaves wudu
                   ['Muhammad ibn Shams al-Din · The two reports on touching', 'https://mshmsdin.com/archives/7876', 'محمد بن شمس الدين · بحث الوضوء من مس الفرج']]
               },
               {
-                title: 'Ibn ‘Uthaymin’s view', arTitle: 'قول ابن عثيمين',
-                en: 'An ordinary touch leaves wudu valid, though repeating it is recommended. He inclined to requiring wudu if the touch was with desire.',
-                ar: 'مجرد المس لا ينقض الوضوء، ويستحب الوضوء منه. ومال إلى وجوبه إذا كان المس بشهوة.',
+                title: 'An ordinary touch leaves wudu valid', arTitle: 'مجرد المس لا ينقض الوضوء',
+                en: 'Ibn ‘Uthaymin recommended repeating wudu after an ordinary touch and inclined to requiring it if the touch was with desire.',
+                ar: 'استحب ابن عثيمين الوضوء من مجرد المس، ومال إلى وجوبه إذا كان المس بشهوة.',
                 refs: [['Abu Dawud 182 · The report of Talq', 'https://sunnah.com/abudawud:182', 'أبو داود ١٨٢ · حديث طلق'],
                   ['IslamQA · Ibn ‘Uthaymin’s explanation', 'https://islamqa.info/ar/answers/220902', 'الإسلام سؤال وجواب · ترجيح ابن عثيمين']]
               }
@@ -157,13 +163,14 @@ Many scholars hold that a nosebleed, bleeding from a cut or vomiting leaves wudu
                 title: 'Hanbali school', arTitle: 'الحنابلة',
                 en: 'Eating camel meat calls for a new wudu, as the Prophet ﷺ instructed in the report from Jabir ibn Samurah.',
                 ar: 'أكل لحم الإبل ينقض الوضوء، لحديث جابر بن سمرة الذي أمر فيه النبي ﷺ بالوضوء منه.',
-                refs: [['Muslim 360a', 'https://sunnah.com/muslim:360a'], ['Dorar · Camel meat and wudu', 'https://dorar.net/feqhia/446', 'الدرر السنية · أكل لحم الإبل']]
+                refs: [['Muslim 360a', 'https://sunnah.com/muslim:360a'],
+                  ['Ibn Qudamah · Al-Mughni on camel meat', 'https://www.islamweb.net/ar/library/content/15/197/مسألة-أكل-لحم-الإبل-ينقض-الوضوء', 'ابن قدامة · المغني، الوضوء من لحم الإبل']]
               },
               {
                 title: 'Maliki and Shafi‘i schools', arTitle: 'المالكية والشافعية',
                 en: 'Eating camel meat leaves wudu valid. Scholars who take this view cite the report about the Prophet’s ﷺ last practice of leaving wudu after eating food cooked over a fire.',
                 ar: 'أكل لحم الإبل لا ينقض الوضوء. واستدل من أخذ بهذا القول بحديث أن آخر الأمرين ترك الوضوء مما مست النار.',
-                refs: [['Dorar · Camel meat and wudu', 'https://dorar.net/feqhia/446', 'الدرر السنية · أكل لحم الإبل'],
+                refs: [['Ibn Qudamah · Al-Mughni on camel meat', 'https://www.islamweb.net/ar/library/content/15/197/مسألة-أكل-لحم-الإبل-ينقض-الوضوء', 'ابن قدامة · المغني، الوضوء من لحم الإبل'],
                   ['Abu Dawud 192', 'https://sunnah.com/abudawud:192']]
               }
             ]
@@ -177,8 +184,8 @@ Many scholars hold that a nosebleed, bleeding from a cut or vomiting leaves wudu
     sections: [
       {
         title: 'The guiding rule', arTitle: 'القاعدة الجامعة',
-        en: `The Prophet ﷺ said, ‘Pray as you have seen me pray.’ Al-Bukhari records this. In another hadith, the Prophet ﷺ taught a man how to pray properly. Among other things, he taught him to pause in each position until his body was still.`,
-        ar: `قال النبي ﷺ: «صلوا كما رأيتموني أصلي». رواه البخاري. وفي حديث آخر علّم النبي ﷺ رجلاً كيف يصلي، ومن ذلك أن يطمئن في كل ركن حتى يستقر جسمه.`,
+        en: `The Prophet ﷺ said, ‘Pray as you have seen me pray.’ When he taught a man how to pray, he told him to pause in each position until his body was still.`,
+        ar: `قال النبي ﷺ: «صلوا كما رأيتموني أصلي». ولما علّم رجلاً كيف يصلي، أمره أن يطمئن في كل ركن حتى يستقر جسمه.`,
         refs: [['Al-Bukhari 631', 'https://sunnah.com/bukhari:631'], ['Al-Bukhari 757', 'https://sunnah.com/bukhari:757']]
       },
       {
@@ -187,7 +194,7 @@ Many scholars hold that a nosebleed, bleeding from a cut or vomiting leaves wudu
 
 1. Face the Qibla and intend the prayer in your heart.
 2. Begin by saying ‘Allahu akbar’ while standing if you are able. Raise your hands to the level of your shoulders or ears.
-3. Place your right hand over your left while standing. Resting them on your chest is one way scholars teach this. Look towards where your forehead will rest.
+3. Place your right hand over your left while standing. One way is to rest them on your chest. Look towards the place of prostration.
 4. Say an opening du‘a quietly. The Remembrance lesson gives examples.
 5. Seek refuge with Allah, say Bismillah and recite Al-Fatihah. In the first two rak’ahs, follow it with a surah or any other part of the Qur’an you know.
 6. Say ‘Allahu akbar’, raise your hands and bow. Keep your back level and place your palms on your knees. Say ‘Subhana rabbiyal-‘azim’, meaning ‘Glory be to my Lord, the Magnificent’. Saying it three times is recommended.
@@ -202,7 +209,7 @@ Many scholars hold that a nosebleed, bleeding from a cut or vomiting leaves wudu
 
 1. استقبل القبلة وانوِ الصلاة بقلبك.
 2. قل «الله أكبر» لبدء الصلاة وأنت قائم إن استطعت، وارفع يديك حذو منكبيك أو أذنيك.
-3. ضع اليمنى على اليسرى في القيام. ومن الصفات التي يذكرها العلماء وضعهما على الصدر. وانظر إلى موضع سجودك.
+3. ضع اليمنى على اليسرى في القيام. ومن صفات ذلك وضعهما على الصدر. وانظر إلى موضع سجودك.
 4. قل دعاء الاستفتاح سراً، وانظر أمثلته في درس الأذكار.
 5. تعوّذ بالله، وقل بسم الله، واقرأ الفاتحة. اقرأ بعدها في الركعتين الأوليين سورةً أو ما تيسّر من القرآن.
 6. كبّر وارفع يديك ثم اركع، وسوِّ ظهرك وضع كفيك على ركبتيك. قل «سبحان ربي العظيم». ويستحب تكرارها ثلاثاً.
@@ -214,7 +221,7 @@ Many scholars hold that a nosebleed, bleeding from a cut or vomiting leaves wudu
 12. في الجلسة الأخيرة قل التشهد وصلِّ على النبي ﷺ، ثم اقرأ ما تيسّر من أدعية ما قبل السلام في درس الأذكار.
 13. اختم الصلاة بقول «السلام عليكم ورحمة الله» عن يمينك ثم عن يسارك.`,
         refs: [['Al-Bukhari 739', 'https://sunnah.com/bukhari:739'], ['Al-Bukhari 740', 'https://sunnah.com/bukhari:740'], ['Al-Bukhari 756', 'https://sunnah.com/bukhari:756'], ['Al-Bukhari 812', 'https://sunnah.com/bukhari:812'], ['Al-Bukhari 831', 'https://sunnah.com/bukhari:831'], ['Al-Bukhari 3370', 'https://sunnah.com/bukhari:3370'], ['Muslim 482', 'https://sunnah.com/muslim:482'],
-          ['Dorar · Hand position while standing', 'https://dorar.net/feqhia/914', 'الدرر السنية · موضع اليدين حال القيام'],
+          ['Ibn Baz · Hand position while standing', 'https://binbaz.org.sa/fatwas/20512/حكم-ارسال-اليدين-حال-القيام-في-الصلاة', 'ابن باز · موضع اليدين حال القيام'],
           ['Ibn Baz · What to say when rising from bowing', 'https://binbaz.org.sa/fatwas/14869/الذكر-الوارد-عند-الرفع-من-الركوع', 'ابن باز · الذكر عند الرفع من الركوع']]
       },
       {
@@ -268,32 +275,58 @@ In An-Nisa 4:101, Allah allows travellers to shorten prayers. Umar asked the Pro
       },
       {
         title: 'How far counts as travel?', arTitle: 'مسافة السفر',
-        en: `Some scholars use about 80 km (50 miles) one way. Measure from the outskirts of your town or city to your destination. This is close to the distance used in the Maliki, Shafi‘i and Hanbali schools.
-
-Other scholars go by what people ordinarily call travel, with no set distance. A normal trip across town does not count as travel under this view.`,
-        ar: `يقدّر بعض العلماء مسافة السفر بنحو ٨٠ كيلومتراً في اتجاه الذهاب، من نهاية عمران بلدك إلى وجهتك. وهذا يقارب ما نص عليه المالكية والشافعية والحنابلة.
-
-ويرجع علماء آخرون إلى ما يسمّيه الناس سفراً دون تحديد مسافة. فالتنقل المعتاد داخل المدينة لا يُعدّ سفراً على هذا القول.`,
-        refs: [['IslamQA · How to measure the distance', 'https://islamqa.info/en/answers/105844', 'الإسلام سؤال وجواب · كيفية حساب مسافة القصر'],
-          ['Ibn Baz · The distance for shortening', 'https://binbaz.org.sa/fatwas/20688/مسافة-القصر-ما-فوق-الثمانين-كيلو', 'ابن باز · مسافة القصر'],
-          ['Ibn Taymiyyah · Who counts as a traveller', 'https://www.islamweb.net/ar/library/content/22/3026/فصل-تقسيم-الناس-من-حيث-السفر-والإقامة-وحكم-كل-قسم', 'ابن تيمية · السفر والإقامة']]
+        en: `Some scholars use about 80 km (50 miles) one way. Others go by what people normally call travel. A normal trip across town does not count as travel.`,
+        ar: `يقدّر بعض العلماء المسافة بنحو ٨٠ كيلومتراً في اتجاه الذهاب، ويعتبر آخرون ما يعدّه الناس سفراً. والتنقل المعتاد داخل المدينة لا يُعدّ سفراً.`,
+        comparisons: [{
+          title: 'Does travel have a minimum distance?', arTitle: 'هل للسفر مسافة محددة؟',
+          views: [
+            {
+              title: 'About 80 km (50 miles) one way', arTitle: 'نحو ٨٠ كيلومتراً في اتجاه الذهاب',
+              en: 'The Maliki, Shafi‘i and Hanbali schools use a distance close to this. Ibn Baz gave about 80 km as a guide. Measure from the edge of the built-up area of your town or city to your destination.',
+              ar: 'هذا قريب من تقدير المالكية والشافعية والحنابلة. وقدّر ابن باز المسافة بنحو ٨٠ كيلومتراً. وتحسب المسافة من نهاية عمران بلدك إلى وجهتك.',
+              refs: [['Ibn Baz · The distance for shortening', 'https://binbaz.org.sa/fatwas/20688/مسافة-القصر-ما-فوق-الثمانين-كيلو', 'ابن باز · مسافة القصر'],
+                ['IslamQA · How to measure the distance', 'https://islamqa.info/en/answers/105844', 'الإسلام سؤال وجواب · كيفية حساب مسافة القصر']]
+            },
+            {
+              title: 'What people ordinarily call travel', arTitle: 'ما يعدّه الناس سفراً',
+              en: 'Ibn Taymiyyah went by what people normally call travel, without setting a minimum distance.',
+              ar: 'اعتبر ابن تيمية ما يعدّه الناس سفراً في العرف، دون تحديد مسافة.',
+              refs: [['Ibn Taymiyyah · Who counts as a traveller', 'https://www.islamweb.net/ar/library/content/22/3026/فصل-تقسيم-الناس-من-حيث-السفر-والإقامة-وحكم-كل-قسم', 'ابن تيمية · السفر والإقامة']]
+            }
+          ]
+        }]
       },
       {
         title: 'When shortening starts and how long it lasts', arTitle: 'متى يبدأ القصر ومدة الإقامة',
         en: `Begin shortening after you leave the built-up part of your town or city.
 
-Some scholars say a traveller who plans to stay more than four days should pray in full from arrival. Others look at whether you are still a traveller or have settled, without a set number of days.
+Scholars differ on whether a planned stay of more than four days ends the travel ruling.
 
-If you are staying to finish something and do not know when you can leave, scholars allow you to keep shortening as long as you are still a traveller.`,
+If you are waiting to finish something and do not know when you can leave, you can keep shortening as long as you are still a traveller.`,
         ar: `يبدأ القصر بعد مغادرة عمران مدينتك أو بلدتك.
 
-يرى بعض العلماء أن من نوى الإقامة أكثر من أربعة أيام أتمّ الصلاة من وصوله. ويرى آخرون أن العبرة ببقاء وصف السفر أو حصول الإقامة دون عدد محدد من الأيام.
+اختلف العلماء في انقطاع حكم السفر بنية الإقامة أكثر من أربعة أيام.
 
-إذا بقيت لقضاء حاجة ولا تدري متى تتمكن من المغادرة، فيجيز العلماء القصر ما دمت على حال السفر.`,
-        refs: [['Abu Dawud 1235', 'https://sunnah.com/abudawud:1235'],
-          ['Ibn Baz · Length of stay', 'https://binbaz.org.sa/fatwas/5024/مدة-القصر-في-السفر', 'ابن باز · مدة القصر في السفر'],
-          ['Ibn ‘Uthaymin · Staying more than four days', 'https://old.binothaimeen.net/content/6943', 'ابن عثيمين · الإقامة أكثر من أربعة أيام'],
-          ['Ibn Taymiyyah · The planned month-long stay', 'https://www.islamweb.net/ar/library/content/22/3003/مسألة-سافر-وقصد-الاقامة-مدة-شهر-فهل-يتم-الصلاة', 'ابن تيمية · الإقامة شهراً في السفر']]
+إذا بقيت لقضاء حاجة ولا تدري متى تتمكن من المغادرة، فلك القصر ما دمت على حال السفر.`,
+        refs: [['Abu Dawud 1235', 'https://sunnah.com/abudawud:1235']],
+        comparisons: [{
+          title: 'A planned stay of more than four days', arTitle: 'نية الإقامة أكثر من أربعة أيام',
+          views: [
+            {
+              title: 'Pray in full from arrival', arTitle: 'إتمام الصلاة من الوصول',
+              en: 'Ibn Baz held that you pray in full from arrival if you plan to stay more than four days. On a planned stay of four days or less, you can still shorten.',
+              ar: 'يرى ابن باز أن من نوى الإقامة أكثر من أربعة أيام أتمّ من وصوله. ومن نوى أربعة أيام فأقل فله القصر.',
+              refs: [['Ibn Baz · Length of stay', 'https://binbaz.org.sa/fatwas/5024/مدة-القصر-في-السفر', 'ابن باز · مدة القصر في السفر']]
+            },
+            {
+              title: 'Shorten while you still count as a traveller', arTitle: 'القصر ما دام وصف السفر باقياً',
+              en: 'Ibn Taymiyyah and Ibn ‘Uthaymin did not set a fixed number of days. They looked at whether you are still away as a traveller or have settled there as a resident.',
+              ar: 'لم يحدّد ابن تيمية وابن عثيمين عدداً من الأيام. والعبرة عندهما ببقاء وصف السفر أو حصول الإقامة.',
+              refs: [['Ibn ‘Uthaymin · Staying more than four days', 'https://old.binothaimeen.net/content/6943', 'ابن عثيمين · الإقامة أكثر من أربعة أيام'],
+                ['Ibn Taymiyyah · The planned month-long stay', 'https://www.islamweb.net/ar/library/content/22/3003/مسألة-سافر-وقصد-الاقامة-مدة-شهر-فهل-يتم-الصلاة', 'ابن تيمية · الإقامة شهراً في السفر']]
+            }
+          ]
+        }]
       },
       {
         title: 'When and how to combine prayers', arTitle: 'الجمع: أسبابه وكيفيته',
@@ -302,7 +335,7 @@ If you are staying to finish something and do not know when you can leave, schol
 1. A traveller may combine when it helps. The Prophet ﷺ combined while travelling to Tabuk. If you have stopped and can pray each prayer at its own time without hardship, that is better.
 2. Heavy rain or mud can make it hard to return to the mosque. Some scholars allow the congregation to combine either pair. Others allow it for Maghrib and Isha only.
 3. A person who is ill may combine if praying at separate times causes hardship.
-4. Scholars also allow combining for a genuine need without making it a habit. Ibn Abbas said the Prophet ﷺ combined in Madinah to spare people hardship.
+4. Some scholars allow combining for a genuine need when separate prayers would cause hardship. This should be occasional. Ibn Abbas explained that the Prophet ﷺ combined in Madinah to spare people hardship.
 
 A resident with a reason to combine prays the full number of rak’ahs.`,
         ar: `الجمع هو أداء الظهر والعصر معاً، أو المغرب والعشاء معاً، في وقت إحداهما. صلِّهما بالترتيب، وصلِّ الفجر في وقته منفرداً عن غيره.
@@ -310,7 +343,7 @@ A resident with a reason to combine prays the full number of rak’ahs.`,
 1. للمسافر أن يجمع عند الحاجة. وقد جمع النبي ﷺ في سفر تبوك. فإذا نزلت وقدرت على أداء كل صلاة في وقتها بلا مشقة، فذلك أفضل.
 2. قد يشق الرجوع إلى المسجد عند المطر الشديد أو الوحل. ويجيز بعض العلماء للجماعة جمع الظهر مع العصر أو المغرب مع العشاء، ويخصّ آخرون الرخصة بالمغرب والعشاء.
 3. للمريض أن يجمع إذا شقّ عليه أداء كل صلاة في وقتها.
-4. ويجيز علماء الجمع للحاجة التي ترفع الحرج دون اتخاذه عادة. وذكر ابن عباس أن النبي ﷺ جمع في المدينة حتى لا يحرج أمته.
+4. ويجيز بعض العلماء الجمع عند الحاجة إذا شقّ أداء كل صلاة في وقتها، من غير اتخاذ الجمع عادة. وبيّن ابن عباس أن النبي ﷺ جمع في المدينة حتى لا يحرج أمته.
 
 المقيم الذي له عذر في الجمع يصلّي الركعات تامّة.`,
         refs: [['Muslim 706a', 'https://sunnah.com/muslim:706a'], ['Muslim 705d', 'https://sunnah.com/muslim:705d'],
@@ -370,7 +403,7 @@ When you have a valid reason, tayammum can stand in for wudu or ghusl so you can
                 arTitle: 'المالكية',
                 en: 'Clean earth, including its sand and stone, can be used even if no dust sticks to your hands.',
                 ar: 'يجوز التيمم بما كان من الأرض الطاهرة، كالرمل والحجر، ولو لم يعلق باليد غبار.',
-                refs: [['Dorar · Materials for tayammum', 'https://dorar.net/feqhia/558', 'الدرر السنية · ما يتيمم به'],
+                refs: [['Ibn al-Mundhir · Al-Awsat on stones and sand', 'https://islamweb.net/ar/library/content/1007/169/ذكر-التيمم-بالحصى-والرمل', 'ابن المنذر · الأوسط، التيمم بالحصى والرمل'],
                   ['Ibn ‘Uthaymin · What counts as clean earth', 'https://old.binothaimeen.net/content/13921', 'ابن عثيمين · معنى الصعيد الطيب']]
               },
               {
@@ -378,7 +411,8 @@ When you have a valid reason, tayammum can stand in for wudu or ghusl so you can
                 arTitle: 'الشافعية والمشهور عند الحنابلة',
                 en: 'Use clean soil with dust that can cling to your hands and use it to wipe your face and hands.',
                 ar: 'يُشترط تراب طاهر له غبار يعلق بالكفين ويُمسح به الوجه واليدان.',
-                refs: [['Dorar · Evidence for using soil with dust', 'https://dorar.net/feqhia/558', 'الدرر السنية · أدلة اشتراط التراب ذي الغبار']]
+                refs: [['Al-Shafi‘i · Al-Umm on soil for tayammum', 'https://www.islamweb.net/ar/library/content/31/178/باب-التراب-الذي-يتيمم-به-ولا-يتيمم', 'الشافعي · الأم، التراب الذي يتيمم به'],
+                  ['Ibn Qudamah · Al-Mughni on soil for tayammum', 'https://www.islamweb.net/ar/library/content/15/273/مسألة-المتيمم-يضرب-بيديه-على-الصعيد-الطيب', 'ابن قدامة · المغني، التيمم بالتراب ذي الغبار']]
               }
             ]
           },
@@ -408,15 +442,14 @@ When you have a valid reason, tayammum can stand in for wudu or ghusl so you can
 2. If you used tayammum instead of ghusl and then broke wudu, renew wudu. If you still cannot use water, do tayammum for wudu. Repeat purification for ghusl when something new requires ghusl.
 3. Tayammum ends when you can use water again. Use water for the wash you need before your next prayer.
 
-Scholars differ on whether you can use one tayammum for more than one obligatory prayer. You can do a fresh tayammum for your next prayer. If you prayed with valid tayammum and found water afterwards, scholars allow you to leave that prayer as it stands, even if its time remains.`,
+Scholars differ on whether you can use one tayammum for more than one obligatory prayer. You can do a fresh tayammum for your next prayer. If you prayed with valid tayammum and found water afterwards, the prayer counts even if its time has yet to end.`,
         ar: `1. إذا تيممت للوضوء، نقض تيممَك ما ينقض الوضوء.
 2. إذا تيممت للغسل ثم انتقض وضوؤك فتوضأ، فإن بقي عذر استعمال الماء فتيمم للوضوء. وتعيد الطهارة عن الغسل إذا حدث موجب جديد للغسل.
 3. ينتهي حكم التيمم عندما تستطيع استعمال الماء. فتوضأ أو اغتسل بحسب ما يلزمك قبل الصلاة التالية.
 
-اختلف العلماء في جواز أداء أكثر من فريضة بتيمم واحد. ولك أن تجدد التيمم للصلاة التالية. وإذا صليت بتيمم صحيح ثم وجدت الماء، فمن أهل العلم من يرى أن الصلاة تجزئ ولا تعاد ولو بقي وقتها.`,
+اختلف العلماء في جواز أداء أكثر من فريضة بتيمم واحد. ولك أن تجدد التيمم للصلاة التالية. وإذا صليت بتيمم صحيح ثم وجدت الماء بعد الصلاة، أجزأتك صلاتك ولو بقي وقتها.`,
         refs: [['Abu Dawud 332', 'https://sunnah.com/abudawud:332'], ['Al-Tirmidhi 124', 'https://sunnah.com/tirmidhi:124'], ['Abu Dawud 338', 'https://sunnah.com/abudawud:338'],
-          ['Ibn ‘Uthaymin · Tayammum in place of ghusl', 'https://old.binothaimeen.net/content/8285', 'ابن عثيمين · التيمم بدل الغسل'],
-          ['Dorar · Tayammum when the prayer time ends', 'https://dorar.net/feqhia/580', 'الدرر السنية · التيمم عند خروج وقت الصلاة']],
+          ['Ibn ‘Uthaymin · Tayammum in place of ghusl', 'https://old.binothaimeen.net/content/8285', 'ابن عثيمين · التيمم بدل الغسل']],
         comparisons: [{
           title: 'Using the same tayammum again', arTitle: 'الصلاة مرة أخرى بالتيمم نفسه',
           views: [
@@ -468,7 +501,7 @@ When some of the Companions had no water before tayammum was prescribed, they pr
               title: 'Shafi‘i school', arTitle: 'الشافعية',
               en: 'Pray on time and repeat the prayer once you can purify yourself.',
               ar: 'تصلّي في الوقت ثم تعيد الصلاة إذا قدرت على الطهارة.',
-              refs: [['The Shafi‘i ruling on repeating the prayer', 'https://www.aliftaa.jo/Research/278/', 'قول الشافعية · إعادة صلاة فاقد الطهورين']]
+              refs: [['Ibn Qudamah · Al-Mughni on repeating the prayer', 'https://www.islamweb.net/ar/library/content/15/279/فصل-صلاة-فاقد-الطهورين', 'ابن قدامة · المغني، إعادة صلاة فاقد الطهورين']]
             }
           ]
         }]
@@ -490,14 +523,14 @@ window.SalahLessons.push(
       },
       {
         title: 'While bowing', arTitle: 'في الركوع',
-        en: `Say Subhana rabbiyal-‘azim in the bow. Scholars recommend saying it three times. You can also use the other words of praise and the du‘a below.`,
+        en: `Say Subhana rabbiyal-‘azim while bowing. Saying it three times is recommended. You can also use the other words of praise and the du‘a below.`,
         ar: `قل «سبحان ربي العظيم» في الركوع. ويستحب تكرارها ثلاثاً. ولك أن تقول أيضاً ما يأتي من ألفاظ الثناء والدعاء.`,
         refs: [['Muslim 772', 'https://sunnah.com/muslim:772'], ['Al-Bukhari 794', 'https://sunnah.com/bukhari:794'], ['Muslim 487', 'https://sunnah.com/muslim:487'],
           ['Ibn Baz · Repeating the words in bowing and prostration', 'https://binbaz.org.sa/fatwas/4644/حكم-سجود-التلاوة-والزيادة-على-ثلاث-في-تسبيح-الركوع-والسجود', 'ابن باز · عدد التسبيح في الركوع والسجود']]
       },
       {
         title: 'While prostrating', arTitle: 'في السجود',
-        en: `Say Subhana rabbiyal-a‘la in prostration. Scholars recommend saying it three times. Ask Allah for forgiveness and make du‘a for what you need.`,
+        en: `Say Subhana rabbiyal-a‘la in prostration. Saying it three times is recommended. Ask Allah for forgiveness and make du‘a for what you need.`,
         ar: `قل «سبحان ربي الأعلى» في السجود. ويستحب تكرارها ثلاثاً. واستغفر الله وأكثِر من الدعاء بما تحتاج إليه.`,
         refs: [['Muslim 772', 'https://sunnah.com/muslim:772'], ['Muslim 483', 'https://sunnah.com/muslim:483'], ['Muslim 482', 'https://sunnah.com/muslim:482']]
       },
@@ -505,10 +538,10 @@ window.SalahLessons.push(
         title: 'Before the salaam', arTitle: 'قبل السلام في آخر التشهد',
         en: `After the final tashahhud and before the salaam, ask Allah for protection from the four things described below. You can also say the du‘a for forgiveness the Prophet ﷺ taught Abu Bakr.
 
-The Prophet ﷺ taught Mu‘adh to ask Allah for help remembering, thanking and worshipping Him. Scholars allow this du‘a before or after the salaam.`,
+The Prophet ﷺ taught Mu‘adh to ask Allah for help remembering, thanking and worshipping Him. You can say this du‘a before or after the salaam.`,
         ar: `بعد التشهد الأخير وقبل السلام، استعذ بالله من الأمور الأربعة المذكورة أدناه. ولك أن تقول أيضاً دعاء المغفرة الذي علّمه النبي ﷺ لأبي بكر رضي الله عنه.
 
-وعلّم النبي ﷺ معاذاً أن يسأل الله العون على ذكره وشكره وحسن عبادته. ويجيز العلماء هذا الدعاء قبل السلام أو بعده.`,
+وعلّم النبي ﷺ معاذاً أن يسأل الله العون على ذكره وشكره وحسن عبادته. ولك أن تقول هذا الدعاء قبل السلام أو بعده.`,
         refs: [['Muslim 588a', 'https://sunnah.com/muslim:588a'], ['Al-Bukhari 834', 'https://sunnah.com/bukhari:834'],
           ['Abu Dawud 1522', 'https://sunnah.com/abudawud:1522'],
           ['Ibn Baz · When to say Mu‘adh’s du‘a', 'https://binbaz.org.sa/fatwas/12914/افضلية-الدعاء-قبل-السلام-في-الصلاة', 'ابن باز · متى يقال دعاء معاذ؟']]
@@ -537,8 +570,8 @@ The Prophet ﷺ taught Mu‘adh to ask Allah for help remembering, thanking and 
 4. Say the du‘a about entering the morning or evening and all dominion belonging to Allah. See Muslim 2723a for the full wording.
 5. Use the morning and evening wordings from Abu Dawud below. Both end by remembering the resurrection.
 6. Say the du‘a that begins Bismillah alladhi la yadurru three times in the morning and evening. The hadith mentions protection from sudden harm until the next morning or evening.
-7. Say the words of being content with Allah as your Lord, Islam as your religion and Muhammad ﷺ as your Prophet. Some scholars recommend saying them three times in the morning and evening.
-8. Say the words of reliance on Allah from Qur’an 9:129. Some scholars recommend seven repetitions in the morning and evening, following a report from Abu Al-Darda.
+7. Say the words of being content with Allah as your Lord, Islam as your religion and Muhammad ﷺ as your Prophet. One report gives three repetitions in the morning and evening.
+8. Say the words of reliance on Allah from Qur’an 9:129. A report from Abu Al-Darda mentions saying them seven times in the morning and evening.
 9. Say Subhanallahi wa bihamdihi one hundred times in the morning and one hundred times in the evening. The hadith describes a great reward for this on the Day of Resurrection.`,
         ar: `1. سيد الاستغفار دعاء للمغفرة. وفي الحديث أن من قاله موقناً به في الصباح ومات قبل المساء، أو قاله في الليل ومات قبل الصباح، كان من أهل الجنة.
 2. اقرأ آية الكرسي صباحاً ومساءً. وفي حديث أُبيّ بن كعب ذكر الحفظ من الجن إلى الصباح أو المساء التالي.
@@ -546,12 +579,13 @@ The Prophet ﷺ taught Mu‘adh to ask Allah for help remembering, thanking and 
 4. قل دعاء الصباح أو المساء الذي يبدأ بذكر أن الملك لله. وانظر لفظه كاملاً في صحيح مسلم (٢٧٢٣).
 5. قل دعاء الصباح أو المساء باللفظين الآتيين من سنن أبي داود. ويختم كل منهما بذكر النشور.
 6. قل الدعاء الذي يبدأ بـ«بسم الله الذي لا يضر» ثلاث مرات صباحاً ومساءً. وفي الحديث الحفظ من فجأة البلاء إلى الصباح أو المساء التالي.
-7. قل ذكر الرضا بالله رباً وبالإسلام ديناً وبمحمد ﷺ نبياً. ويستحب بعض العلماء تكراره ثلاثاً صباحاً ومساءً.
-8. قل كلمات التوكّل على الله من سورة التوبة (١٢٩). ويستحب بعض العلماء تكرارها سبعاً صباحاً ومساءً، أخذاً بأثر عن أبي الدرداء.
+7. قل ذكر الرضا بالله رباً وبالإسلام ديناً وبمحمد ﷺ نبياً. وجاء في رواية تكراره ثلاثاً صباحاً ومساءً.
+8. قل كلمات التوكّل على الله من سورة التوبة (١٢٩). وفي أثر عن أبي الدرداء أنها تُقال سبع مرات صباحاً ومساءً.
 9. قل «سبحان الله وبحمده» مائة مرة صباحاً ومائة مرة مساءً. وفي الحديث ذكر عظيم أجر ذلك يوم القيامة.`,
         refs: [['Al-Bukhari 6306', 'https://sunnah.com/bukhari:6306'], ['Abu Dawud 5082', 'https://sunnah.com/abudawud:5082'], ['Muslim 2723a', 'https://sunnah.com/muslim:2723a'], ['Abu Dawud 5068', 'https://sunnah.com/abudawud:5068'], ['Abu Dawud 5088', 'https://sunnah.com/abudawud:5088'],
           ['Al-Tirmidhi 3388', 'https://sunnah.com/tirmidhi:3388'], ['Ibn Majah 3870', 'https://sunnah.com/ibnmajah:3870'], ['Abu Dawud 5081', 'https://sunnah.com/abudawud:5081'], ['Qur’an 9:129', 'https://quran.com/9/129'], ['Muslim 2692', 'https://sunnah.com/muslim:2692'],
           ['Dorar · Ayat Al-Kursi in the morning and evening', 'https://dorar.net/h/UA2ZPwXk', 'الدرر السنية · آية الكرسي صباحاً ومساءً'],
+          ['Ahmad 18967 · Saying “I am content” three times', 'https://dorar.net/h/UuyC8dhT/osoul', 'أحمد ١٨٩٦٧ · تكرار ذكر الرضا ثلاث مرات'],
           ['Ibn Baz · Saying “I am content”', 'https://binbaz.org.sa/fatwas/8195/متى-يقال-رضيت-بالله-ربا-وبالاسلام-دينا-وبمحمد-رسولا', 'ابن باز · متى يقال رضيت بالله رباً؟'],
           ['Ibn Baz · Report from Abu Al-Darda', 'https://binbaz.org.sa/fatwas/2508/دعـاء-الصبـاح-والمسـاء', 'ابن باز · أثر أبي الدرداء']]
       }

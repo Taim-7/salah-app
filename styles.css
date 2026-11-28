@@ -107,6 +107,32 @@ svg { display: block; }
 }
 .location-prompt p { color: var(--muted); font-size: 13px; line-height: 1.45; }
 .dashboard { display: grid; gap: var(--gap); }
+.prayer-summary { display: grid; min-width: 0; gap: var(--gap); }
+.remembrance-card {
+  min-width: 0; padding: clamp(13px, 3vw, 20px); border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--panel); box-shadow: var(--shadow);
+}
+#today > .remembrance-card { margin-block-start: var(--gap); }
+.remembrance-card-heading { display: flex; align-items: center; gap: 9px; }
+.remembrance-card-heading svg { flex: 0 0 23px; height: 23px; color: var(--accent); }
+.remembrance-card-heading h2 { font-size: clamp(16px, 3vw, 20px); }
+.remembrance-arabic { margin-block-start: 8px; font-size: clamp(18px, 4.5vw, 22px); line-height: 1.85; text-align: start; }
+.remembrance-meaning { margin-block-start: 5px; color: var(--muted); line-height: 1.45; }
+.remembrance-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0 9px; margin-block-start: 5px; }
+.remembrance-footer > span { font-size: 12px; color: var(--muted); }
+.remembrance-footer .text-button { min-height: 44px; margin-inline-start: auto; padding-inline: 6px 0; }
+html[dir="rtl"] #openRemembrance > span { display: inline-block; transform: scaleX(-1); }
+body[data-layout="timeline"] .remembrance-card { border-inline-start: 2px solid var(--accent); }
+body[data-layout="horizon"] .remembrance-card { background: radial-gradient(ellipse at 80% 0%, var(--wash), transparent 70%), var(--panel); }
+.remembrance-dialog .occasion-dialog-header { align-items: center; }
+#closeRemembrance { min-width: 44px; min-height: 44px; padding: 0; font-size: 23px; line-height: 1; }
+.remembrance-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; padding: 12px 15px 0; }
+.remembrance-switch button { min-height: 44px; }
+.remembrance-switch button[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); background: var(--accent-deep); }
+.remembrance-list { display: grid; gap: 10px; }
+.remembrance-entry { padding: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--inset-radius); }
+.remembrance-list .remembrance-entry h3 { margin: 0; font-size: 15px; }
+.remembrance-entry p { overflow-wrap: break-word; }
 .hero-card, .times-panel, .qibla-panel, .fasting-panel, .dates-panel, .sound-panel, .settings-screen {
   min-width: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); box-shadow: var(--shadow);
 }
@@ -510,6 +536,9 @@ body:has(:is(.occasion-dialog, .permission-dialog)[open]) { overflow: hidden; }
 .lesson-evidence cite { color: var(--muted); font-size: 12px; font-style: normal; }
 .lesson-references { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 12px; row-gap: 4px; font-size: 12px; color: var(--muted); }
 .lesson-references a { color: var(--accent); }
+.lesson-sources { margin-block-start: 10px; font-size: 13px; }
+.lesson-sources summary { color: var(--accent); cursor: pointer; min-height: 44px; padding-block: 12px; }
+.lesson-sources .lesson-references { margin-block-end: 6px; }
 .lesson-views { margin-block-start: 14px; border: 1px solid var(--line); border-radius: 8px; }
 .lesson-views summary { padding: 11px 12px; cursor: pointer; color: var(--accent); font-weight: 650; }
 .lesson-view-group { padding: 12px; border-block-start: 1px solid var(--line); }

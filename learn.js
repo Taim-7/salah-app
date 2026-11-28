@@ -55,7 +55,7 @@
   }
 
   function renderReferences(sources, isArabic) {
-    const refs = element('footer');
+    const refs = element('div');
     refs.className = 'lesson-references';
     for (const [name, url, arName] of sources) {
       const link = element('a', isArabic ? arName || SalahLocale.arabicReference(name) : name);
@@ -65,6 +65,13 @@
       refs.append(link);
     }
     return refs;
+  }
+
+  function referencePanel(sources, isArabic, label = isArabic ? 'المراجع' : 'References') {
+    const panel = element('details');
+    panel.className = 'lesson-sources';
+    panel.append(element('summary', label), renderReferences(sources, isArabic));
+    return panel;
   }
 
   function renderComparisons(comparisons, isArabic) {
@@ -108,8 +115,8 @@
       const quotes = section.evidence || existingEvidence;
       for (const proof of quotes || []) card.append(renderEvidence(proof, isArabic));
     }
-    if (section.refs?.length) card.append(renderReferences(section.refs, isArabic));
     if (section.comparisons?.length) card.append(renderComparisons(section.comparisons, isArabic));
+    if (section.refs?.length) card.append(referencePanel(section.refs, isArabic));
     return card;
   }
 
@@ -172,5 +179,5 @@
   }
 
   document.getElementById('backToLearn').addEventListener('click', close);
-  window.SalahLearn = { init, close };
+  window.SalahLearn = { init, close, renderComparisons, referencePanel };
 })();

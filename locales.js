@@ -4,6 +4,17 @@
   // English is the lookup text. Template fields keep translated sentences in
   // their own word order while dates, values and place names stay intact.
   const copy = `
+Choose a set of adhkar|اختر مجموعة الأذكار
+Close remembrance|إغلاق الأذكار
+Evening|المساء
+Evening remembrance|أذكار المساء
+Morning|الصباح
+Morning remembrance|أذكار الصباح
+Read adhkar|اقرأ الأذكار
+Remembrance|الأذكار
+Repeat {count} times|التكرار: {count}
+Loading remembrance…|جارٍ تحميل الأذكار…
+Could not load remembrance. Reopen Salah and try again.|تعذّر تحميل الأذكار. أعد فتح التطبيق وحاول مرة أخرى.
 12° Fajr · 12° Isha|الفجر 12° · العشاء 12°
 15° Fajr · 13° Isha|الفجر 15° · العشاء 13°
 {minutes} minutes before|قبل الموعد بـ {minutes} دقيقة
@@ -13,7 +24,8 @@ Add one make-up fast|أضف يوماً قضيته
 Add one missed day|أضف يوماً فاتك
 Allow exact alarms|السماح بالمنبهات الدقيقة
 Allow full-screen alarms|السماح بمنبّهات ملء الشاشة
-Allow full-screen alarms to show the wake screen when your phone is locked.|اسمح بمنبّهات ملء الشاشة لتظهر شاشة المنبّه عند قفل هاتفك.
+Allow full-screen alarms to show the alarm screen when your phone is locked.|اسمح بمنبّهات ملء الشاشة لتظهر شاشة المنبّه عند قفل هاتفك.
+Allow Prayer alarms to pop up on your screen in Android notification settings.|اسمح لمنبّهات الصلاة بالظهور على الشاشة في إعدادات إشعارات أندرويد.
 Allow Wake me to pop up on your screen in Android notification settings.|اسمح لمنبّه الاستيقاظ بالظهور على الشاشة في إعدادات إشعارات أندرويد.
 Allow location|السماح بالموقع
 Allow compass|السماح بالبوصلة
@@ -172,6 +184,7 @@ Other dates for worship|مواسم عبادة أخرى
 Pause 30 seconds|إيقاف مؤقت لمدة 30 ثانية
 Phone notifications|إشعارات الهاتف
 Play sound|تشغيل الصوت
+Prayer alarm settings|إعدادات منبّهات الصلاة
 Prayer reminders settings|إعدادات تذكيرات الصلاة
 Prayer time comparison|مقارنة مواقيت الصلاة
 Prayer times|مواقيت الصلاة
@@ -187,6 +200,8 @@ Previous week|الأسبوع السابق
 Previous month|الشهر السابق
 Qibla|القبلة
 References|المراجع
+Evidence|الأدلة
+Further reading|للمزيد من القراءة
 Remind me|وقت التذكير
 Remove saved audio|حذف الصوت المحفوظ
 Repeat until stopped|التكرار حتى الإيقاف
@@ -212,10 +227,12 @@ Start compass|تشغيل البوصلة
 Stop|إيقاف
 Stop wake alarm|إيقاف منبّه الاستيقاظ
 Stop adhan|إيقاف الأذان
+Stop prayer sound|إيقاف صوت الصلاة
 Stop sound|إيقاف الصوت
 Alarm screen|شاشة المنبّه
 Wake alarm is active.|منبّه الاستيقاظ يعمل.
 Adhan is playing.|الأذان قيد التشغيل.
+Prayer sound is playing.|صوت الصلاة قيد التشغيل.
 Adhan playback settings|إعدادات إشعارات تشغيل الأذان
 Allow Adhan playback notifications so you can stop the sound.|اسمح بإشعارات تشغيل الأذان لتتمكن من إيقاف الصوت.
 Subtract one fasted day|اطرح يوماً صمته
@@ -465,6 +482,9 @@ Scheduled adhan is ready offline.|الأذان المجدول جاهز دون ا
 Dimashqiya is ready as a backup while your selected adhan is unavailable.|أذان الدمشقية جاهز احتياطياً إذا تعذّر تشغيل الأذان الذي اخترته.
 Playing the Dimashqiya backup adhan.|يعمل الآن أذان الدمشقية الاحتياطي.
 Last adhan · {prayer} · {time}|آخر أذان · {prayer} · {time}
+Last alarm screen · {time}|آخر شاشة منبّه · {time}
+The alarm screen did not open.|لم تُفتح شاشة المنبّه.
+Do not disturb was on.|كان وضع عدم الإزعاج مفعّلاً.
 Seasonal model|الحساب الموسمي
 Selected date|التاريخ المحدد
 Send test notification|إرسال إشعار اختبار
@@ -538,7 +558,6 @@ Wake alarm is ringing.|منبّه الاستيقاظ يعمل.
 Wake alarm test scheduled. Lock your phone to test the full-screen alarm.|تمت جدولة اختبار المنبّه. اقفل هاتفك لاختبار المنبّه بملء الشاشة.
 Wake alarm test scheduled. Look for Stop in the notification.|تمت جدولة اختبار المنبّه. ابحث عن زر الإيقاف في الإشعار.
 Full-screen alarms|منبّهات بملء الشاشة
-Allow full-screen alarms to open Wake me when your phone is locked.|اسمح بالمنبّهات بملء الشاشة لفتح منبّه الاستيقاظ عند قفل الهاتف.
 Your angles|زواياك
 Your {angles}|زواياك {angles}
 Your selected end time is {time}.|نهاية الوقت التي اخترتها عند {time}.

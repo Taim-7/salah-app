@@ -126,6 +126,7 @@
   let cfg = loadConfig();
   const { t:translate, uiLocale, isArabic } = SalahLocale.start(cfg.language);
   SalahLearn.init(isArabic);
+  SalahRemembrance.init(translate, isArabic, uiLocale);
   const store = () => {
     try { localStorage.setItem('salah-config', JSON.stringify(cfg)); } catch {}
     if (nativeReady) queueMicrotask(checkPrayerReminders);
@@ -361,6 +362,9 @@
     $('locationPrompt').hidden = !!currentPlace;
     $('liveLocationStatus').textContent = message;
     $('prayerDashboard').hidden = !currentPlace;
+    const remembrance = $('remembranceCard');
+    if (currentPlace && remembrance.parentElement !== $('prayerSummary')) $('prayerSummary').append(remembrance);
+    if (!currentPlace && remembrance.parentElement === $('prayerSummary')) $('prayerDashboard').after(remembrance);
     $('qiblaView').hidden = !currentPlace;
     $('qiblaLocationPrompt').hidden = !!currentPlace;
     $('qiblaGPSStatus').textContent = message;
@@ -383,6 +387,11 @@
     $('hijriDate').hidden = !label;
   }
   function getDay(key) { return getActiveDay(key); }
+
+  function refreshRemembrance(now = Date.now()) {
+    const key = todayKey();
+    SalahRemembrance.update(key, key === selectedKey ? dayInfo : getDay(key), now);
+  }
 
   const ishaDeadline = day => SalahTimetable.ishaDeadline(day, cfg.ishaLimit);
   const ishaHasWindow = day => SalahTimetable.ishaHasWindow(day, cfg.ishaLimit);
@@ -662,6 +671,7 @@
     $('offlineIndicator').hidden=navigator.onLine !== false;
     renderDate();
     dayInfo = getDay(selectedKey);
+    if (!$('today').hidden) refreshRemembrance();
     checkPrayerReminders();
     renderHijriDate();
     if (comparisonOpen()) renderComparison();
@@ -932,7 +942,7 @@
     $('homeIconURL').hidden = true;
     $('homeIconHelp').textContent = isStandalone() ? 'Safari sets the icon when you add Salah to the Home Screen.' :
       'Open the icon page in Safari to add this design to your Home Screen.';
-    if (native) native.send('appearance', { palette:cfg.accent, shape:cfg.iconChoice });
+    if (native) native.send('appearance', { palette:cfg.accent, shape:cfg.iconChoice, layout:cfg.layout });
   }
   function changeAppearance(kind, value) {
     cfg[kind] = value;
@@ -1039,6 +1049,7 @@
       updateSunChart(Date.now());
       if (Date.now() - lastListRefresh >= 15000) renderPrayerList(dayInfo);
     }
+    if (!$('today').hidden) refreshRemembrance();
     if (!$('datesPanel').hidden) renderIslamicDates(localDay);
     checkPrayerReminders();
     if (navigator.onLine && cfg.activeSource === 'moonsighting' &&
@@ -1288,6 +1299,7 @@
       stopSound();
       $('soundStatus').textContent = 'Sound stopped.';
     }
+    if (native && !cfg.soundRepeat && nativeStatus?.chimePlaying) native.send('stopAdhan');
     store();
   });
   $('testSound').addEventListener('click', () => { void playSound(cfg.soundChoice, true).then(updateAndroidForegroundAudio); });
@@ -1322,6 +1334,8 @@
   function renderNotificationControl(result = '') {
     if (native) {
       const wantsAdhan = adhanSelected();
+      const wantsPrayerAlarm = wantsAdhan || (chimeChoice(cfg.soundChoice) && cfg.soundVolume > 0);
+      const wantsWakeAlarm = nativeStatus?.wake?.fajr || nativeStatus?.wake?.isha;
       const audioReady = cfg.soundChoice === bundledAdhan || (nativeStatus?.regularAdhanReady &&
         (cfg.soundChoice !== 'adhan-abu-bakr' || nativeStatus.fajrAdhanReady));
       const testPending = nativeStatus?.testAt > Date.now() && !nativeStatus.error;
@@ -1335,14 +1349,23 @@
       $('browserNotificationHelp').hidden = true;
       $('allowAndroidNotifications').hidden = !nativeStatus || nativeStatus.notifications;
       $('allowAndroidAlarms').hidden = !nativeStatus || nativeStatus.exact;
+      const fullScreenOff = nativeStatus?.wake?.fullScreen === false;
+      $('allowAlarmScreen').hidden = !canNotify || !fullScreenOff || (!wantsPrayerAlarm && !wantsWakeAlarm);
       const blocked = {
-        prayers: nativeStatus?.prayerAlerts === false || (wantsAdhan && nativeStatus?.prayerSound === false),
+        prayers: nativeStatus?.prayerAlerts === false || (wantsPrayerAlarm && nativeStatus?.prayerSound === false),
+        prayerAlarm: wantsPrayerAlarm && nativeStatus?.prayerAlarmPopOnScreen === false,
         reminders: cfg.reminderEnabled && nativeStatus?.reminderAlerts === false,
         isha: nativeStatus?.ishaAlerts === false,
-        playback: wantsAdhan && nativeStatus?.adhanControls === false
+        playback: wantsPrayerAlarm && nativeStatus?.adhanControls === false
       };
-      for (const button of channelButtons) button.hidden = !canNotify || !blocked[button.dataset.alertSettings];
+      for (const button of channelButtons) {
+        const kind = button.dataset.alertSettings;
+        button.hidden = !canNotify || !(kind === 'prayerAlarm' ? wantsPrayerAlarm : blocked[kind]);
+      }
       if (canNotify && blocked.prayers) issues.push('Turn on Prayer times and choose Alert in Android.');
+      if (canNotify && blocked.prayerAlarm) issues.push('Allow Prayer alarms to pop up on your screen in Android notification settings.');
+      if (canNotify && fullScreenOff && (wantsPrayerAlarm || wantsWakeAlarm))
+        issues.push('Allow full-screen alarms to show the alarm screen when your phone is locked.');
       if (canNotify && blocked.reminders) issues.push('Prayer reminders are off in Android.');
       if (canNotify && blocked.isha) issues.push('The Isha alarm is off or silent in Android.');
       if (canNotify && blocked.playback) issues.push('Allow Adhan playback notifications so you can stop the sound.');
@@ -1373,6 +1396,17 @@
         const time = new Intl.DateTimeFormat(uiLocale, { timeZone:nativeStatus.place?.timeZone,
           day:'numeric', month:'short', hour:'numeric', minute:'2-digit', hourCycle:'h12' }).format(lastAdhan.at);
         lastAdhanStatus.textContent = translate('Last adhan · {prayer} · {time}', { prayer:lastAdhan.prayer, time }) + ' · ' + lastAdhan.result;
+      }
+      const lastScreen = nativeStatus?.lastAlarmScreen;
+      const lastScreenStatus = $('lastAlarmScreenStatus');
+      lastScreenStatus.hidden = !lastScreen?.at;
+      if (!lastScreenStatus.hidden) {
+        const time = new Intl.DateTimeFormat(uiLocale, { timeZone:nativeStatus.place?.timeZone,
+          day:'numeric', month:'short', hour:'numeric', minute:'2-digit', hourCycle:'h12' }).format(lastScreen.at);
+        const outcome = [lastScreen.phone, lastScreen.request,
+          lastScreen.opened || translate('The alarm screen did not open.'),
+          lastScreen.doNotDisturb && translate('Do not disturb was on.')];
+        lastScreenStatus.textContent = [translate('Last alarm screen · {time}', { time }), ...outcome].filter(Boolean).join(' ');
       }
       renderWakeControl();
       renderPlaybackControls();
@@ -1425,6 +1459,7 @@
   });
   $('allowAndroidNotifications').addEventListener('click', () => native?.send('allowNotifications'));
   $('allowAndroidAlarms').addEventListener('click', () => native?.send('allowExact'));
+  $('allowAlarmScreen').addEventListener('click', () => native?.send('allowFullScreen'));
   $('retryAndroidAdhan').addEventListener('click', () => native?.send('prepareAdhan'));
   $('openAndroidBattery').addEventListener('click', () => native?.send('openBatterySettings'));
   for (const button of channelButtons)
@@ -1468,12 +1503,9 @@
     else if (!wake.nextFajr && !wake.nextIsha && (wake.fajr || wake.isha)) status.textContent = 'Waiting for prayer times for your location.';
     else status.textContent = '';
     $('wakeNotificationSettings').hidden = !nativeStatus.notifications || (wake.notifications && wake.popOnScreen !== false);
-    $('allowWakeScreen').hidden = wake.fullScreen !== false;
     const screenStatus = $('wakeScreenStatus');
-    screenStatus.hidden = !nativeStatus.notifications || (wake.fullScreen !== false && wake.popOnScreen !== false);
-    screenStatus.textContent = wake.fullScreen === false ?
-      'Allow full-screen alarms to show the wake screen when your phone is locked.' :
-      'Allow Wake me to pop up on your screen in Android notification settings.';
+    screenStatus.hidden = !nativeStatus.notifications || wake.popOnScreen !== false;
+    screenStatus.textContent = 'Allow Wake me to pop up on your screen in Android notification settings.';
   }
 
   function saveWakeSettings() {
@@ -1488,20 +1520,19 @@
   }));
   $('pauseWake').addEventListener('click', () => native?.send('pauseWake'));
   $('wakeNotificationSettings').addEventListener('click', () => native?.send('alertSettings', { alert:'wake' }));
-  $('allowWakeScreen').addEventListener('click', () => native?.send('allowFullScreen'));
-
   function renderPlaybackControls() {
     const wake = nativeStatus?.wake?.playback;
+    const chime = nativeStatus?.chimePlaying;
     const controls = $('androidPlayback');
     controls.hidden = !wake && !nativeStatus?.adhanPlaying;
     if (controls.hidden) return;
-    $('openWake').hidden = !wake;
+    $('openAlarm').hidden = !nativeStatus?.alarmScreenActive;
     const label = wake === 'paused' ? 'Paused for 30 seconds.' :
-      wake ? 'Wake alarm is active.' : 'Adhan is playing.';
+      wake ? 'Wake alarm is active.' : chime ? 'Prayer sound is playing.' : 'Adhan is playing.';
     if ($('playbackLabel').textContent !== translate(label)) $('playbackLabel').textContent = translate(label);
-    $('stopAndroidSound').textContent = translate(wake ? 'Stop wake alarm' : 'Stop adhan');
+    $('stopAndroidSound').textContent = translate(wake ? 'Stop wake alarm' : chime ? 'Stop prayer sound' : 'Stop adhan');
   }
-  $('openWake').addEventListener('click', () => native?.send('openWake'));
+  $('openAlarm').addEventListener('click', () => native?.send('openAlarm'));
   $('stopAndroidSound').addEventListener('click', () => native?.send(nativeStatus?.wake?.playback ? 'stopWake' : 'stopAdhan'));
 
   function androidAlertStatus() {
@@ -1557,7 +1588,7 @@
     const { activeSource, ishaLimit, method, highLatRule, reminderEnabled, reminderLead, soundChoice } = cfg;
     const [fajrAngle, ishaAngle] = anglePair();
     const settings = { activeSource, timeFormat:'12', ishaLimit, method, fajrAngle, ishaAngle, highLatRule,
-      reminderEnabled, reminderLead, soundChoice, mute:cfg.soundVolume === 0 };
+      reminderEnabled, reminderLead, soundChoice, repeatChime:cfg.soundRepeat, mute:cfg.soundVolume === 0 };
     const online = activeSource === 'moonsighting';
     const today = dateParts(new Date(now), place.timeZone);
     const days = Array.from({ length:online ? 3 : 15 }, (_, i) => dayShift(today, i - 1));
@@ -1570,8 +1601,12 @@
     lastPlanSignature = signature;
     const events = collectPrayerAlerts(days, place).filter(alert => alert.until > now)
       .map(alert => SalahAlerts.androidEvent(alert, cfg));
+    const remembranceDays = days.flatMap(key => {
+      const day = getActiveDay(key, place);
+      return day.valid && day.fajr && day.asr ? [[key, +day.fajr, +day.asr]] : [];
+    });
     const waitingProvider = provider.slice(1).includes('pending');
-    native.send('replacePlan', { place, settings, events, waitingProvider, generatedAt:now });
+    native.send('replacePlan', { place, settings, events, remembranceDays, waitingProvider, generatedAt:now });
   }
   function describePrayerAlert(alert, now) {
     const { kind, event, target, day } = alert;
@@ -2250,7 +2285,7 @@
     if (!button || occasionDialog.open) return;
     const id = button.parentElement.dataset.occasion;
     const { title, kind, ruling, date, hijri } = occasionLabels(id, listedOccasions[id]);
-    const { notes, sources, refs = [] } = SalahHijri.occasion(id, cfg.language);
+    const { notes, sources, comparisons, refs } = SalahHijri.occasion(id, cfg.language);
     openedOccasion = id;
     $('occasionDialogTitle').textContent = title;
     $('occasionDialogDate').textContent = date + ' · ' + hijri;
@@ -2262,8 +2297,11 @@
         <a href="${url}" target="_blank" rel="noopener noreferrer">${isArabic ? arName || SalahLocale.arabicReference(name) : name}</a>
         ${arabic ? `<blockquote lang="ar" dir="rtl">${arabic}</blockquote>` : ''}
         ${isArabic ? '' : '<p>' + meaning + '</p>'}
-      </div>`).join('') + refs.map(({ name, arName, url }) =>
-      '<p><a href="' + url + '" target="_blank" rel="noopener noreferrer">' + (isArabic ? arName : name) + '</a></p>').join('');
+      </div>`).join('');
+    $('occasionViews').replaceChildren(...(comparisons?.length ? [SalahLearn.renderComparisons(comparisons, isArabic)] : []));
+    const references = refs?.map(({ name, arName, url }) => [name, url, arName]);
+    $('occasionReferences').replaceChildren(...(references?.length ?
+      [SalahLearn.referencePanel(references, isArabic, translate('Further reading'))] : []));
     occasionDialog.showModal();
     occasionDialog.querySelector('.occasion-dialog-body').scrollTop = 0;
     $('occasionDialogTitle').focus({ preventScroll:true });
@@ -2526,6 +2564,7 @@
       $(id).hidden = name !== target;
     }
     if (target !== 'dates' && occasionDialog.open) occasionDialog.close();
+    if (target !== 'today') SalahRemembrance.close();
     document.querySelectorAll('[data-screen-target]').forEach(button => {
       const active = button.dataset.screenTarget === target;
       button.classList.toggle('is-active', active);
@@ -2533,6 +2572,7 @@
       button.tabIndex = active ? 0 : -1;
     });
     if (target === 'today' && dayInfo?.valid) { renderHijriDate(); renderHero(dayInfo); renderPrayerList(dayInfo); updateSunChart(Date.now()); }
+    if (target === 'today') refreshRemembrance();
     if (target === 'settings') {
       showSettings();
       if (comparisonOpen()) renderComparison();
@@ -2550,6 +2590,15 @@
     }
     window.scrollTo({top:0,behavior:'instant'});
   }
+  $('openRemembrance').addEventListener('click', SalahRemembrance.open);
+  function openWidgetScreen(screen) {
+    showScreen('today');
+    if (screen === 'remembrance') SalahRemembrance.open();
+    else SalahRemembrance.close();
+  }
+  window.addEventListener('hashchange', () => {
+    if (location.hash === '#remembrance') openWidgetScreen('remembrance');
+  });
   document.querySelector('.app-dock').addEventListener('click', e => {
     const button = e.target.closest('button[data-screen-target]');
     if (button) showScreen(button.dataset.screenTarget);
@@ -2630,10 +2679,10 @@
         button.hidden = !missing || dismissedAccess.has(key) || (location && !cfg.useDeviceLocation);
         if (!button.hidden && lost) restoring = true;
       }
-      const wakeAccess = restoreButtons.find(button => button.dataset.restoreAccess === 'fullScreenAlarms');
-      const justWakeAccess = !wakeAccess.hidden && restoreButtons.every(button => button === wakeAccess || button.hidden);
-      $('restoreAccessTitle').textContent = justWakeAccess ? 'Full-screen alarms' : restoring ? 'Restore Salah access' : 'Set up prayer alerts';
-      $('restoreAccessHelp').textContent = justWakeAccess ? 'Allow full-screen alarms to open Wake me when your phone is locked.' :
+      const screenAccess = restoreButtons.find(button => button.dataset.restoreAccess === 'fullScreenAlarms');
+      const justScreenAccess = !screenAccess.hidden && restoreButtons.every(button => button === screenAccess || button.hidden);
+      $('restoreAccessTitle').textContent = justScreenAccess ? 'Full-screen alarms' : restoring ? 'Restore Salah access' : 'Set up prayer alerts';
+      $('restoreAccessHelp').textContent = justScreenAccess ? 'Allow full-screen alarms to show the alarm screen when your phone is locked.' :
         restoring ? 'Turn access back on to use prayer alerts, prayer times and Qibla.' :
           'Allow notifications and exact alarms for prayer alerts when Salah is closed.';
       if (restoreButtons.every(button => button.hidden)) {
@@ -2706,16 +2755,19 @@
       if (permissionSetup.open) void finishPermissionSetup(false);
       else if (accessDialog.open) dismissAccessRecovery();
       else if (occasionDialog.open) occasionDialog.close();
+      else if (SalahRemembrance.close()) return;
       else if (!$('learnPanel').hidden && SalahLearn.close()) return;
       else if ($('today').hidden) showScreen('today');
       else native.send('background');
     });
+    native.on('widget', message => openWidgetScreen(message.screen));
     nativeReady = true;
     native.send('ready');
     native.send('setLanguage', { language:cfg.language });
     native.send('setAdhanVolume', { volume:Math.round(cfg.soundVolume) });
   }
-  showScreen(location.hash.slice(1));
+  if (location.hash === '#remembrance') openWidgetScreen('remembrance');
+  else showScreen(location.hash.slice(1));
   cacheAdhansAutomatically();
 
   window.addEventListener('online', () => { $('offlineIndicator').hidden=true; failedOnline.clear(); loadComparison(); void cacheAdhansAutomatically(); });

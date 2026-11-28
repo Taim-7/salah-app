@@ -27,7 +27,6 @@
     arabic:'أَمَرَ بِزَكَاةِ الْفِطْرِ قَبْلَ خُرُوجِ النَّاسِ إِلَى الصَّلَاةِ',
     meaning:'He ordered that Zakat al-Fitr be given before people went out to the prayer.'
   };
-
   const occasions = {
     ramadan: {
       name:'Ramadan fasting', kind:'required', ruling:'Obligatory fasts',
@@ -75,9 +74,8 @@
     arafah: {
       name:'Day of Arafah', kind:'sunnah', ruling:'Sunnah fast',
       notes:[
-        'The Day of Arafah falls on 9 Dhul-Hijjah. Fasting is recommended for people observing the day at home.',
-        'Ibn ‘Uthaymin said to follow the date of 9 Dhul-Hijjah where you live. The app uses lunar estimates. Check the announcement of the community you fast with.',
-        'Ibn Baz explained that the forgiveness mentioned in the hadith concerns minor sins. Major sins call for repentance.'
+        'The Day of Arafah falls on 9 Dhul-Hijjah. Fasting is recommended for people observing the day at home. The date shown here is an estimate. Check the announcement of the community you fast with.',
+        'The hadith below describes forgiveness for minor sins. Repent to Allah for major sins.'
       ],
       sources:[
         { name:'Sahih Muslim 1162a', url:'https://sunnah.com/muslim:1162a',
@@ -87,16 +85,31 @@
           arabic:'مَا مِنْ يَوْمٍ أَكْثَرَ مِنْ أَنْ يُعْتِقَ اللَّهُ فِيهِ عَبْدًا مِنَ النَّارِ مِنْ يَوْمِ عَرَفَةَ',
           meaning:'There is no day on which Allah frees more servants from the Fire than the Day of Arafah.' }
       ],
-      refs:[{ name:'Ibn ‘Uthaymin · Following the local date', arName:'ابن عثيمين · صيام يوم عرفة عند اختلاف المطالع',
-        url:'https://albayan.co.uk/text.aspx?id=1318' },
-        { name:'Ibn Baz · What the Arafah fast makes up for', arName:'ابن باز · هل صيام يوم عرفة يكفّر الكبائر؟',
-          url:'https://binbaz.org.sa/fatwas/14260/هل-صيام-يوم-عرفة-يكفر-الكبائر' }]
+      comparisons:[{
+        title:'If communities use different dates', arTitle:'إذا اختلف تاريخ الصيام بين البلدان',
+        views:[
+          {
+            title:'Fast on your local ninth', arTitle:'صيام التاسع بحسب رؤية بلدك',
+            en:'Ibn ‘Uthaymin held that the fast follows the ninth of Dhul-Hijjah in the country where you live.',
+            ar:'يرى ابن عثيمين أن الصيام يكون في التاسع من ذي الحجة بحسب ثبوت الشهر في بلدك.',
+            refs:[['IslamQA · Following the local date', 'https://islamqa.info/en/answers/40720', 'الإسلام سؤال وجواب · صيام يوم عرفة عند اختلاف المطالع']]
+          },
+          {
+            title:'Fast on the announced Day of Arafah', arTitle:'صيام يوم عرفة بحسب إعلان السعودية',
+            en:'The Saudi Permanent Committee advised fasting on the announced Day of Arafah when that day fell on the eighth in the questioner’s country.',
+            ar:'أفتت اللجنة الدائمة بصيام يوم عرفة بحسب إعلان السعودية في حالة وافق فيها اليوم الثامن في بلد السائل.',
+            refs:[['Saudi Permanent Committee · Fatwa 4052', 'https://ablibrary.net/book_content/b/2694/393?lang=ar', 'اللجنة الدائمة · الفتوى رقم ٤٠٥٢']]
+          }
+        ]
+      }],
+      refs:[{ name:'Ibn Baz · Forgiveness through fasting Arafah', arName:'ابن باز · التكفير بصيام يوم عرفة',
+        url:'https://binbaz.org.sa/fatwas/20000/الجمع-بين-صيام-يوم-عرفة-يكفر-السنة-الماضية-وكونه-لم-يصمه' }]
     },
     ashura: {
       name:'Ashura', kind:'sunnah', ruling:'Sunnah fast',
       notes:[
         'Ashura is 10 Muharram. When the Prophet ﷺ came to Madinah, the Jews there told him they fasted because Allah had rescued the Children of Israel. The Prophet ﷺ said the Muslims had more right to Musa and fasted that day.',
-        'Fasting Ashura became optional when Ramadan became obligatory. It is recommended to fast the 9th with the 10th. Ibn Baz said you can also fast the 10th with the 11th, or fast the 10th on its own.'
+        'Fasting Ashura became optional when Ramadan became obligatory. It is better to fast the 9th with the 10th. You can also fast the 10th with the 11th. Scholars differ on whether fasting the 10th alone is discouraged.'
       ],
       sources:[
         { name:'Qur’an 26:65–66', url:'https://quran.com/26/65-66',
@@ -115,8 +128,23 @@
           arabic:'فَإِذَا كَانَ الْعَامُ الْمُقْبِلُ إِنْ شَاءَ اللَّهُ صُمْنَا الْيَوْمَ التَّاسِعَ',
           meaning:'If next year comes, Allah willing, we will fast the ninth day.' }
       ],
-      refs:[{ name:'Ibn Baz · Fasting on, before and after Ashura', arName:'ابن باز · صيام عاشوراء ويوم قبله أو بعده',
-        url:'https://binbaz.org.sa/fatwas/12711/عاشوراء-هل-الافضل-صيام-يوم-قبله-ام-بعده' }]
+      comparisons:[{
+        title:'Fasting the 10th on its own', arTitle:'إفراد العاشر بالصيام',
+        views:[
+          {
+            title:'Permissible on its own', arTitle:'الجواز دون كراهة',
+            en:'Ibn Taymiyyah held that fasting the 10th alone is permissible without being discouraged.',
+            ar:'يرى ابن تيمية جواز صيام العاشر وحده من غير كراهة.',
+            refs:[['IslamQA · Fasting Ashura on its own', 'https://islamqa.info/en/answers/21776', 'الإسلام سؤال وجواب · حكم إفراد عاشوراء بالصيام']]
+          },
+          {
+            title:'Valid but discouraged on its own', arTitle:'الصحة مع كراهة الإفراد',
+            en:'Ibn Baz described fasting the 10th alone as discouraged. He preferred adding the 9th and also allowed adding the 11th.',
+            ar:'ذكر ابن باز أن إفراد العاشر مكروه. والأفضل عنده أن تصوم التاسع معه، ويجوز أن تصوم الحادي عشر معه.',
+            refs:[['Ibn Baz · Fasting before or after Ashura', 'https://binbaz.org.sa/fatwas/12711/عاشوراء-هل-الافضل-صيام-يوم-قبله-ام-بعده', 'ابن باز · صيام يوم قبل عاشوراء أو بعده']]
+          }
+        ]
+      }]
     },
     fitr: {
       name:'Eid al-Fitr', kind:'forbidden', ruling:'Do not fast',
@@ -155,8 +183,8 @@
     qadr: {
       name:'Last nights of Ramadan', kind:'worship', ruling:'Seek Laylat al-Qadr',
       notes:[
-        'The Qur’an says Laylat al-Qadr is better than a thousand months. The Prophet ﷺ taught Muslims to look for it in the last ten nights. Ibn Baz gave special attention to the odd nights. Ibn Taymiyyah explained that “odd” can also count backwards from the end of the month, so both advised making time for worship on every one of these nights.',
-        'Start at sunset at the end of 20 Ramadan. The last night ends at dawn on the last day of fasting. Ibn Baz also recommended i‘tikaf, setting aside time to worship in the mosque, especially in this part of Ramadan.',
+        'Laylat al-Qadr is better than a thousand months. Seek it on all of the last ten nights, with special attention to the odd nights. One hadith counts the nights left in Ramadan. If the month has 30 days, the 22nd night is the ninth night remaining.',
+        'Start at sunset at the end of 20 Ramadan. The last night ends at dawn on the last day of fasting. I‘tikaf, staying in the mosque to worship, is Sunnah during this part of Ramadan.',
         'Aishah asked what to say if she found Laylat al-Qadr. The Prophet ﷺ taught her to ask Allah for pardon.'
       ],
       sources:[
@@ -166,6 +194,9 @@
         { name:'Sahih al-Bukhari 2017', url:'https://sunnah.com/bukhari:2017',
           arabic:'تَحَرَّوْا لَيْلَةَ الْقَدْرِ فِي الْوِتْرِ مِنَ الْعَشْرِ الْأَوَاخِرِ مِنْ رَمَضَانَ',
           meaning:'Seek Laylat al-Qadr in the odd nights of the last ten nights of Ramadan.' },
+        { name:'Sahih al-Bukhari 2021', url:'https://sunnah.com/bukhari:2021',
+          arabic:'الْتَمِسُوهَا فِي الْعَشْرِ الْأَوَاخِرِ مِنْ رَمَضَانَ لَيْلَةَ الْقَدْرِ فِي تَاسِعَةٍ تَبْقَى، فِي سَابِعَةٍ تَبْقَى، فِي خَامِسَةٍ تَبْقَى',
+          meaning:'Look for Laylat al-Qadr in the last ten nights of Ramadan, when nine, seven or five nights remain.' },
         { name:'Sahih al-Bukhari 2026', url:'https://sunnah.com/bukhari:2026',
           arabic:'كَانَ يَعْتَكِفُ الْعَشْرَ الأَوَاخِرَ مِنْ رَمَضَانَ حَتَّى تَوَفَّاهُ اللَّهُ',
           meaning:'He used to observe i‘tikaf in the last ten days of Ramadan until he died.' },
@@ -182,7 +213,7 @@
       name:'First nine days of Dhul-Hijjah', kind:'sunnah', ruling:'Optional fasting',
       notes:[
         'Fasting is recommended on the first nine days of Dhul-Hijjah. You can fast on any of the days from the 1st to the 9th.',
-        'A report describes the Prophet ﷺ fasting those days. Aishah said she did not see him fast then. Ibn Baz recommended fasting based on the hadith on the reward of good deeds in the first ten days.',
+        'Fasting is one of the good deeds encouraged in the first ten days. A report describes the Prophet ﷺ fasting during the first nine days. Aishah said she had never seen him fast during the ten days.',
         'Day 9 is Arafah, which has its own hadith on fasting. Day 10 is Eid al-Adha and fasting on it is forbidden.'
       ],
       sources:[
@@ -209,8 +240,8 @@
     zakatFitr: {
       name:'Zakat al-Fitr', kind:'required', ruling:'Due before the Eid prayer',
       notes:[
-        'Zakat al-Fitr is charity at the end of Ramadan. Give it to people in need before the Eid prayer. Ibn Umar’s report describes giving it a day or two early. The calendar shows that window and the morning of Eid.',
-        'Ibn Baz allowed giving it up to three days before Eid. If someone is handling it for you, arrange it early enough for it to reach people by the deadline.'
+        'Zakat al-Fitr is charity due at the end of Ramadan. Give it to people in need before the Eid prayer. You can give it a day or two before Eid, as the Companions did.',
+        'If a mosque or charity is giving it on your behalf, arrange it early so it reaches people before the Eid prayer.'
       ],
       sources:[
         fitrDeadline,
@@ -218,8 +249,31 @@
           arabic:'وَكَانُوا يُعْطُونَ قَبْلَ الْفِطْرِ بِيَوْمٍ أَوْ يَوْمَيْنِ',
           meaning:'They used to give it a day or two before Eid al-Fitr.' }
       ],
-      refs:[{ name:'Ibn Baz · When to give Zakat al-Fitr', arName:'ابن باز · وقت إخراج زكاة الفطر',
-        url:'https://binbaz.org.sa/fatwas/6040/وقت-اخراج-زكاة-الفطر' }]
+      comparisons:[{
+        title:'How early can you give it?', arTitle:'متى يجوز تقديم إخراجها؟',
+        views:[
+          {
+            title:'One or two days before Eid', arTitle:'قبل العيد بيوم أو يومين',
+            en:'The Maliki and Hanbali schools allow giving it up to two days before Eid, following the practice reported by Ibn Umar.',
+            ar:'يجيز المالكية والحنابلة تقديمها إلى يومين قبل العيد، عملاً بما ورد عن ابن عمر.',
+            refs:[['Dorar · Giving Zakat al-Fitr early', 'https://dorar.net/feqhia/2584', 'الدرر السنية · تعجيل زكاة الفطر']]
+          },
+          {
+            title:'Up to three days before Eid', arTitle:'قبل العيد بثلاثة أيام',
+            en:'In one ruling, Ibn Baz also allowed giving it three days before Eid.',
+            ar:'أجاز ابن باز في إحدى فتاواه إخراجها قبل العيد بثلاثة أيام أيضاً.',
+            refs:[['Ibn Baz · When to give Zakat al-Fitr', 'https://binbaz.org.sa/fatwas/6040/وقت-اخراج-زكاة-الفطر', 'ابن باز · وقت إخراج زكاة الفطر']]
+          },
+          {
+            title:'From the start of Ramadan', arTitle:'من أول رمضان',
+            en:'The Shafi‘i school allows giving Zakat al-Fitr from the beginning of Ramadan.',
+            ar:'يجوّز الشافعية تعجيل زكاة الفطر من أول رمضان.',
+            refs:[['Ibn Qudamah · Al-Mughni on giving Zakat al-Fitr early', 'https://www.islamweb.net/ar/library/content/15/1593/مسألة-تقديم-الفطرة-قبل-العيد-بيومين', 'ابن قدامة · المغني، تعجيل زكاة الفطر']]
+          }
+        ]
+      }],
+      refs:[{ name:'IslamQA · Giving through a mosque or charity', arName:'الإسلام سؤال وجواب · توكيل الجمعية في إخراج زكاة الفطر',
+        url:'https://islamqa.info/en/answers/260415' }]
     }
   };
 
@@ -236,13 +290,12 @@
       'الثالث عشر من ذي الحجة من الأيام البيض وهو آخر أيام التشريق، فلا تصمه. يمكنك صيام الرابع عشر والخامس عشر واختيار يوم آخر لإكمال الثلاثة. وفي رمضان تدخل الأيام البيض في الصيام الواجب.'
     ]],
     arafah:['يوم عرفة', 'صيام مستحب', [
-      'التاسع من ذي الحجة هو يوم عرفة، ويُستحب صيامه لمن شهد هذا اليوم في بلده.',
-      'يرى ابن عثيمين أن تصوم التاسع من ذي الحجة بحسب تاريخ بلدك. تواريخ التطبيق تقديرية، فارجع إلى إعلان الجهة التي تصوم معها.',
-      'بيّن ابن باز أن التكفير المذكور في الحديث للصغائر، وأما الكبائر فتحتاج إلى توبة.'
+      'يوم عرفة هو التاسع من ذي الحجة، ويُستحب صيامه لمن يشهده في بلده. تاريخ التطبيق تقديري، فارجع إلى إعلان الجهة التي تصوم معها.',
+      'التكفير المذكور في الحديث للصغائر، وأما الكبائر فتب إلى الله منها.'
     ]],
     ashura:['عاشوراء', 'صيام مستحب', [
       'عاشوراء هو العاشر من محرم. لما قدم النبي ﷺ المدينة أخبره اليهود أنهم يصومونه لأن الله نجّى بني إسرائيل فيه. فذكر النبي ﷺ أن المسلمين أحق بموسى وصام ذلك اليوم.',
-      'صار صيام عاشوراء مستحباً بعد فرض رمضان. يُستحب صيام التاسع مع العاشر. وذكر ابن باز جواز صيام العاشر مع الحادي عشر أو صيام العاشر وحده.'
+      'صار صيام عاشوراء مستحباً بعد فرض رمضان. والأفضل أن تصوم التاسع مع العاشر، ولك أن تصوم العاشر مع الحادي عشر. واختلف العلماء في كراهة إفراد العاشر بالصيام.'
     ]],
     fitr:['عيد الفطر', 'يحرم الصيام', [
       'عيد الفطر هو الأول من شوال بعد رمضان. يحرم صيام يوم العيد. أخرج زكاة الفطر قبل صلاة العيد.',
@@ -253,13 +306,13 @@
       'يحرم صيام يوم العيد. وتبدأ أيام التشريق في اليوم التالي، الحادي عشر من ذي الحجة.'
     ]],
     qadr:['أواخر ليالي رمضان', 'تحرّي ليلة القدر', [
-      'ليلة القدر خير من ألف شهر. أمر النبي ﷺ بتحرّيها في العشر الأواخر من رمضان. وأكّد ابن باز فضل الليالي الوترية، وبيّن ابن تيمية أن الوتر قد يُحسب أيضاً بحسب ما بقي من الشهر. ولهذا أوصى الشيخان بالاجتهاد في الليالي كلها.',
-      'ابدأ من غروب شمس يوم العشرين من رمضان. وتنتهي آخر ليلة بفجر آخر يوم صيام. وأوصى ابن باز بالاعتكاف، وهو لزوم المسجد للتفرّغ للعبادة، ولا سيما في العشر الأواخر.',
+      'ليلة القدر خير من ألف شهر. تحرَّها في كل ليالي العشر الأواخر، واعتنِ بالليالي الوترية. وفي أحد الأحاديث عُدّت الليالي بحسب ما بقي من الشهر، فإذا تمّ رمضان ثلاثين يوماً كانت ليلة الثاني والعشرين تاسعةً تبقى.',
+      'ابدأ من غروب شمس يوم العشرين من رمضان. وتنتهي آخر ليلة بفجر آخر يوم من الصيام. والاعتكاف، وهو لزوم المسجد للعبادة، من السنة في هذه العشر.',
       'سألت عائشة رضي الله عنها النبي ﷺ عمّا تقوله إن وافقت ليلة القدر، فعلّمها أن تسأل الله العفو.'
     ]],
     dhulFirst:['التسعة الأولى من ذي الحجة', 'صيام تطوّع', [
       'يُستحب الصيام في التسعة الأولى من ذي الحجة. صم ما تيسّر لك من أول الشهر إلى التاسع.',
-      'ورد أنه ﷺ كان يصوم التسعة، وقالت عائشة إنها لم تره صائماً فيها. وأوصى ابن باز بالصيام استدلالاً بالحديث الوارد في فضل العمل الصالح في العشر.',
+      'الصيام من العمل الصالح الذي ورد فضله في العشر. وجاء في رواية أن النبي ﷺ كان يصوم التسعة، وقالت عائشة إنها لم تره صائماً في العشر قط.',
       'التاسع يوم عرفة، وقد ورد حديث خاص في فضل صيامه. والعاشر عيد الأضحى ويحرم صيامه.'
     ]],
     tashriq:['أيام التشريق', 'يحرم الصيام', [
@@ -267,8 +320,8 @@
       'هي أيام أكل وشرب وذكر لله. والأصل ترك الصيام في الأيام الثلاثة كلها.'
     ]],
     zakatFitr:['زكاة الفطر', 'تُخرج قبل صلاة العيد', [
-      'زكاة الفطر صدقة واجبة عند انتهاء رمضان، وتُعطى للمحتاجين قبل صلاة العيد. وجاء في حديث ابن عمر أنهم كانوا يعطونها قبل العيد بيوم أو يومين. يعرض التقويم هذين اليومين وصباح العيد.',
-      'أجاز ابن باز إخراجها قبل العيد بثلاثة أيام أيضاً. وإذا وكّلت أحداً بإخراجها فرتّب ذلك مبكراً لتصل إلى مستحقيها قبل الموعد.'
+      'زكاة الفطر صدقة واجبة في آخر رمضان. أخرجها للمحتاجين قبل صلاة العيد. ويجوز إخراجها قبل العيد بيوم أو يومين كما فعل الصحابة.',
+      'إذا وكّلت مسجداً أو جمعيةً بإخراجها، فرتّب ذلك مبكراً لتصل إلى مستحقيها قبل صلاة العيد.'
     ]]
   };
 

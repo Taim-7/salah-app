@@ -1,0 +1,48 @@
+[
+  {
+    "title": "Beginning the morning or evening",
+    "arTitle": "عند الصباح والمساء",
+    "ar": {
+      "morning": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ.",
+      "evening": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ."
+    },
+    "en": {
+      "morning": "O Allah, by Your power we enter the morning and evening, and by Your power we live and die. To You we will rise again.",
+      "evening": "O Allah, by Your power we enter the evening, and by Your power we live and die. To You we will rise again."
+    },
+    "reference": "Abu Dawud 5068",
+    "arReference": "أبو داود ٥٠٦٨",
+    "url": "https://sunnah.com/abudawud:5068"
+  },
+  {
+    "title": "Asking for protection",
+    "arTitle": "ذكر الحفظ",
+    "ar": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ.",
+    "en": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm. He hears and knows all things.",
+    "repeat": 3,
+    "reference": "Abu Dawud 5088",
+    "arReference": "أبو داود ٥٠٨٨",
+    "url": "https://sunnah.com/abudawud:5088"
+  },
+  {
+    "title": "Glorifying and praising Allah",
+    "arTitle": "التسبيح والتحميد",
+    "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ.",
+    "en": "Glory and praise be to Allah.",
+    "repeat": 100,
+    "reference": "Muslim 2692",
+    "arReference": "مسلم ٢٦٩٢",
+    "url": "https://sunnah.com/muslim:2692"
+  },
+  {
+    "title": "Asking for forgiveness",
+    "arTitle": "سيد الاستغفار",
+    "ar": "اللَّهُمَّ أَنْتَ رَبِّي، لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.",
+    "en": "O Allah, You are my Lord. None deserves worship but You. You created me and I am Your servant. I keep to my pledge to You and trust in Your promise as much as I can. I seek Your protection from the evil I have done. I acknowledge Your blessings upon me and admit my sin. Forgive me, for You alone forgive sins.",
+    "arPreview": "اللَّهُمَّ أَنْتَ رَبِّي، لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ…",
+    "enPreview": "O Allah, You are my Lord. None deserves worship but You. You created me and I am Your servant…",
+    "reference": "Al-Bukhari 6306",
+    "arReference": "البخاري ٦٣٠٦",
+    "url": "https://sunnah.com/bukhari:6306"
+  }
+]

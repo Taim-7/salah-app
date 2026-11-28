@@ -42,8 +42,7 @@ Enter the row before you bow. The Prophet ﷺ told Abu Bakrah to avoid repeating
           refs:[source('Al-Bukhari 783','البخاري ٧٨٣','https://sunnah.com/bukhari:783'), source('Ibn Baz · Entering in ruku‘','ابن باز · دخول المسبوق في الركوع','https://binbaz.org.sa/fatwas/4173/%D9%85%D9%86-%D8%AF%D8%AE%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D9%85-%D8%B1%D8%A7%D9%83%D8%B9-%D9%87%D9%84-%D9%8A%D9%83%D8%A8%D8%B1-%D9%84%D9%84%D8%A7%D8%AD%D8%B1%D8%A7%D9%85-%D8%A7%D9%85-%D9%84%D9%84%D8%B1%D9%83%D9%88%D8%B9'),
             source('Ibn ‘Uthaymin · When the bow counts','ابن عثيمين · إدراك حد الركوع',uthaymin+'12217'),
             source('Al-Fawzan · Entering in ruku‘','الفوزان · حكم من أدرك الإمام راكعاً','https://www.al-eman.com/%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89/%D8%AD%D9%83%D9%85%20%D9%85%D9%86%20%D8%A3%D8%AF%D8%B1%D9%83%20%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%85%20%D8%B1%D8%A7%D9%83%D8%B9%D8%A7/i7892%26rs%26p7'),
-            source('Al-Albani · Al-Fatihah and joining in the bow','الألباني · الفاتحة وإدراك الركوع','https://www.al-albany.com/audios/content/150833/%D8%A5%D8%B0%D8%A7-%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D8%B1%D8%AC%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D9%88%D9%87%D9%88-%D8%B1%D8%A7%D9%83%D8%B9-%D9%81%D9%82%D8%AF-%D8%A3%D8%AF%D8%B1%D9%83-%D8%A7%D9%84%D8%B1%D9%83%D8%B9%D8%A9-%D9%84%D9%83%D9%86-%D9%83%D9%8A%D9%81-%D8%A7%D9%84%D8%AC%D9%85%D8%B9-%D8%A8%D9%8A%D9%86-%D9%87%D8%B0%D8%A7-%D9%88%D8%A8%D9%8A%D9%86-%D9%82%D9%88%D9%84-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%D8%B5%D9%84%D9%89-%D8%A7%D9%84%D9%84%D9%87-%D8%B9%D9%84%D9%8A%D9%87-%D9%88%D8%B3%D9%84%D9%85-%D9%83%D9%84-%D8%B5%D9%84%D8%A7%D8%A9-%D9%84%D8%A7-%D9%8A%D9%82%D8%B1%D8%A3-%D9%81%D9%8A%D9%87%D8%A7-%D8%A8%D8%A3%D9%85-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8-%D9%81%D9%87%D9%8A-%D8%AE%D8%AF%D8%A7%D8%AC'),
-            source('IslamQA · Catching the bow','الإسلام سؤال وجواب · إدراك الركعة بإدراك الركوع','https://islamqa.info/en/answers/45494')],
+            source('Al-Albani · Al-Fatihah and joining in the bow','الألباني · الفاتحة وإدراك الركوع','https://www.al-albany.com/audios/content/150833/%D8%A5%D8%B0%D8%A7-%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D8%B1%D8%AC%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D9%88%D9%87%D9%88-%D8%B1%D8%A7%D9%83%D8%B9-%D9%81%D9%82%D8%AF-%D8%A3%D8%AF%D8%B1%D9%83-%D8%A7%D9%84%D8%B1%D9%83%D8%B9%D8%A9-%D9%84%D9%83%D9%86-%D9%83%D9%8A%D9%81-%D8%A7%D9%84%D8%AC%D9%85%D8%B9-%D8%A8%D9%8A%D9%86-%D9%87%D8%B0%D8%A7-%D9%88%D8%A8%D9%8A%D9%86-%D9%82%D9%88%D9%84-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%D8%B5%D9%84%D9%89-%D8%A7%D9%84%D9%84%D9%87-%D8%B9%D9%84%D9%8A%D9%87-%D9%88%D8%B3%D9%84%D9%85-%D9%83%D9%84-%D8%B5%D9%84%D8%A7%D8%A9-%D9%84%D8%A7-%D9%8A%D9%82%D8%B1%D8%A3-%D9%81%D9%8A%D9%87%D8%A7-%D8%A8%D8%A3%D9%85-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8-%D9%81%D9%87%D9%8A-%D8%AE%D8%AF%D8%A7%D8%AC')],
           comparisons:[{
             title:'Does catching the bow count?', arTitle:'هل تُدرك الركعة بالركوع؟',
             views:[
@@ -57,7 +56,8 @@ Enter the row before you bow. The Prophet ﷺ told Abu Bakrah to avoid repeating
                 title:'A minority view', arTitle:'قول الأقل',
                 en:'You need to catch the standing and recitation for the rak’ah to count. Scholars taking this view point out that the report about Abu Bakrah does not explicitly say he counted the rak’ah.',
                 ar:'يُشترط إدراك القيام والقراءة لاحتساب الركعة. ويستدل أصحاب هذا القول بأن حديث أبي بكرة لا يصرّح باحتساب تلك الركعة.',
-                refs:[source('Al-Shawkani · Nayl al-Awtar, Ibn Hazm’s argument','الشوكاني · نيل الأوطار، استدلال ابن حزم','https://ablibrary.net/book_content/b/1646/242?lang=ar')]
+                refs:[source('Al-Bukhari · Recitation behind the imam, reports 93–95','البخاري · القراءة خلف الإمام، الآثار ٩٣–٩٥','https://ar.wikisource.org/wiki/القراءة_خلف_الإمام'),
+                  source('Al-Bukhari 756 · Reciting Al-Fatihah','البخاري ٧٥٦ · قراءة الفاتحة','https://sunnah.com/bukhari:756')]
               }
             ]
           }]
@@ -98,7 +98,7 @@ A missing bow or prostration needs to be made up. If you remember during the pra
         },
         {
           title:'Before or after the salaam?', arTitle:'قبل السلام أم بعده؟',
-          en:`Scholars use these cases to explain when to do the two prostrations.
+          en:`The timing can depend on what went wrong in the prayer.
 
 1. If you added something by mistake, such as an extra rak’ah, prostrate after the salaam.
 2. If you left out the first tashahhud and carried on praying, prostrate before the salaam.
@@ -106,7 +106,7 @@ A missing bow or prostration needs to be made up. If you remember during the pra
 4. If you cannot tell which count is right, use the smaller number and prostrate before the salaam. If you are unsure whether you prayed three or four, count three and pray one more.
 
 If you gave the salaam too early, finish what you missed and give the salaam. Then prostrate twice and give the salaam again. When you prostrate after the salaam, give the salaam again afterwards.`,
-          ar:`يذكر العلماء هذه الحالات لبيان موضع سجدتي السهو.
+          ar:`قد يختلف موضع سجدتي السهو بحسب ما وقع في الصلاة.
 
 1. إذا زدت سهواً، كركعة زائدة، فاسجد بعد السلام.
 2. إذا نسيت التشهد الأول وأكملت الصلاة فاسجد قبل السلام.
@@ -131,15 +131,15 @@ If you gave the salaam too early, finish what you missed and give the salaam. Th
             views:[
               {
                 title:'Timing depends on the mistake', arTitle:'الموضع بحسب سبب السهو',
-                en:'The cases above use different timings for an addition, an omission and two kinds of doubt.',
-                ar:'تفصّل الحالات المذكورة بين الزيادة والنقص ونوعي الشك.',
+                en:'Ibn Taymiyyah and Ibn ‘Uthaymin used different timings for additions, omissions and two kinds of doubt, as in the steps above.',
+                ar:'فرّق ابن تيمية وابن عثيمين بين الزيادة والنقص وحالتي الشك، على التفصيل المذكور أعلاه.',
                 refs:[source('Ibn Taymiyyah · Where to perform sujood al-sahw','ابن تيمية · موضع سجود السهو',taymiyyah+'2766/فصل-محل-سجود-السهو'),
                   source('Ibn ‘Uthaymin · Reasons and timing','ابن عثيمين · أسباب سجود السهو',uthaymin+'11919')]
               },
               {
                 title:'Before the salaam in most cases', arTitle:'قبل السلام في أكثر الحالات',
-                en:'Scholars also allow the two prostrations before or after the salaam. Some prefer before in most cases, even after adding a rak’ah. They prefer after if you finished early and then made up what you missed, or if you followed the likelier count.',
-                ar:'أجاز علماء السجود قبل السلام وبعده. وفضّل بعضهم السجود قبله في أكثر الحالات ولو زاد ركعة، وبعده لمن سلّم مبكراً ثم أتمّ ما فاته أو بنى على غالب ظنه.',
+                en:'Ibn Baz allowed either timing. He preferred before the salaam in most cases, even after adding a rak’ah. He preferred after if you finished early and then made up what you missed, or if you followed the likelier count.',
+                ar:'أجاز ابن باز السجود قبل السلام وبعده. وفضّل السجود قبله في أكثر الحالات ولو زدت ركعة، وبعده إذا سلّمت مبكراً ثم أتممت ما فاتك أو بنيت على غالب ظنك.',
                 refs:[source('Ibn Baz · Before or after the salaam?','ابن باز · متى يكون سجود السهو؟','https://binbaz.org.sa/fatwas/21216/متى-يكون-سجود-السهو-قبل-السلام-او-بعده')]
               },
               {
@@ -166,14 +166,14 @@ If you joined late and the imam prostrates before his salaam, prostrate with him
             views:[
               {
                 title:'Finish your own prayer first if the imam prostrates after his salaam', arTitle:'تُتمّ صلاتك إذا سجد الإمام بعد سلامه',
-                en:'If the imam prostrated before his salaam and made the mistake while you were with him, prostrate twice again before your own salaam. If he prostrated after his salaam, complete your prayer first. Then prostrate after your own salaam and give the salaam again if you were there when the mistake happened. A mistake from before you joined calls for no separate prostrations under this view.',
-                ar:'إذا سجد الإمام قبل سلامه ووقع سهوه وأنت معه، فأعد السجدتين قبل سلامك. وإذا سجد بعد سلامه، فأتمّ صلاتك أولاً. فإن وقع سهوه وأنت معه فاسجد بعد سلامك ثم سلّم. والسهو الذي وقع قبل دخولك لا يلزمك له سجود مستقل على هذا القول.',
+                en:'In Ibn ‘Uthaymin’s view, if the imam prostrated before his salaam and made the mistake while you were with him, prostrate twice again before your own salaam. If he prostrated after his salaam, complete your prayer first. Then prostrate after your own salaam and give the salaam again if you were there when the mistake happened. A mistake from before you joined calls for no separate prostrations.',
+                ar:'عند ابن عثيمين، إذا سجد الإمام قبل سلامه ووقع سهوه وأنت معه، فأعد السجدتين قبل سلامك. وإذا سجد بعد سلامه، فأتمّ صلاتك أولاً. فإن وقع سهوه وأنت معه فاسجد بعد سلامك ثم سلّم. والسهو الذي وقع قبل دخولك لا يلزمك له سجود مستقل.',
                 refs:[source('Ibn ‘Uthaymin · Prostrations when you joined late','ابن عثيمين · أحوال المسبوق في سجود السهو',uthaymin+'576')]
               },
               {
                 title:'Follow the imam if you are still sitting', arTitle:'تابع الإمام إن بقيت جالساً',
-                en:'If the imam prostrates after his salaam while you are still sitting, prostrate with him, then get up and complete your prayer. If you had already stood fully, finish your prayer and do the prostrations at the end.',
-                ar:'إذا سجد الإمام بعد السلام وأنت لا تزال جالساً، فاسجد معه ثم قم فأتمّ صلاتك. وإن كنت قد استتممت قائماً، فأتمّ صلاتك واسجد للسهو في آخرها.',
+                en:'Ibn Baz said that if the imam prostrates after his salaam while you are still sitting, prostrate with him, then get up and complete your prayer. If you had already stood fully, finish your prayer and do the prostrations at the end.',
+                ar:'عند ابن باز، إذا سجد الإمام بعد السلام وأنت لا تزال جالساً، فاسجد معه ثم قم فأتمّ صلاتك. وإن كنت قد استتممت قائماً، فأتمّ صلاتك واسجد للسهو في آخرها.',
                 refs:[source('Ibn Baz · Prostrations after the imam’s salaam','ابن باز · سجود المسبوق مع الإمام بعد السلام','https://binbaz.org.sa/fatwas/8755/حكم-سجود-المسبوق-للسهو-مع-الامام-بعد-السلام')]
               }
             ]
@@ -205,16 +205,16 @@ If you are doing ghusl to purify yourself after janabah, you can intend it to co
               views:[
                 {
                   title:'Hanbali school', arTitle:'الحنابلة',
-                  en:'Rinsing the mouth and nose is required for ghusl. Scholars taking this view include rinsing as part of washing the whole body.',
-                  ar:'المضمضة والاستنشاق واجبان في الغسل. ويعدّ العلماء على هذا القول المضمضة والاستنشاق من غسل البدن.',
-                  refs:[source('Dorar · Rinsing in ghusl','الدرر السنية · المضمضة والاستنشاق في الغسل','https://dorar.net/feqhia/487'),
+                  en:'Rinse the mouth and nose as part of the required full-body wash.',
+                  ar:'المضمضة والاستنشاق جزء من غسل البدن الواجب.',
+                  refs:[source('Ibn Qudamah · Al-Mughni on rinsing in ghusl','ابن قدامة · المغني، المضمضة والاستنشاق في الغسل','https://www.islamweb.net/ar/library/content/15/132/مسألة-الفم-والأنف-من-الوجه'),
                     source('Al-Bukhari 257','البخاري ٢٥٧','https://sunnah.com/bukhari:257')]
                 },
                 {
                   title:'Maliki and Shafi‘i schools', arTitle:'المالكية والشافعية',
                   en:'Rinsing the mouth and nose is Sunnah. Ghusl is still valid if you omit the rinses and complete the required washing.',
                   ar:'المضمضة والاستنشاق سنتان. ويصح الغسل بتركهما إذا أتيت بما يجب غسله.',
-                  refs:[source('IslamWeb 175171 · Rinsing in ghusl and wudu','إسلام ويب ١٧٥١٧١ · المضمضة والاستنشاق في الغسل والوضوء','https://www.islamweb.net/ar/fatwa/print.php?id=175171')]
+                  refs:[source('Ibn Qudamah · Al-Mughni on rinsing in ghusl','ابن قدامة · المغني، المضمضة والاستنشاق في الغسل','https://www.islamweb.net/ar/library/content/15/132/مسألة-الفم-والأنف-من-الوجه')]
                 }
               ]
             }
@@ -256,13 +256,14 @@ If you cannot sit, pray on your side, preferably your right if suitable. If you 
           title:'Bowing, prostrating and keeping the time', arTitle:'الركوع والسجود وأداء الصلاة في وقتها',
           en:`Bow and prostrate as far as you are able. If you cannot do one of those movements, tilt your head for it. Tilt lower for prostration than for bowing. If your ability changes during the prayer, move to the position you can manage.
 
-Use water to prepare for prayer if you can use it safely. See Tayammum and Without purification materials if you cannot. Pray on time as best you can. If illness makes separate times very hard, scholars allow combining Dhuhr with Asr or Maghrib with Isha. Pray the full number of rak’ahs when you are at home.`,
+Use water to prepare for prayer if you can use it safely. See Tayammum and Without purification materials if you cannot. Pray on time as best you can. If illness makes it very hard to pray at separate times, you can combine Dhuhr with Asr or Maghrib with Isha. Pray the full number of rak’ahs when you are at home.`,
           ar:`اركع واسجد بقدر استطاعتك. إذا عجزت عن أحدهما فأومئ برأسك له، واجعل إيماء السجود أخفض من الركوع. وإذا تغيّرت قدرتك أثناء الصلاة فانتقل إلى الهيئة التي تقدر عليها.
 
-تطهّر بالماء إن أمكنك استعماله دون ضرر. وإذا عجزت، فانظر درس التيمم ودرس فاقد الطهورين. صلِّ في الوقت بحسب استطاعتك. وإذا شقّ على المريض أداء كل صلاة في وقتها، أجاز العلماء جمع الظهر مع العصر أو المغرب مع العشاء. والمقيم يتمّ عدد الركعات.`,
+تطهّر بالماء إن أمكنك استعماله دون ضرر. وإذا عجزت، فانظر درس التيمم ودرس فاقد الطهورين. صلِّ في الوقت بحسب استطاعتك. وإذا شقّ عليك أداء كل صلاة في وقتها بسبب المرض، فلك الجمع بين الظهر والعصر أو بين المغرب والعشاء. وأتمّ عدد الركعات إذا كنت مقيماً.`,
           evidence:[evidence('Qur’an 64:16','فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ', 'Be mindful of Allah to the best of your ability.')],
           refs:[source('At-Taghabun 64:16','التغابن ١٦','https://quran.com/64/16'),
-            source('Dorar · Combining prayers during illness','الدرر السنية · الجمع في المرض','https://dorar.net/feqhia/1530'), source('Ibn Taymiyyah · Majmu‘ al-Fatawa, vol. 24','ابن تيمية · مجموع الفتاوى، المجلد ٢٤','https://ar.wikisource.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9_%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9_%D9%88%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%88%D9%86'),
+            source('Ibn Qudamah · Al-Mughni on combining prayers during illness','ابن قدامة · المغني، المرض المبيح للجمع','https://www.islamweb.net/ar/library/content/15/990/فصل-المرض-المبيح-لجمع-الصلاة'),
+            source('Ibn Taymiyyah · Majmu‘ al-Fatawa, vol. 24','ابن تيمية · مجموع الفتاوى، المجلد ٢٤','https://ar.wikisource.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9_%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9_%D9%88%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%88%D9%86'),
             source('Ibn ‘Uthaymin · Purification and prayer for the sick','ابن عثيمين · كيفية وضوء المريض وصلاته',uthaymin+'8384')]
         }
       ]
@@ -312,7 +313,7 @@ Scholars differ on whether you can make up Witr itself just after dawn and befor
           evidence:[evidence('Sahih Muslim 746a','وَكَانَ إِذَا غَلَبَهُ نَوْمٌ أَوْ وَجَعٌ عَنْ قِيَامِ اللَّيْلِ صَلَّى مِنَ النَّهَارِ ثِنْتَيْ عَشْرَةَ رَكْعَةً', 'When sleep or illness kept him from the night prayer, he prayed twelve rak’ahs in the daytime.')],
           refs:[source('Muslim 746a','مسلم ٧٤٦','https://sunnah.com/muslim:746a'), source('Ibn Baz · Making up Witr','ابن باز · حكم قضاء الوتر','https://binbaz.org.sa/fatwas/20357/%D8%AD%D9%83%D9%85-%D9%82%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D9%88%D8%AA%D8%B1'),
             source('Ibn ‘Uthaymin · Making up Witr in daytime','ابن عثيمين · قضاء صلاة الوتر في النهار',uthaymin+'9229'),
-            source('Dorar · The time for Witr','الدرر السنية · أول وقت الوتر وآخره','https://dorar.net/feqhia/1239')],
+            source('Ibn Baz · The time for Witr','ابن باز · وقت الوتر','https://binbaz.org.sa/fatwas/5029/وقت-الجمع-بين-الصلاتين-ووقت-الوتر')],
           comparisons:[{
             title:'If you wake after dawn', arTitle:'إذا استيقظت بعد طلوع الفجر',
             views:[

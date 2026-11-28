@@ -32,6 +32,7 @@
 </div>
 <div class="notice hidden" id="notice" role="status"></div>
 <div class="dashboard" id="prayerDashboard" hidden>
+<div class="prayer-summary" id="prayerSummary">
 <section aria-label="Upcoming prayer" class="hero-card">
   <div class="hero-top">
     <span class="hero-overline" id="heroHeading">Next prayer</span>
@@ -70,8 +71,22 @@
     <span class="hero-live-time" id="heroLiveTime"></span>
   </div>
 </section>
+</div>
 <section aria-label="Prayer timetable" class="times-panel"><div class="horizon-date-slot" id="horizonDateSlot" hidden></div><div class="panel-head"><div><h2>Timetable</h2></div><span class="tiny-pill" id="timesTag">Local time</span></div><div class="times-list" id="prayerList"><p class="loading">Calculating prayer times…</p></div></section>
-</div></section>
+</div>
+<section class="remembrance-card" id="remembranceCard" aria-labelledby="remembranceHeading" hidden>
+  <div class="remembrance-card-heading">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4a3 3 0 0 1 3 3v13l-3-2-3 2V7a3 3 0 0 1 3-3Zm3 1h7a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-4m0-10h4m-4 4h4"/></svg>
+    <h2 id="remembranceHeading">Morning remembrance</h2>
+  </div>
+  <p class="remembrance-arabic" id="remembranceArabic" lang="ar" dir="rtl"></p>
+  <p class="remembrance-meaning" id="remembranceMeaning" lang="en-GB" dir="ltr"></p>
+  <div class="remembrance-footer">
+    <span id="remembranceSource"></span>
+    <button type="button" class="text-button" id="openRemembrance" aria-haspopup="dialog">Read adhkar <span aria-hidden="true">›</span></button>
+  </div>
+</section>
+</section>
 
 
 
@@ -256,8 +271,10 @@
     </header>
     <div class="occasion-dialog-body">
       <div id="occasionNotes"></div>
-      <h3>References</h3>
+      <h3>Evidence</h3>
       <div id="occasionEvidence"></div>
+      <div id="occasionViews"></div>
+      <div id="occasionReferences"></div>
     </div>
   </dialog>
 </section>
@@ -317,7 +334,9 @@
         <p class="form-note" id="browserNotificationHelp">Keep Salah on screen for these alerts. Tap Play sound to allow audio for this session.</p>
         <button class="secondary-button" id="allowAndroidNotifications" type="button" hidden>Allow notifications</button>
         <button class="secondary-button" id="allowAndroidAlarms" type="button" hidden>Allow exact alarms</button>
+        <button class="secondary-button" id="allowAlarmScreen" type="button" hidden>Allow full-screen alarms</button>
         <button class="secondary-button" data-alert-settings="prayers" type="button" hidden>Prayer times settings</button>
+        <button class="secondary-button" data-alert-settings="prayerAlarm" type="button" hidden>Prayer alarm settings</button>
         <button class="secondary-button" data-alert-settings="reminders" type="button" hidden>Prayer reminders settings</button>
         <button class="secondary-button" data-alert-settings="isha" type="button" hidden>Isha alarm settings</button>
         <button class="secondary-button" data-alert-settings="playback" type="button" hidden>Adhan playback settings</button>
@@ -327,6 +346,7 @@
         <p class="setting-hint" id="androidAlertHelp" hidden></p>
         <p class="setting-hint" id="androidTestStatus" role="status" hidden></p>
         <p class="setting-hint" id="lastAdhanStatus" role="status" hidden></p>
+        <p class="setting-hint" id="lastAlarmScreenStatus" role="status" hidden></p>
       </div>
     </div>
     <section class="reminder-card wake-card" id="wakeCard" aria-labelledby="wakeTitle" hidden>
@@ -352,7 +372,6 @@
         <button class="secondary-button" id="testWake" type="button">Test alarm in 30 seconds</button>
         <button class="secondary-button" id="pauseWake" type="button" hidden>Pause 30 seconds</button>
         <button class="secondary-button" id="wakeNotificationSettings" type="button" hidden>Wake me notification settings</button>
-        <button class="secondary-button" id="allowWakeScreen" type="button" hidden>Allow full-screen alarms</button>
       </div>
       <p class="alert-status" id="wakeStatus" role="status"></p>
       <p class="setting-hint" id="wakeScreenStatus" hidden></p>
@@ -462,7 +481,7 @@
   <aside id="androidPlayback" class="playback-card" hidden>
     <p id="playbackLabel" role="status"></p>
     <div>
-      <button class="secondary-button" id="openWake" type="button" hidden>Alarm screen</button>
+      <button class="secondary-button" id="openAlarm" type="button" hidden>Alarm screen</button>
       <button class="primary-button" id="stopAndroidSound" type="button">Stop sound</button>
     </div>
   </aside>
@@ -496,7 +515,18 @@
     <button class="text-button" id="dismissAccessRecovery" type="button">Not now</button>
   </div>
 </dialog>
+<dialog class="occasion-dialog remembrance-dialog" id="remembranceDialog" aria-labelledby="remembranceTitle">
+  <header class="occasion-dialog-header">
+    <h2 id="remembranceTitle">Remembrance</h2>
+    <button type="button" class="secondary-button" id="closeRemembrance" aria-label="Close remembrance">×</button>
+  </header>
+  <div class="remembrance-switch" role="group" aria-label="Choose a set of adhkar">
+    <button type="button" class="secondary-button" data-remembrance-period="morning" aria-pressed="true">Morning</button>
+    <button type="button" class="secondary-button" data-remembrance-period="evening" aria-pressed="false">Evening</button>
+  </div>
+  <div class="occasion-dialog-body remembrance-list" id="remembranceList"></div>
+</dialog>
 <script src="./locales.js"></script><script src="./region.js"></script><script src="./solar.js"></script><script src="./providers.js"></script><script src="./timetable.js"></script><script src="./hijri.js"></script><script src="./audio.js"></script><script src="./compass.js"></script><script src="./alerts.js"></script><script src="./platform.js"></script>
-<script src="./al-mulk.js"></script><script src="./learn-text.js"></script><script src="./learn-topics.js"></script><script src="./learn-evidence.js"></script><script src="./learn.js"></script><script src="./app.js"></script>
+<script src="./al-mulk.js"></script><script src="./learn-text.js"></script><script src="./learn-topics.js"></script><script src="./learn-evidence.js"></script><script src="./learn.js"></script><script src="./remembrance.js"></script><script src="./app.js"></script>
 </body>
 </html>
