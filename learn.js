@@ -164,6 +164,18 @@
         const topic = unlisted.get(id);
         if (!topic) continue;
         list.append(topicButton(topic, isArabic));
+        if (id === 'remembrance') {
+          const reader = element('button');
+          reader.id = 'openRemembrance';
+          reader.className = 'learn-topic';
+          reader.type = 'button';
+          reader.setAttribute('aria-haspopup', 'dialog');
+          const arrow = element('span', isArabic ? '‹' : '›');
+          arrow.setAttribute('aria-hidden', 'true');
+          reader.append(element('strong', isArabic ? 'أذكار الصباح والمساء' : 'Morning and evening adhkar'),
+            element('small', isArabic ? 'الأذكار ومعانيها والمصادر' : 'Read the adhkar, meanings and sources'), arrow);
+          list.append(reader);
+        }
         unlisted.delete(id);
       }
       if (!list.childElementCount) continue;

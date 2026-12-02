@@ -32,7 +32,6 @@
 </div>
 <div class="notice hidden" id="notice" role="status"></div>
 <div class="dashboard" id="prayerDashboard" hidden>
-<div class="prayer-summary" id="prayerSummary">
 <section aria-label="Upcoming prayer" class="hero-card">
   <div class="hero-top">
     <span class="hero-overline" id="heroHeading">Next prayer</span>
@@ -45,6 +44,7 @@
     </div>
     <div class="hero-digits">
       <div class="hero-time" id="nextPrayerTime">—</div>
+      <p class="hero-date" id="nextPrayerDate" hidden></p>
       <p class="hero-countdown" id="countdown">Calculating times…</p>
     </div>
   </div>
@@ -71,22 +71,8 @@
     <span class="hero-live-time" id="heroLiveTime"></span>
   </div>
 </section>
-</div>
 <section aria-label="Prayer timetable" class="times-panel"><div class="horizon-date-slot" id="horizonDateSlot" hidden></div><div class="panel-head"><div><h2>Timetable</h2></div><span class="tiny-pill" id="timesTag">Local time</span></div><div class="times-list" id="prayerList"><p class="loading">Calculating prayer times…</p></div></section>
-</div>
-<section class="remembrance-card" id="remembranceCard" aria-labelledby="remembranceHeading" hidden>
-  <div class="remembrance-card-heading">
-    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4a3 3 0 0 1 3 3v13l-3-2-3 2V7a3 3 0 0 1 3-3Zm3 1h7a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-4m0-10h4m-4 4h4"/></svg>
-    <h2 id="remembranceHeading">Morning remembrance</h2>
-  </div>
-  <p class="remembrance-arabic" id="remembranceArabic" lang="ar" dir="rtl"></p>
-  <p class="remembrance-meaning" id="remembranceMeaning" lang="en-GB" dir="ltr"></p>
-  <div class="remembrance-footer">
-    <span id="remembranceSource"></span>
-    <button type="button" class="text-button" id="openRemembrance" aria-haspopup="dialog">Read adhkar <span aria-hidden="true">›</span></button>
-  </div>
-</section>
-</section>
+</div></section>
 
 
 
@@ -331,6 +317,10 @@
       <p class="setting-hint">The Isha reminder gives you 10 minutes’ notice before the preferred time. If you use the first third as your cutoff, it reminds you of that cutoff.</p>
       <div class="phone-notification-controls">
         <h3>Phone notifications</h3>
+        <div id="prayerStatusControl" hidden>
+          <label class="tracking-toggle"><input id="showPrayerStatus" type="checkbox"/><strong>Prayer status notification</strong></label>
+          <p class="setting-hint">Shows the current prayer, when it ends and a countdown to the next prayer.</p>
+        </div>
         <p class="form-note" id="browserNotificationHelp">Keep Salah on screen for these alerts. Tap Play sound to allow audio for this session.</p>
         <button class="secondary-button" id="allowAndroidNotifications" type="button" hidden>Allow notifications</button>
         <button class="secondary-button" id="allowAndroidAlarms" type="button" hidden>Allow exact alarms</button>
@@ -340,6 +330,7 @@
         <button class="secondary-button" data-alert-settings="reminders" type="button" hidden>Prayer reminders settings</button>
         <button class="secondary-button" data-alert-settings="isha" type="button" hidden>Isha alarm settings</button>
         <button class="secondary-button" data-alert-settings="playback" type="button" hidden>Adhan playback settings</button>
+        <button class="secondary-button" data-alert-settings="prayerStatus" type="button" hidden>Prayer status settings</button>
         <button class="secondary-button" id="openAndroidBattery" type="button" hidden>Open Salah battery settings</button>
         <button class="secondary-button" id="testNotification" type="button" hidden>Allow notifications</button>
         <p class="form-note" id="notificationStatus" role="status" hidden></p>
@@ -524,6 +515,7 @@
     <button type="button" class="secondary-button" data-remembrance-period="morning" aria-pressed="true">Morning</button>
     <button type="button" class="secondary-button" data-remembrance-period="evening" aria-pressed="false">Evening</button>
   </div>
+  <select class="remembrance-picker" id="remembrancePicker" aria-label="Jump to a reading" hidden></select>
   <div class="occasion-dialog-body remembrance-list" id="remembranceList"></div>
 </dialog>
 <script src="./locales.js"></script><script src="./region.js"></script><script src="./solar.js"></script><script src="./providers.js"></script><script src="./timetable.js"></script><script src="./hijri.js"></script><script src="./audio.js"></script><script src="./compass.js"></script><script src="./alerts.js"></script><script src="./platform.js"></script>

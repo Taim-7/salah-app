@@ -154,6 +154,11 @@
   });
   const relativeKey = key => key === todayKey() ? 'Today' : key === dayShift(todayKey(), 1) ? 'Tomorrow' :
     dateAtNoonUTC(key).toLocaleDateString(uiLocale, { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' });
+  const labelledDate = key => {
+    const relative = relativeKey(key);
+    return relative === 'Today' || relative === 'Tomorrow'
+      ? translate(relative) + (isArabic ? '، ' : ', ') + shortDateKey(key) : relative;
+  };
   const isBetween = (t, a, b) => a && b && t >= a.getTime() && t < b.getTime();
   let selectedKey = todayKey();
   let browsing = false, dayInfo = null, lastListRefresh = 0;
@@ -362,9 +367,6 @@
     $('locationPrompt').hidden = !!currentPlace;
     $('liveLocationStatus').textContent = message;
     $('prayerDashboard').hidden = !currentPlace;
-    const remembrance = $('remembranceCard');
-    if (currentPlace && remembrance.parentElement !== $('prayerSummary')) $('prayerSummary').append(remembrance);
-    if (!currentPlace && remembrance.parentElement === $('prayerSummary')) $('prayerDashboard').after(remembrance);
     $('qiblaView').hidden = !currentPlace;
     $('qiblaLocationPrompt').hidden = !!currentPlace;
     $('qiblaGPSStatus').textContent = message;
@@ -387,11 +389,6 @@
     $('hijriDate').hidden = !label;
   }
   function getDay(key) { return getActiveDay(key); }
-
-  function refreshRemembrance(now = Date.now()) {
-    const key = todayKey();
-    SalahRemembrance.update(key, key === selectedKey ? dayInfo : getDay(key), now);
-  }
 
   const ishaDeadline = day => SalahTimetable.ishaDeadline(day, cfg.ishaLimit);
   const ishaHasWindow = day => SalahTimetable.ishaHasWindow(day, cfg.ishaLimit);
@@ -490,20 +487,24 @@
     const currentIndex = current ? sorted.reduce((index,e,i) => e.at <= now ? i : index, -1) : -1;
     const nextIndex = current ? sorted.findIndex(e => e.at > now && e.name?.key !== 'sunrise' &&
       (e.name?.key !== 'isha' || ishaHasWindow(t))) : -1;
+    const nextPrayerIndex = current && currentHero
+      ? sorted.findIndex(e => e.name?.key === currentHero.prayer && +e.at === +currentHero.at) : -1;
     const list = $('prayerList');
     list.innerHTML = sorted.map((e,i) => {
       const phase = current ? (i === currentIndex ? (e.kind === 'prayer' ? 'is-now' : 'is-current-marker') :
         i === nextIndex ? 'is-next' : i < currentIndex ? 'is-past' : 'is-future') : '';
       const activeRange = current && isBetween(now, e.at, e.end);
       const isCurrent = activeRange || (preferredNow ? e === thirds : e.name && e.name.key === currentPrayer);
+      const upcomingPrayer = i === nextPrayerIndex;
       const dimmed = current && !isCurrent && !activeRange && (e.end || e.at) <= now;
       const extra = e.end ? `<span class="range-label">to ${fmt(e.end)}</span>` : '';
       const eventDate = dateParts(e.at, currentPlace.timeZone);
       const showDate = e.kind === 'night' || eventDate !== selectedKey;
-      const following = showDate ? '<span class="next-day">' + shortDateKey(eventDate) + '</span>' : '';
+      const following = showDate ? '<span class="next-day">' + labelledDate(eventDate) + '</span>' : '';
       const label = isCurrent ? '<span class="phase-pill current-pill">CURRENT</span>' :
-        i === nextIndex ? '<span class="phase-pill next-pill">NEXT</span>' : '';
-      return `<div class="time-row ${e.kind === 'prayer' ? 'prayer-entry' : e.kind === 'night' ? 'night-summary' : 'avoid-entry'} ${phase}${dimmed ? ' is-elapsed' : ''} ${isCurrent ? 'current-prayer' : ''} ${activeRange ? 'within-range' : ''}" data-event="${e.name?.key || e.kind}" data-event-time="${e.at.getTime()}">
+        i === nextIndex ? '<span class="phase-pill next-pill">NEXT</span>' :
+        upcomingPrayer ? '<span class="phase-pill next-pill">NEXT PRAYER</span>' : '';
+      return `<div class="time-row ${e.kind === 'prayer' ? 'prayer-entry' : e.kind === 'night' ? 'night-summary' : 'avoid-entry'} ${phase}${dimmed ? ' is-elapsed' : ''} ${isCurrent ? 'current-prayer' : ''} ${upcomingPrayer ? 'next-prayer' : ''} ${activeRange ? 'within-range' : ''}" data-event="${e.name?.key || e.kind}" data-event-time="${e.at.getTime()}">
         <span class="time-icon">${svgIcon(e.name?.icon || e.icon)}</span>
         <div class="time-text"><div class="time-name">${e.title}${e.estimated ? '<span class="estimate-dot">EST.</span>' : ''}${label}</div><div class="time-desc">${e.desc}</div></div>
         <div class="time-data"><time class="time-value" datetime="${e.at.toISOString()}">${fmt(e.at)}</time>${extra}${following}</div>
@@ -590,7 +591,7 @@
     const second = remaining % 60;
     const timer = hour + ':' + String(minute).padStart(2, '0') + ':' + String(second).padStart(2, '0');
     $('countdown').classList.add('is-counting');
-    $('countdown').textContent = translate('In {timer}', { timer }) + currentHero.following + currentHero.estimated;
+    $('countdown').textContent = translate('In {timer}', { timer }) + currentHero.estimated;
   }
   function setHero(event, now, otherDate = false) {
     currentHero = null;
@@ -600,11 +601,12 @@
     $('nextPrayerArabic').textContent = event?.ar || '';
     $('nextPrayerArabic').hidden = isArabic || !event?.ar;
     $('nextPrayerTime').textContent = fmt(event?.at);
+    $('nextPrayerDate').hidden = !event;
+    $('nextPrayerDate').textContent = event ? labelledDate(dateParts(event.at, currentPlace.timeZone)) : '';
     if (!event) { $('countdown').textContent = 'No upcoming time available'; return; }
     const estimated = event.estimated ? ' · ' + translate('estimate') : '';
     if (otherDate) { $('countdown').textContent = translate('First listed prayer') + estimated; return; }
-    currentHero = { at:event.at, estimated,
-      following:dateParts(event.at, currentPlace.timeZone) !== selectedKey ? ' · ' + translate('Tomorrow').toLowerCase() : '' };
+    currentHero = { at:event.at, prayer:event.key, estimated };
     updateCountdown(+now);
   }
   function prayerEvent(day, prayer) {
@@ -671,7 +673,6 @@
     $('offlineIndicator').hidden=navigator.onLine !== false;
     renderDate();
     dayInfo = getDay(selectedKey);
-    if (!$('today').hidden) refreshRemembrance();
     checkPrayerReminders();
     renderHijriDate();
     if (comparisonOpen()) renderComparison();
@@ -685,7 +686,7 @@
       $('prayerList').innerHTML = currentPlace ? '<p class="loading">Times unavailable for this date and location.</p>' : '';
       $('heroLiveMessage').textContent='Timing unavailable'; $('heroLiveTime').textContent='Check date and location'; loadComparison(); return;
     }
-    renderNotice(dayInfo); renderPrayerList(dayInfo); renderHero(dayInfo);
+    renderNotice(dayInfo); renderHero(dayInfo); renderPrayerList(dayInfo);
     loadComparison();
   }
 
@@ -1049,7 +1050,6 @@
       updateSunChart(Date.now());
       if (Date.now() - lastListRefresh >= 15000) renderPrayerList(dayInfo);
     }
-    if (!$('today').hidden) refreshRemembrance();
     if (!$('datesPanel').hidden) renderIslamicDates(localDay);
     checkPrayerReminders();
     if (navigator.onLine && cfg.activeSource === 'moonsighting' &&
@@ -1347,6 +1347,8 @@
           'Dimashqiya is ready as a backup while your selected adhan is unavailable.';
       $('retryAndroidAdhan').hidden = !wantsAdhan || audioReady || nativeStatus?.downloadingAdhan;
       $('browserNotificationHelp').hidden = true;
+      $('prayerStatusControl').hidden = !nativeStatus || typeof nativeStatus.showPrayerStatus !== 'boolean';
+      $('showPrayerStatus').checked = nativeStatus?.showPrayerStatus === true;
       $('allowAndroidNotifications').hidden = !nativeStatus || nativeStatus.notifications;
       $('allowAndroidAlarms').hidden = !nativeStatus || nativeStatus.exact;
       const fullScreenOff = nativeStatus?.wake?.fullScreen === false;
@@ -1356,7 +1358,8 @@
         prayerAlarm: wantsPrayerAlarm && nativeStatus?.prayerAlarmPopOnScreen === false,
         reminders: cfg.reminderEnabled && nativeStatus?.reminderAlerts === false,
         isha: nativeStatus?.ishaAlerts === false,
-        playback: wantsPrayerAlarm && nativeStatus?.adhanControls === false
+        playback: wantsPrayerAlarm && nativeStatus?.adhanControls === false,
+        prayerStatus: nativeStatus?.showPrayerStatus === true && nativeStatus?.prayerStatusAlerts === false
       };
       for (const button of channelButtons) {
         const kind = button.dataset.alertSettings;
@@ -1458,6 +1461,11 @@
     }
   });
   $('allowAndroidNotifications').addEventListener('click', () => native?.send('allowNotifications'));
+  $('showPrayerStatus').addEventListener('change', event => {
+    const show = event.target.checked;
+    native?.send('showPrayerStatus', { show });
+    if (show && nativeStatus?.notifications === false) native?.send('allowNotifications');
+  });
   $('allowAndroidAlarms').addEventListener('click', () => native?.send('allowExact'));
   $('allowAlarmScreen').addEventListener('click', () => native?.send('allowFullScreen'));
   $('retryAndroidAdhan').addEventListener('click', () => native?.send('prepareAdhan'));
@@ -1596,17 +1604,26 @@
       const cached = readCached(activeSource, key, place);
       return cached?.retrievedAt || (canUseFallback(key, place) ? 'fallback' : 'pending');
     }) : [];
-    const signature = JSON.stringify([place, settings, today, provider]);
+    const signature = JSON.stringify([place, settings, today, provider, cfg.language]);
     if (signature === lastPlanSignature) return;
     lastPlanSignature = signature;
     const events = collectPrayerAlerts(days, place).filter(alert => alert.until > now)
       .map(alert => SalahAlerts.androidEvent(alert, cfg));
-    const remembranceDays = days.flatMap(key => {
+    const widgetDays = days.flatMap(key => {
       const day = getActiveDay(key, place);
-      return day.valid && day.fajr && day.asr ? [[key, +day.fajr, +day.asr]] : [];
+      if (!day.valid) return [];
+      return [{
+        date:key,
+        times:names.map(prayer => +day[prayer.key] || 0),
+        estimated:names.map(prayer => !!day.sourceFallback || isEstimated(day, prayer.key)),
+        ishaEnd:ishaHasWindow(day) ? +ishaDeadline(day) : 0,
+        sunset:+(day.trueSunset || day.maghrib) || 0,
+        hijri:SalahHijri.label(key, cfg.language),
+        nextHijri:SalahHijri.label(dayShift(key, 1), cfg.language)
+      }];
     });
     const waitingProvider = provider.slice(1).includes('pending');
-    native.send('replacePlan', { place, settings, events, remembranceDays, waitingProvider, generatedAt:now });
+    native.send('replacePlan', { place, settings, events, widgetDays, widgetPlace:displayLocation(place), waitingProvider, generatedAt:now });
   }
   function describePrayerAlert(alert, now) {
     const { kind, event, target, day } = alert;
@@ -2564,7 +2581,7 @@
       $(id).hidden = name !== target;
     }
     if (target !== 'dates' && occasionDialog.open) occasionDialog.close();
-    if (target !== 'today') SalahRemembrance.close();
+    if (target !== 'learn') SalahRemembrance.close();
     document.querySelectorAll('[data-screen-target]').forEach(button => {
       const active = button.dataset.screenTarget === target;
       button.classList.toggle('is-active', active);
@@ -2572,7 +2589,6 @@
       button.tabIndex = active ? 0 : -1;
     });
     if (target === 'today' && dayInfo?.valid) { renderHijriDate(); renderHero(dayInfo); renderPrayerList(dayInfo); updateSunChart(Date.now()); }
-    if (target === 'today') refreshRemembrance();
     if (target === 'settings') {
       showSettings();
       if (comparisonOpen()) renderComparison();
@@ -2590,15 +2606,26 @@
     }
     window.scrollTo({top:0,behavior:'instant'});
   }
-  $('openRemembrance').addEventListener('click', SalahRemembrance.open);
-  function openWidgetScreen(screen) {
-    showScreen('today');
-    if (screen === 'remembrance') SalahRemembrance.open();
-    else SalahRemembrance.close();
+  function openRemembrance(period, entry) {
+    SalahRemembrance.open(period || SalahRemembrance.periodAt(getDay(todayKey()), Date.now()), entry);
   }
-  window.addEventListener('hashchange', () => {
-    if (location.hash === '#remembrance') openWidgetScreen('remembrance');
-  });
+  $('openRemembrance').addEventListener('click', () => openRemembrance());
+  function openWidgetScreen(screen) {
+    const reader = /^remembrance(?:-(morning|evening)(?:\/([a-z0-9-]{1,40}))?)?$/.exec(screen);
+    if (reader) {
+      showScreen('learn');
+      SalahLearn.close();
+      openRemembrance(reader[1], reader[2]);
+      return true;
+    }
+    if (screen !== 'today') return false;
+    showScreen(screen);
+    return true;
+  }
+  function openRemembranceLink() {
+    return openWidgetScreen(location.hash.slice(1));
+  }
+  window.addEventListener('hashchange', openRemembranceLink);
   document.querySelector('.app-dock').addEventListener('click', e => {
     const button = e.target.closest('button[data-screen-target]');
     if (button) showScreen(button.dataset.screenTarget);
@@ -2766,8 +2793,7 @@
     native.send('setLanguage', { language:cfg.language });
     native.send('setAdhanVolume', { volume:Math.round(cfg.soundVolume) });
   }
-  if (location.hash === '#remembrance') openWidgetScreen('remembrance');
-  else showScreen(location.hash.slice(1));
+  if (!openRemembranceLink()) showScreen(location.hash.slice(1));
   cacheAdhansAutomatically();
 
   window.addEventListener('online', () => { $('offlineIndicator').hidden=true; failedOnline.clear(); loadComparison(); void cacheAdhansAutomatically(); });

@@ -107,32 +107,27 @@ svg { display: block; }
 }
 .location-prompt p { color: var(--muted); font-size: 13px; line-height: 1.45; }
 .dashboard { display: grid; gap: var(--gap); }
-.prayer-summary { display: grid; min-width: 0; gap: var(--gap); }
-.remembrance-card {
-  min-width: 0; padding: clamp(13px, 3vw, 20px); border: 1px solid var(--line); border-radius: var(--radius);
-  background: var(--panel); box-shadow: var(--shadow);
-}
-#today > .remembrance-card { margin-block-start: var(--gap); }
-.remembrance-card-heading { display: flex; align-items: center; gap: 9px; }
-.remembrance-card-heading svg { flex: 0 0 23px; height: 23px; color: var(--accent); }
-.remembrance-card-heading h2 { font-size: clamp(16px, 3vw, 20px); }
-.remembrance-arabic { margin-block-start: 8px; font-size: clamp(18px, 4.5vw, 22px); line-height: 1.85; text-align: start; }
-.remembrance-meaning { margin-block-start: 5px; color: var(--muted); line-height: 1.45; }
-.remembrance-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0 9px; margin-block-start: 5px; }
-.remembrance-footer > span { font-size: 12px; color: var(--muted); }
-.remembrance-footer .text-button { min-height: 44px; margin-inline-start: auto; padding-inline: 6px 0; }
-html[dir="rtl"] #openRemembrance > span { display: inline-block; transform: scaleX(-1); }
-body[data-layout="timeline"] .remembrance-card { border-inline-start: 2px solid var(--accent); }
-body[data-layout="horizon"] .remembrance-card { background: radial-gradient(ellipse at 80% 0%, var(--wash), transparent 70%), var(--panel); }
+.remembrance-arabic { margin-block-start: 12px; font-size: clamp(18px, 4.5vw, 22px); line-height: 1.85; text-align: start; }
+.remembrance-transliteration { color: var(--ink); font-size: clamp(15px, 4vw, 17px); font-weight: 590; line-height: 1.62; }
+.remembrance-reading { margin-block: 12px 10px; padding: 10px 12px; background: var(--accent-deep); border-inline-start: 2px solid var(--accent); border-radius: 6px; }
+.remembrance-label { display: block; margin-block-end: 3px; color: var(--accent); font-size: 11px; font-weight: 700; }
+.remembrance-meaning { color: var(--muted); font-size: 14px; line-height: 1.52; }
+.remembrance-footer { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-block-start: 12px; padding-block-start: 9px; border-block-start: 1px solid var(--line); font-size: 12px; }
 .remembrance-dialog .occasion-dialog-header { align-items: center; }
 #closeRemembrance { min-width: 44px; min-height: 44px; padding: 0; font-size: 23px; line-height: 1; }
-.remembrance-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; padding: 12px 15px 0; }
-.remembrance-switch button { min-height: 44px; }
+.remembrance-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin: 10px 15px 0; padding: 3px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.remembrance-switch button { min-height: 44px; border: 1px solid transparent; border-radius: 8px; background: transparent; }
 .remembrance-switch button[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); background: var(--accent-deep); }
-.remembrance-list { display: grid; gap: 10px; }
-.remembrance-entry { padding: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--inset-radius); }
-.remembrance-list .remembrance-entry h3 { margin: 0; font-size: 15px; }
-.remembrance-entry p { overflow-wrap: break-word; }
+.remembrance-picker { width: calc(100% - 30px); margin: 8px 15px 0; min-height: 44px; }
+.remembrance-list { display: grid; gap: 12px; }
+.remembrance-entry { padding: clamp(12px, 3.5vw, 18px); scroll-margin-block: 10px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--inset-radius); }
+.remembrance-entry.remembrance-selected { border-color: var(--accent); }
+.remembrance-entry header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px; }
+.remembrance-list .remembrance-entry h3 { margin: 0; font-size: clamp(15px, 4.2vw, 19px); }
+.remembrance-repeat { padding: 3px 7px; border-radius: 6px; color: var(--accent); background: var(--accent-deep); font-size: 11px; font-weight: 650; }
+.remembrance-entry p { overflow-wrap: break-word; white-space: pre-line; }
+.remembrance-note { color: var(--muted); font-size: 12px; margin-block-start: 8px; }
+.occasion-dialog.remembrance-dialog { width: min(calc(100% - 28px), 655px); }
 .hero-card, .times-panel, .qibla-panel, .fasting-panel, .dates-panel, .sound-panel, .settings-screen {
   min-width: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); box-shadow: var(--shadow);
 }
@@ -148,6 +143,7 @@ body[data-layout="horizon"] .remembrance-card { background: radial-gradient(elli
 .hero-name { font-size: clamp(31px, 7vw, 53px); letter-spacing: -.055em; line-height: 1.08; font-weight: 730; }
 .hero-digits { display: grid; gap: 3px; text-align: right; }
 .hero-time { color: var(--ink); font-size: clamp(19px, 5.4vw, 28px); font-variant-numeric: tabular-nums; font-weight: 720; line-height: 1.2; }
+.hero-date { color: var(--muted); font-size: 12px; font-weight: 600; }
 .hero-countdown { color: var(--accent); font-variant-numeric: tabular-nums; font-size: 12px; }
 .hero-countdown.is-counting { font-size: clamp(15px, 4.4vw, 23px); font-weight: 680; line-height: 1.2; }
 .hero-bottom { align-items: center; margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); flex-wrap: wrap; }
@@ -172,8 +168,8 @@ body[data-layout="horizon"] .remembrance-card { background: radial-gradient(elli
 }
 .time-row.night-summary { background: var(--shade); }
 .time-row.prayer-entry { background: var(--raised); border-color: var(--line); }
-.time-row.current-prayer, .time-row.is-next.prayer-entry { background: var(--accent-deep); border-color: var(--accent); }
-.time-row.night-summary:is(.current-prayer,.is-next) { background: var(--accent-deep); border-color: var(--accent); }
+.time-row.current-prayer:is(.prayer-entry,.night-summary) { background: color-mix(in srgb, var(--accent) 19%, var(--panel)); border-color: var(--accent); }
+.time-row:is(.is-next,.next-prayer):is(.prayer-entry,.night-summary) { border-color: var(--accent); border-style: dashed; }
 .time-row.within-range { border-color: var(--warm); }
 .time-row.avoid-entry:is(.within-range,.is-next) { border-color: #ff9d97; }
 .avoid-entry .phase-pill { color: #ffb4ae; }
@@ -191,6 +187,8 @@ body[data-layout="horizon"] .remembrance-card { background: radial-gradient(elli
 .time-value { font-size: 15px; font-weight: 740; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .range-label, .next-day { display: block; font-size: 10px; color: var(--muted); white-space: nowrap; }
 .phase-pill, .estimate-dot { font-size: 8px; font-weight: 720; letter-spacing: .045em; border-radius: 5px; background: var(--shade); color: var(--accent); padding: 2px 4px; }
+.time-row:is(.prayer-entry,.night-summary) .current-pill { background: var(--accent); color: var(--bg); }
+.time-row:is(.prayer-entry,.night-summary) .next-pill { background: transparent; border: 1px solid currentColor; }
 .estimate-dot { color: var(--secondary); }
 .study-links { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); margin-top: 14px; padding-top: 10px; }
 .study-links summary { color: var(--ink); font-weight: 650; cursor: pointer; min-height: 29px; }
@@ -583,7 +581,7 @@ body[data-layout="timeline"] .time-row.prayer-entry::before {
   border-radius: 50%; background: var(--panel); border: 2px solid var(--row-icon);
 }
 body[data-layout="timeline"] .prayer-entry:is(.is-past,.is-now,.current-prayer)::before { background: var(--row-icon); }
-body[data-layout="timeline"] .prayer-entry:is(.is-next,.current-prayer)::before { box-shadow: 0 0 0 3px var(--accent-deep); }
+body[data-layout="timeline"] .prayer-entry:is(.is-next,.next-prayer,.current-prayer)::before { box-shadow: 0 0 0 3px var(--accent-deep); }
 body[data-layout="timeline"] .fast-day { border-radius: 5px; }
 body[data-layout="timeline"] :is(.sound-card,.reminder-card,.fasting-detail) { border-inline-start: 2px solid var(--accent); }
 
@@ -627,7 +625,8 @@ body[data-layout="horizon"] .hero-name { font-size: clamp(19px, 4.8vw, 27px); }
 #sunPosition { fill: var(--ink); }
 #sunPositionHalo { fill: var(--accent); opacity: .30; }
 body[data-layout="horizon"] .time-row.prayer-entry { border-radius: 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; }
-body[data-layout="horizon"] .time-row:is(.current-prayer,.is-next).prayer-entry { border-radius: 11px; border: 1px solid var(--accent); background: var(--accent-deep); }
+body[data-layout="horizon"] .time-row.current-prayer.prayer-entry { border-radius: 11px; border: 1px solid var(--accent); background: color-mix(in srgb, var(--accent) 19%, var(--panel)); }
+body[data-layout="horizon"] .time-row:is(.is-next,.next-prayer).prayer-entry { border-radius: 11px; border: 1px dashed var(--accent); }
 body[data-layout="horizon"] .fasting-detail { background: radial-gradient(ellipse at 10% 0%, var(--glow), transparent 75%), var(--bg); }
 body[data-layout="horizon"] :is(.fasting-panel,.dates-panel,.sound-panel,.settings-screen) { background: radial-gradient(ellipse at 100% 0%, var(--wash), transparent 60%), var(--panel); }
 

@@ -7,10 +7,7 @@
 Choose a set of adhkar|اختر مجموعة الأذكار
 Close remembrance|إغلاق الأذكار
 Evening|المساء
-Evening remembrance|أذكار المساء
 Morning|الصباح
-Morning remembrance|أذكار الصباح
-Read adhkar|اقرأ الأذكار
 Remembrance|الأذكار
 Repeat {count} times|التكرار: {count}
 Loading remembrance…|جارٍ تحميل الأذكار…
@@ -183,6 +180,10 @@ Open the icon page in Safari to add it to your Home Screen.|افتح صفحة ا
 Other dates for worship|مواسم عبادة أخرى
 Pause 30 seconds|إيقاف مؤقت لمدة 30 ثانية
 Phone notifications|إشعارات الهاتف
+Jump to a reading|انتقل إلى ذكر
+Prayer status notification|إشعار حالة الصلاة
+Shows the current prayer, when it ends and a countdown to the next prayer.|يعرض الصلاة الحالية ووقت انتهائها والوقت المتبقي حتى الصلاة القادمة.
+Prayer status settings|إعدادات إشعار حالة الصلاة
 Play sound|تشغيل الصوت
 Prayer alarm settings|إعدادات منبّهات الصلاة
 Prayer reminders settings|إعدادات تذكيرات الصلاة
@@ -436,6 +437,7 @@ Move away from metal and magnetic cases, then try again.|ابتعد عن الم�
 Move away from metal and remove any magnetic case, then check again.|ابتعد عن المعدن وانزع الغطاء المغناطيسي ثم جرّب مجدداً.
 Move the phone slightly to refresh the reading.|حرّك الهاتف قليلاً لتحديث القراءة.
 NEXT|التالي
+NEXT PRAYER|الصلاة القادمة
 NEXT PRAYER|الصلاة التالية
 NEXT TIMETABLED PRAYER|الصلاة التالية في الجدول
 Night|الليل
