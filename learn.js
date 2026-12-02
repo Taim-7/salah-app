@@ -46,7 +46,14 @@
     const block = element('blockquote');
     block.className = 'lesson-evidence';
     block.append(language(element('p', quote.ar), 'ar'));
-    if (!isArabic) block.append(language(element('p', quote.en), 'en'));
+    if (!isArabic) {
+      if (quote.transliteration) {
+        const words = element('p', quote.transliteration);
+        words.className = 'lesson-pronunciation';
+        block.append(words);
+      }
+      block.append(language(element('p', quote.en), 'en'));
+    }
     if (quote.name) {
       const name = isArabic ? quote.arName || SalahLocale.arabicReference(quote.name) : quote.name;
       block.append(element('cite', name));
@@ -115,14 +122,29 @@
       const quotes = section.evidence || existingEvidence;
       for (const proof of quotes || []) card.append(renderEvidence(proof, isArabic));
     }
+    if (section.related?.length) {
+      const links = element('div');
+      links.className = 'lesson-related';
+      for (const id of section.related) {
+        const topic = window.SalahLessons.find(candidate => candidate.id === id);
+        if (!topic) continue;
+        const button = element('button', isArabic ? topic.arTitle : topic.title);
+        button.type = 'button';
+        button.addEventListener('click', () => open(topic, null, isArabic));
+        links.append(button);
+      }
+      card.append(links);
+    }
     if (section.comparisons?.length) card.append(renderComparisons(section.comparisons, isArabic));
     if (section.refs?.length) card.append(referencePanel(section.refs, isArabic));
     return card;
   }
 
   function open(topic, button, isArabic) {
-    activeTopic = button;
-    topicListScroll = window.scrollY;
+    if (button) {
+      activeTopic = button;
+      topicListScroll = window.scrollY;
+    }
     title.textContent = isArabic ? topic.arTitle : topic.title;
     const evidence = window.SalahLessonEvidence[topic.id];
     content.replaceChildren(...topic.sections.map((section, i) => renderSection(section, isArabic, evidence?.[i])));

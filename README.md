@@ -4,7 +4,7 @@ Salah is a prayer timetable for the UK and Ireland. It shows local prayer times,
 
 The timetable uses a 12-hour clock. The red Forbidden rows show when to avoid general voluntary prayer. The night runs from Maghrib to the next Fajr. The timetable marks the first third and the selected end of Isha, and shows the preferred Isha window when it is available. [Ibn ‘Uthaymin’s explanation](https://old.binothaimeen.net/content/11812)
 
-The app starts in English. You can change the language to Arabic in Settings, including place names and GPS labels. In English lessons and date details, Arabic verses and narrations appear above their English meanings. Open Scholarly views to compare rulings. Open References in Learn or Further reading in Dates for source links.
+The app starts in English. You can change the language to Arabic in Settings, including place names and GPS labels. In English lessons and date details, Arabic verses and narrations appear above their English meanings. Some short prayer phrases also show how to say them. Related lessons open from the buttons below the relevant steps. Open Scholarly views to compare rulings. Open References in Learn or Further reading in Dates for source links.
 
 In Learn, open Morning and evening adhkar and choose the time you want to read for. Open Remembrance to read du‘as and dhikr without a set time. Both readers show Arabic, transliteration and English meaning in English mode. Arabic mode shows the Arabic text. Read Background where it appears for the story behind a reading. The address ending in #remembrance opens the first reader. Use #remembrance-general to open the second.
 

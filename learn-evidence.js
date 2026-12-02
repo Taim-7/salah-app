@@ -1,13 +1,17 @@
 (() => {
   'use strict';
 
-  const proof = (name, ar, en) => ({ name, ar, en });
+  const proof = (name, ar, en, transliteration) => ({ name, ar, en, transliteration });
   const tawhid = 'لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ';
   const tawhidMeaning = 'None has the right to be worshipped except Allah alone, without partner. To Him belong the dominion and all praise, and He has power over all things.';
-  const glorifying = proof('Muslim 772','سُبْحَانَ رَبِّيَ الْعَظِيمِ · سُبْحَانَ رَبِّيَ الْأَعْلَى','Glory be to my Lord, the Magnificent · Glory be to my Lord, the Most High.');
-  const bowForgiveness = proof('Al-Bukhari 794','سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي','Glory and praise be to You, O Allah, our Lord. O Allah, forgive me.');
+  const bowGlorifying = proof('Muslim 772','سُبْحَانَ رَبِّيَ الْعَظِيمِ',
+    'Glory be to my Lord, the Magnificent.', 'Subhaana rabbiyal-‘azeem.');
+  const prostrationGlorifying = proof('Muslim 772','سُبْحَانَ رَبِّيَ الْأَعْلَى',
+    'Glory be to my Lord, the Most High.', 'Subhaana rabbiyal-a‘laa.');
+  const bowForgiveness = proof('Al-Bukhari 794','سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي',
+    'Glory and praise be to You, O Allah, our Lord. O Allah, forgive me.', 'Subhaanakal-laahumma rabbanaa wa bihamdik, Allaahummaghfir lee.');
   const muadhDua = proof('Abu Dawud 1522','اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ',
-    'O Allah, help me remember You, thank You and worship You well.');
+    'O Allah, help me remember You, thank You and worship You well.', 'Allaahumma a‘innee ‘alaa dhikrika wa shukrika wa husni ‘ibaadatik.');
 
   window.SalahLessonEvidence = {
     wudu:[
@@ -33,12 +37,14 @@
       [proof('Al-Bukhari 631','صَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي','Pray as you have seen me pray.')],
       [
         proof('Al-Bukhari 756','لَا صَلَاةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ','There is no prayer for the person who does not recite the Opening of the Book.'),
-        glorifying, bowForgiveness,
+        bowGlorifying, bowForgiveness,
         proof('Al-Bukhari 799','رَبَّنَا وَلَكَ الْحَمْدُ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ','Our Lord, all praise belongs to You, abundant, good and blessed praise.'),
         proof('Al-Bukhari 812','أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعَةِ أَعْظُمٍ: عَلَى الْجَبْهَةِ، وَأَشَارَ بِيَدِهِ عَلَى أَنْفِهِ، وَالْيَدَيْنِ وَالرُّكْبَتَيْنِ وَأَطْرَافِ الْقَدَمَيْنِ',
           'I was commanded to prostrate on seven points. The forehead, and he pointed to his nose, both hands, both knees and the ends of the feet.'),
+        prostrationGlorifying,
         proof('Muslim 482','أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ فَأَكْثِرُوا الدُّعَاءَ','A servant is nearest to his Lord while prostrating, so make abundant supplication.'),
-        proof('Abu Dawud 874','رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي','My Lord, forgive me. My Lord, forgive me.'),
+        proof('Abu Dawud 874','رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي',
+          'My Lord, forgive me. My Lord, forgive me.', 'Rabbighfir lee, rabbighfir lee.'),
         proof('Al-Bukhari 831','التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ',
           'All greetings, prayers and good things belong to Allah. Peace, Allah’s mercy and His blessings be upon you, O Prophet. Peace be upon us and upon Allah’s righteous servants. I bear witness that none has the right to be worshipped except Allah and that Muhammad is His servant and Messenger.'),
         proof('Al-Bukhari 3370','اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ',
@@ -90,14 +96,16 @@
         proof('Al-Bukhari 744','اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنْ خَطَايَايَ كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْنِي مِنْ خَطَايَايَ بِالثَّلْجِ وَالْمَاءِ وَالْبَرَدِ',
           'O Allah, put distance between me and my sins as You put distance between east and west. Cleanse me of my sins as a white garment is cleansed of dirt. Wash me of my sins with snow, water and hail.'),
         proof('Abu Dawud 775','سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلَا إِلَهَ غَيْرُكَ',
-          'Glory and praise be to You, O Allah. Blessed is Your name and exalted is Your majesty. None has the right to be worshipped except You.')
+          'Glory and praise be to You, O Allah. Blessed is Your name and exalted is Your majesty. None has the right to be worshipped except You.',
+          'Subhaanakal-laahumma wa bihamdik, wa tabaarakasmuk, wa ta‘aalaa jadduk, wa laa ilaaha ghayruk.')
       ],
       [
-        glorifying, bowForgiveness,
-        proof('Muslim 487','سُبُّوحٌ قُدُّوسٌ رَبُّ الْمَلَائِكَةِ وَالرُّوحِ','Perfectly Glorified, Perfectly Holy, Lord of the angels and the Spirit.')
+        bowGlorifying, bowForgiveness,
+        proof('Muslim 487','سُبُّوحٌ قُدُّوسٌ رَبُّ الْمَلَائِكَةِ وَالرُّوحِ',
+          'Perfectly Glorified, Perfectly Holy, Lord of the angels and the Spirit.', 'Subboohun quddoosun rabbul-malaa’ikati war-rooh.')
       ],
       [
-        proof('Muslim 772','سُبْحَانَ رَبِّيَ الْأَعْلَى','Glory be to my Lord, the Most High.'),
+        prostrationGlorifying,
         proof('Muslim 483','اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَتَهُ وَسِرَّهُ',
           'O Allah, forgive all my sins, the small and the great, the first and the last, the open and the secret.'),
         proof('Muslim 482','أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ فَأَكْثِرُوا الدُّعَاءَ','A servant is nearest to his Lord while prostrating, so make abundant supplication.')

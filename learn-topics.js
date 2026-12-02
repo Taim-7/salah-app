@@ -14,11 +14,11 @@
       arDescription:'إدراك الركعة، وإتمام ما فات، والدخول المتأخر في صلاة الجمعة',
       sections:[
         {
-          title:'Join the imam where you find him', arTitle:'ادخل مع الإمام على حاله',
-          en:`Walk to prayer calmly, even when it has started. Join the row and say the opening takbeer while standing if able. Then follow the imam in the position he is in. You can join while he is sitting or prostrating. Count a rak’ah when you catch its bow.
+          title:'What to do when you arrive', arTitle:'ماذا تفعل عند الوصول؟',
+          en:`Walk to prayer calmly. Join the row and say ‘Allahu akbar’ to start your prayer, standing if you can. Then join the imam in whatever position he is in, even if he is sitting or prostrating.
 
-Count what you catch as the start of your own prayer. If you catch only the last rak’ah of Isha, that is your first. After the imam finishes, pray your second and sit for the first tashahhud. Then pray your third and fourth.`,
-          ar:`امشِ إلى الصلاة بسكينة ولو بدأت. ادخل في الصف وكبّر تكبيرة الإحرام قائماً إن استطعت. ثم تابع الإمام على الحال التي وجدته عليها ولو كان جالساً أو ساجداً. وتُحسب لك الركعة بإدراك ركوعها.
+Start counting from the first rak’ah you catch. For example, if you catch only the last rak’ah of Isha, count it as your first. Once the imam gives the salaam, stand and pray your second rak’ah, then sit for the first tashahhud. After that, pray your third and fourth rak’ahs.`,
+          ar:`امشِ إلى الصلاة بسكينة. ادخل في الصف وكبّر تكبيرة الإحرام قائماً إن استطعت. ثم تابع الإمام على الحال التي وجدته عليها ولو كان جالساً أو ساجداً.
 
 احسب ما أدركته أول صلاتك. إذا أدركت آخر ركعة من العشاء فهي الأولى لك. فإذا سلّم الإمام، صلِّ الثانية واجلس للتشهد الأول، ثم أتمّ الثالثة والرابعة.`,
           evidence:[evidence('Sahih al-Bukhari 635', 'فَمَا أَدْرَكْتُمْ فَصَلُّوا، وَمَا فَاتَكُمْ فَأَتِمُّوا', 'Pray the part you catch and complete the part you missed.')],
@@ -27,15 +27,15 @@ Count what you catch as the start of your own prayer. If you catch only the last
             source('Ibn Baz · The latecomer’s first rak’ah','ابن باز · ما أول صلاة المسبوق؟','https://binbaz.org.sa/fatwas/15490/%D9%85%D8%A7-%D8%A7%D9%88%D9%84-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%A8%D9%88%D9%82')]
         },
         {
-          title:'Catching the bow', arTitle:'إدراك الركعة بالركوع',
+          title:'If the imam is already bowing', arTitle:'إذا وجدت الإمام راكعاً',
           en:`If the imam is already bowing, say the opening takbeer while standing. Then bow. Saying a second takbeer as you bend is recommended.
 
-Most scholars count the rak’ah if you reach the bow before the imam rises. You are excused from reciting Al-Fatihah when you missed the standing. If the imam rises before you reach the bow, follow him and make up that rak’ah after he finishes.
+Most scholars count the rak’ah if you reach the bow before the imam starts rising. On that view, you are excused from reciting Al-Fatihah in this rak’ah. If he starts to rise before you reach the bow, follow him and pray that rak’ah after he gives the salaam.
 
 Enter the row before you bow. The Prophet ﷺ told Abu Bakrah to avoid repeating what he had done when he bowed before reaching the row.`,
           ar:`إذا وجدت الإمام راكعاً، فكبّر تكبيرة الإحرام قائماً ثم اركع. ويستحب أن تكبّر تكبيرة أخرى وأنت تهوي إلى الركوع.
 
-عند جمهور العلماء تُحسب لك الركعة إذا بلغت حد الركوع قبل أن يرفع الإمام منه. وتُعذر عن قراءة الفاتحة هنا لفوات القيام. وإذا رفع الإمام قبل أن تبلغ حد الركوع، فتابعه وأتمّ تلك الركعة بعد سلامه.
+عند جمهور العلماء تُحسب لك الركعة إذا بلغت حد الركوع قبل أن يبدأ الإمام بالرفع منه. وعلى هذا القول تُعذر عن قراءة الفاتحة في هذه الركعة. وإذا بدأ يرفع قبل أن تبلغ حد الركوع، فتابعه وصلِّ تلك الركعة بعد سلامه.
 
 ادخل في الصف قبل الركوع. ونَهى النبي ﷺ أبا بكرة عن تكرار ما فعله حين ركع قبل أن يصل إلى الصف.`,
           evidence:[evidence('Sahih al-Bukhari 783','زَادَكَ اللَّهُ حِرْصًا وَلَا تَعُدْ', 'May Allah increase your eagerness. Do not do that again.')],
@@ -64,7 +64,7 @@ Enter the row before you bow. The Prophet ﷺ told Abu Bakrah to avoid repeating
         },
         {
           title:'Arriving late for Jumu‘ah', arTitle:'إدراك صلاة الجمعة',
-          en:`If you catch the bow of the second rak’ah, you have caught Jumu‘ah. Complete one rak’ah after the imam’s salaam.
+          en:`If you catch the bow in the second rak’ah of Friday prayer, stand after the imam gives the salaam and pray one more rak’ah.
 
 If you arrive after the imam has risen from that bow, join him with the intention of praying Dhuhr. Then stand after his salaam and complete Dhuhr. A resident prays four rak’ahs.`,
           ar:`إذا أدركت ركوع الركعة الثانية فقد أدركت الجمعة. فصلِّ ركعة واحدة بعد سلام الإمام.
@@ -79,41 +79,50 @@ If you arrive after the imam has risen from that bow, join him with the intentio
     },
     {
       id:'sujood-al-sahw', title:'Sujood al-sahw', arTitle:'سجود السهو',
-      description:'What to do after adding, missing or doubting part of a prayer',
+      description:'What to do when you make a mistake or lose count in prayer',
       arDescription:'ما العمل عند الزيادة أو النقص أو الشك في الصلاة؟',
       sections:[
         {
-          title:'Two prostrations for a mistake', arTitle:'سجدتان لجبر السهو',
-          en:`Sujood al-sahw means two prostrations for certain mistakes in prayer. If you realise you are standing in an extra rak’ah, sit down. If you forgot the first tashahhud and have already stood fully, carry on and prostrate twice before the salaam. If you gave the salaam too early and remember soon afterwards while still in wudu, complete what you missed.
+          title:'What to do as soon as you notice', arTitle:'ماذا تفعل عندما تنتبه للسهو؟',
+          en:`Sujood al-sahw means doing two prostrations for certain mistakes in prayer. First deal with the mistake itself.
 
-A missing bow or prostration needs to be made up. If you remember during the prayer, go back to it and continue from there. If you have already reached its place in the next rak’ah, count that rak’ah in place of the incomplete one. Finish the prayer and do sujood al-sahw.`,
-          ar:`سجود السهو سجدتان تُشرعان لبعض أخطاء الصلاة. إذا علمت أنك في ركعة زائدة فاجلس. وإذا نسيت التشهد الأول واستتممت قائماً، فاستمر واسجد سجدتين قبل السلام. وإذا سلّمت قبل تمام الصلاة ثم تذكّرت قريباً وأنت على وضوئك فأتمّ ما فاتك.
+1. An extra rak’ah. Sit down as soon as you realise you stood for one too many.
+2. The first tashahhud. If you have already stood fully, carry on. Prostrate twice before the salaam.
+3. An early salaam. If you remember soon afterwards and still have wudu, finish the rak’ahs you missed.
 
-إذا نسيت ركوعاً أو سجوداً فتداركه. إن تذكّرته أثناء الصلاة فارجع إليه وأكمل من موضعه. وإن بلغت موضعه من الركعة التالية، فاجعل تلك الركعة مكان الناقصة، وأتمّ صلاتك واسجد للسهو.`,
+If you missed an essential movement such as a bow or prostration, go back to it and continue from there. If you have already reached that same point in the next rak’ah, let that rak’ah replace the incomplete one. Finish the prayer. On the method taught here, give the salaam, prostrate twice and give the salaam again.`,
+          ar:`سجود السهو سجدتان تُشرعان لبعض أخطاء الصلاة. ابدأ بتدارك ما وقع في صلاتك.
+
+1. ركعة زائدة. إذا انتبهت إلى الزيادة فاجلس.
+2. التشهد الأول. إذا أتممت القيام فاستمرّ في صلاتك واسجد سجدتين قبل السلام.
+3. السلام قبل تمام الصلاة. إذا تذكّرت قريباً وأنت على وضوئك فأتمّ الركعات التي فاتتك.
+
+إذا نسيت ركناً، كالركوع أو إحدى السجدتين، فارجع إليه وأكمل من موضعه. إذا كنت قد بلغت الموضع نفسه من الركعة التالية، فاجعل الركعة التالية بدلاً من الناقصة. أتمّ الصلاة وسلّم، ثم اسجد سجدتين وسلّم مرةً أخرى على القول المذكور هنا.`,
           evidence:[evidence('Sahih al-Bukhari 829', 'سَجَدَ سَجْدَتَيْنِ قَبْلَ أَنْ يُسَلِّمَ ثُمَّ سَلَّمَ', 'He prostrated twice before giving the salaam, then gave the salaam.')],
           refs:[source('Al-Bukhari 829 · The first tashahhud','البخاري ٨٢٩ · نسيان التشهد الأول','https://sunnah.com/bukhari:829'),
             source('Ibn ‘Uthaymin · A missed prostration','ابن عثيمين · من ترك سجدة',uthaymin+'9501'),
+            source('Ibn ‘Uthaymin · A Treatise on the Prostration of Forgetfulness','ابن عثيمين · رسالة في سجود السهو','https://islamenc.com/en/books/119'),
             source('Al-Bukhari 482 · Ending the prayer early','البخاري ٤٨٢ · السلام قبل تمام الصلاة','https://sunnah.com/bukhari:482'),
             source('Al-Fawzan · Al-Mulakhkhas al-Fiqhi, sujood al-sahw','الفوزان · الملخص الفقهي، باب السجود للسهو',fawzanBook)]
         },
         {
           title:'Before or after the salaam?', arTitle:'قبل السلام أم بعده؟',
-          en:`The timing can depend on what went wrong in the prayer.
+          en:`Start with what happened in your prayer. This is one scholarly way to decide when to do the two prostrations.
 
 1. If you added something by mistake, such as an extra rak’ah, prostrate after the salaam.
 2. If you left out the first tashahhud and carried on praying, prostrate before the salaam.
-3. If one count seems more likely, finish the prayer using that count and prostrate after the salaam.
-4. If you cannot tell which count is right, use the smaller number and prostrate before the salaam. If you are unsure whether you prayed three or four, count three and pray one more.
+3. If you lose count and one number feels more likely, finish the prayer using that number. Prostrate after the salaam.
+4. If neither number seems more likely, use the smaller one. If it could be three or four, count three and pray one more. Prostrate before the salaam.
 
-If you gave the salaam too early, finish what you missed and give the salaam. Then prostrate twice and give the salaam again. When you prostrate after the salaam, give the salaam again afterwards.`,
-          ar:`قد يختلف موضع سجدتي السهو بحسب ما وقع في الصلاة.
+If you gave the salaam too early and can still complete the prayer, finish what you missed and give the salaam. Then prostrate twice and give the salaam again. End with another salaam in any case where you prostrate after the salaam.`,
+          ar:`ابدأ بما وقع في صلاتك. وهذا أحد أقوال أهل العلم في تحديد موضع السجدتين.
 
 1. إذا زدت سهواً، كركعة زائدة، فاسجد بعد السلام.
 2. إذا نسيت التشهد الأول وأكملت الصلاة فاسجد قبل السلام.
 3. إذا ترجّح عندك أحد العددين فأتمّ الصلاة بناءً عليه واسجد بعد السلام.
 4. إذا لم يترجّح عندك أحد العددين، فابنِ على الأقل واسجد قبل السلام. فمن شك بين ثلاث وأربع ولم يرجّح، حسبها ثلاثاً وصلّى ركعة أخرى.
 
-إذا سلّمت مبكراً فأتمّ ما فاتك وسلّم. ثم اسجد سجدتين وسلّم مرة أخرى. وإذا سجدت للسهو بعد السلام فسلّم بعد السجدتين.`,
+إذا سلّمت مبكراً وأمكنك إتمام الصلاة، فأتمّ ما فاتك وسلّم. ثم اسجد للسهو بعد السلام. وكلما سجدت بعد السلام فسلّم مرةً أخرى بعد السجدتين.`,
           evidence:[
             evidence('Sahih Muslim 571a','فَلْيَطْرَحِ الشَّكَّ وَلْيَبْنِ عَلَى مَا اسْتَيْقَنَ، ثُمَّ يَسْجُدُ سَجْدَتَيْنِ قَبْلَ أَنْ يُسَلِّمَ', 'Set doubt aside and build on what is certain. Then prostrate twice before giving the salaam.'),
             evidence('Sahih al-Bukhari 401','فَلْيَتَحَرَّ الصَّوَابَ فَلْيُتِمَّ عَلَيْهِ، ثُمَّ لِيُسَلِّمْ، ثُمَّ يَسْجُدُ سَجْدَتَيْنِ', 'Work out what is most likely correct, complete the prayer on that basis, give the salaam and then prostrate twice.')
@@ -153,9 +162,9 @@ If you gave the salaam too early, finish what you missed and give the salaam. Th
         },
         {
           title:'When you are following an imam', arTitle:'سجود السهو خلف الإمام',
-          en:`If you prayed all the rak’ahs with the imam, follow him in both prostrations, before or after the salaam.
+          en:`If you caught the whole prayer, do both prostrations with the imam whenever he does them.
 
-If you joined late and the imam prostrates before his salaam, prostrate with him, then finish what you missed. Scholars give different advice for a latecomer when the imam prostrates after his salaam.`,
+If you still owe rak’ahs and he prostrates before giving the salaam, do the two prostrations with him. Stand to finish your rak’ahs once he gives the salaam. If he prostrates after the salaam, see the two views below.`,
           ar:`إذا أدركت الصلاة كلها مع الإمام، فتابعه في سجدتي السهو قبل السلام أو بعده.
 
 إذا دخلت متأخراً وسجد الإمام قبل سلامه، فاسجد معه ثم أتمّ ما فاتك. وللعلماء تفصيل في سجود المسبوق إذا سجد الإمام بعد السلام.`,
@@ -187,10 +196,10 @@ If you joined late and the imam prostrates before his salaam, prostrate with him
       arDescription:'الغسل المجزئ وصفة الغسل الكامل',
       sections:[
         {
-          title:'The minimum for ghusl', arTitle:'الغسل المجزئ',
-          en:`Ghusl is a full wash for prayer. Make the intention in your heart. Let water reach all your skin and the roots of your hair. Rinse your mouth and nose as part of the wash.
+          title:'How to do ghusl', arTitle:'الغسل المجزئ',
+          en:`Ghusl is a full-body wash to prepare for prayer. Intend ghusl in your heart, then let water reach all your skin and the roots of your hair. Rinse your mouth and nose as part of the wash.
 
-If you are doing ghusl to purify yourself after janabah, you can intend it to count for wudu as well. For a shower just to get clean, do wudu separately before you pray. If something breaks wudu during or after ghusl, renew your wudu.`,
+When you do ghusl because you need it to pray, such as after janabah, you can intend it to cover wudu too. If you just take a shower to get clean, do wudu before praying. If something breaks wudu during or after ghusl, do wudu again.`,
           ar:`الغسل طهارة تشمل البدن كله للصلاة. انوِ الغسل بقلبك، وأوصل الماء إلى جميع البشرة وأصول الشعر. وتمضمض واستنشق في الغسل.
 
 إذا اغتسلت من الجنابة، فلك أن تنوي رفع الحدث الأكبر والأصغر معاً. وإذا استحممت لمجرد التنظّف، فتوضأ للصلاة. وإذا حصل ناقض للوضوء أثناء الغسل أو بعده فتوضأ من جديد.`,
@@ -221,11 +230,17 @@ If you are doing ghusl to purify yourself after janabah, you can intend it to co
           ]
         },
         {
-          title:'The fuller Sunnah wash', arTitle:'صفة الغسل الكامل',
-          en:`Wash your hands and clean yourself where needed. Do wudu as for prayer. Wet the roots of your hair, pour water over your head three times, then wash the rest of your body, starting on the right. You can wash your feet at the end, as in one of the reports.
+          title:'Ghusl the way the Prophet ﷺ did it', arTitle:'صفة الغسل الكامل',
+          en:`1. Wash your hands and clean yourself where needed.
+2. Do wudu as you would before prayer.
+3. Get water to the roots of your hair, then pour water over your head three times.
+4. Wash the rest of your body, starting on the right. You can save washing your feet until the end.
 
-You can use a shower for ghusl. Make the intention and let the water reach your whole body.`,
-          ar:`اغسل كفيك ونظّف موضع الأذى، ثم توضّأ وضوء الصلاة. خلّل أصول الشعر بالماء، وصبّ على رأسك الماء ثلاث مرات، ثم اغسل بقية بدنك مبتدئاً بالجانب الأيمن. ولك أن تغسل قدميك في آخر الغسل كما جاء في إحدى الروايات.
+You can do these steps in a shower.`,
+          ar:`1. اغسل كفيك ونظّف موضع الأذى.
+2. توضّأ وضوء الصلاة.
+3. أوصل الماء إلى أصول شعرك، ثم صبّه على رأسك ثلاث مرات.
+4. اغسل بقية بدنك مبتدئاً بالجانب الأيمن. ولك أن تؤخّر غسل قدميك إلى آخر الغسل.
 
 يصح الغسل تحت الدش بالنية ووصول الماء إلى جميع البدن.`,
           evidence:[evidence('Sahih al-Bukhari 248','ثُمَّ يَتَوَضَّأُ كَمَا يَتَوَضَّأُ لِلصَّلَاةِ … ثُمَّ يُفِيضُ الْمَاءَ عَلَى جِلْدِهِ كُلِّهِ', 'He then performed wudu as he did for prayer … then poured water over all his skin.')],
@@ -240,7 +255,7 @@ You can use a shower for ghusl. Make the intention and let the water reach your 
       arDescription:'هيئة الصلاة عند العجز عن القيام أو السجود',
       sections:[
         {
-          title:'Pray according to your ability', arTitle:'الصلاة حسب الاستطاعة',
+          title:'Standing, sitting or lying down', arTitle:'القيام والجلوس والصلاة على الجنب',
           en:`Stand for an obligatory prayer if you can, using a support if needed. If standing is very hard or you reasonably fear it will make the illness worse, pray sitting. You can sit cross-legged during the parts you usually pray standing, or sit another way you can manage.
 
 If you cannot sit, pray on your side, preferably your right if suitable. If you cannot lie on your side, pray on your back. Face the Qibla as far as you can. If you can stand for recitation but need to sit for another movement, do each part as you are able.`,
@@ -253,13 +268,14 @@ If you cannot sit, pray on your side, preferably your right if suitable. If you 
             source('Al-Fawzan · Prayer of those with excuses','الفوزان · باب صلاة أهل الأعذار','https://al-sunan.org/vb/showpost.php?p=24604&postcount=20')]
         },
         {
-          title:'Bowing, prostrating and keeping the time', arTitle:'الركوع والسجود وأداء الصلاة في وقتها',
+          title:'If you cannot bow or prostrate', arTitle:'إذا عجزت عن الركوع أو السجود',
           en:`Bow and prostrate as far as you are able. If you cannot do one of those movements, tilt your head for it. Tilt lower for prostration than for bowing. If your ability changes during the prayer, move to the position you can manage.
 
-Use water to prepare for prayer if you can use it safely. See Tayammum and Without purification materials if you cannot. Pray on time as best you can. If illness makes it very hard to pray at separate times, you can combine Dhuhr with Asr or Maghrib with Isha. Pray the full number of rak’ahs when you are at home.`,
+Use water for wudu if you can use it safely. Read the related lessons below if you need another way to prepare. If illness makes it very hard to pray at separate times, you can combine Dhuhr with Asr or Maghrib with Isha. Pray the full number of rak’ahs unless a reason to shorten applies, such as travel.`,
           ar:`اركع واسجد بقدر استطاعتك. إذا عجزت عن أحدهما فأومئ برأسك له، واجعل إيماء السجود أخفض من الركوع. وإذا تغيّرت قدرتك أثناء الصلاة فانتقل إلى الهيئة التي تقدر عليها.
 
-تطهّر بالماء إن أمكنك استعماله دون ضرر. وإذا عجزت، فانظر درس التيمم ودرس فاقد الطهورين. صلِّ في الوقت بحسب استطاعتك. وإذا شقّ عليك أداء كل صلاة في وقتها بسبب المرض، فلك الجمع بين الظهر والعصر أو بين المغرب والعشاء. وأتمّ عدد الركعات إذا كنت مقيماً.`,
+تطهّر بالماء إن أمكنك استعماله دون ضرر. وإذا عجزت، فانظر الدروس المرتبطة أدناه. وإذا شقّ عليك أداء كل صلاة في وقتها بسبب المرض، فلك الجمع بين الظهر والعصر أو بين المغرب والعشاء. وأتمّ عدد الركعات إذا لم يكن لك سبب للقصر كالسفر.`,
+          related:['tayammum','without-purification'],
           evidence:[evidence('Qur’an 64:16','فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ', 'Be mindful of Allah to the best of your ability.')],
           refs:[source('At-Taghabun 64:16','التغابن ١٦','https://quran.com/64/16'),
             source('Ibn Qudamah · Al-Mughni on combining prayers during illness','ابن قدامة · المغني، المرض المبيح للجمع','https://www.islamweb.net/ar/library/content/15/990/فصل-المرض-المبيح-لجمع-الصلاة'),
@@ -277,10 +293,10 @@ Use water to prepare for prayer if you can use it safely. See Tayammum and Witho
           title:'When to pray Witr', arTitle:'وقت الوتر',
           en:`Pray Witr after you have prayed Isha and before true dawn, when Fajr begins. Witr is a prayer with an odd number of rak’ahs. Pray it near the end of the night if you expect to wake up. If you might sleep through it, pray it before bed.
 
-The last third begins once two thirds of the time from Maghrib to the next Fajr have passed.`,
+To find the last third, split the time from Maghrib to the next Fajr into three equal parts. If Maghrib is at 6 pm and Fajr is at 6 am, the last third starts at 2 am.`,
           ar:`صلِّ الوتر بعد صلاة العشاء وقبل طلوع الفجر الصادق. والوتر صلاة بعدد فردي من الركعات. إن كنت ترجو الاستيقاظ فالأفضل أن تؤخّره إلى آخر الليل، وإن خشيت ألّا تستيقظ فأوتر قبل نومك.
 
-يبدأ الثلث الأخير بعد مضي ثلثي المدة من المغرب إلى الفجر التالي.`,
+لمعرفة الثلث الأخير، اقسم الوقت من المغرب إلى الفجر التالي إلى ثلاثة أجزاء متساوية. إذا كان المغرب في السادسة مساءً والفجر في السادسة صباحاً، بدأ الثلث الأخير في الثانية صباحاً.`,
           evidence:[evidence('Sahih Muslim 755a','مَنْ خَافَ أَنْ لَا يَقُومَ مِنْ آخِرِ اللَّيْلِ فَلْيُوتِرْ أَوَّلَهُ، وَمَنْ طَمِعَ أَنْ يَقُومَ آخِرَهُ فَلْيُوتِرْ آخِرَ اللَّيْلِ', 'Whoever fears they will not get up towards the end of the night should pray Witr early. Whoever expects to get up should pray Witr towards its end.')],
           refs:[source('Muslim 755a','مسلم ٧٥٥','https://sunnah.com/muslim:755a'), source('Muslim 754b · Witr before dawn','مسلم ٧٥٤ · الوتر قبل الصبح','https://sunnah.com/muslim:754b'), source('Ibn ‘Uthaymin · Witr early or late','ابن عثيمين · الوتر أول الليل أو آخره',uthaymin+'9765'),
             source('Ibn Taymiyyah · Majmu‘ al-Fatawa 23:88–93','ابن تيمية · مجموع الفتاوى ٢٣:٨٨–٩٣','https://quranislam.github.io/fatwa/ibn-taymiyyah/fatwa345.html')]
@@ -289,7 +305,7 @@ The last third begins once two thirds of the time from Maghrib to the next Fajr 
           title:'Two at a time, then finish with Witr', arTitle:'مثنى مثنى ثم الوتر',
           en:`Pray the night prayer in pairs of two rak’ahs, giving the salaam after each pair. Finish with one rak’ah for Witr. The Sunnah also describes other ways to pray Witr, including five or seven rak’ahs with the salaam at the end.
 
-If you prayed Witr and wake again later, you can pray more pairs. Keep the Witr you already prayed.`,
+If you prayed Witr before bed and wake later, you can pray more pairs. The Witr you prayed earlier still counts for that night.`,
           ar:`صلِّ قيام الليل ركعتين ركعتين، وسلّم بعد كل ركعتين. واختم بركعة توتر بها. وفي السنة صفات أخرى للوتر، منها الإيتار بخمس أو سبع ركعات بتسليم في آخرها.
 
 إذا أوترت ثم استيقظت آخر الليل، فلك أن تصلي ركعتين ركعتين، وتكتفي بالوتر الذي صلّيته.`,
@@ -304,10 +320,10 @@ If you prayed Witr and wake again later, you can pray more pairs. Keep the Witr 
         },
         {
           title:'If you slept through Witr', arTitle:'قضاء الوتر لمن نام عنه',
-          en:`You can make up your regular night prayer during Duha, the part of the morning after the sun has risen sufficiently and before midday. Pray an even number of rak’ahs. If you normally pray three, pray four as two pairs.
+          en:`You can make up the night prayer you usually pray during Duha, after the sun has risen and the sunrise restriction has passed, and before midday. Add one rak’ah to your usual odd total and pray in pairs. If you normally pray three rak’ahs including Witr, pray four in two pairs.
 
 Scholars differ on whether you can make up Witr itself just after dawn and before praying Fajr.`,
-          ar:`لك أن تقضي ما اعتدت من صلاة الليل في وقت الضحى، بعد ارتفاع الشمس وقبل الزوال. صلِّ عدداً زوجياً من الركعات. فمن اعتاد ثلاثاً صلى أربعاً، يسلّم من كل ركعتين.
+          ar:`لك أن تقضي ما اعتدت من صلاة الليل في وقت الضحى، بعد ارتفاع الشمس وقبل الزوال. زد على عدد ركعاتك المعتاد ركعةً ليصير العدد زوجياً، وسلّم من كل ركعتين. فمن اعتاد ثلاث ركعات مع الوتر صلّى أربعاً.
 
 واختلف العلماء في قضاء الوتر نفسه بعد طلوع الفجر وقبل أداء صلاة الفجر.`,
           evidence:[evidence('Sahih Muslim 746a','وَكَانَ إِذَا غَلَبَهُ نَوْمٌ أَوْ وَجَعٌ عَنْ قِيَامِ اللَّيْلِ صَلَّى مِنَ النَّهَارِ ثِنْتَيْ عَشْرَةَ رَكْعَةً', 'When sleep or illness kept him from the night prayer, he prayed twelve rak’ahs in the daytime.')],

@@ -6,17 +6,17 @@ window.SalahLessons = [
     sections: [
       {
         title: 'How the Prophet ﷺ performed wudu', arTitle: 'صفة وضوء النبي ﷺ',
-        en: `Wudu means washing for prayer. Uthman ibn Affan showed people how he had seen the Prophet ﷺ do it. He washed his hands, rinsed his mouth and nose, washed his face and arms, wiped his head, then washed his feet.
+        en: `Uthman ibn Affan showed people how he had seen the Prophet ﷺ do wudu. These steps show the Sunnah way of washing for prayer. The next section lists what you need for wudu to count.
 
 1. Intend to do wudu in your heart. You do not need to say the intention out loud.
 2. Say Bismillah, meaning ‘In the name of Allah’.
 3. Wash both hands three times.
-4. Rinse your mouth and nose three times. If you are fasting, be gentle so you do not swallow water.
+4. Rinse your mouth and nose three times. While fasting, draw the water gently into your nose so it stays away from your throat.
 5. Wash your face three times, from the hairline to the chin and from ear to ear.
 6. Wash each arm three times, including the elbow. Start with the right.
 7. Wipe your head once, from front to back and then back to the front. Wipe inside the ears with your index fingers and wipe the outside with your thumbs.
 8. Wash each foot three times, including the ankle. Start with the right and get water between the toes.`,
-        ar: `الوضوء طهارة للصلاة. توضأ عثمان بن عفان رضي الله عنه أمام الناس كما رأى النبي ﷺ يتوضأ. غسل كفيه، ثم تمضمض واستنشق، وغسل وجهه وذراعيه، ومسح رأسه، وغسل قدميه.
+        ar: `توضأ عثمان بن عفان رضي الله عنه أمام الناس كما رأى النبي ﷺ يتوضأ. هذه خطوات الوضوء على السنة، وفي الفقرة التالية ما يلزم لصحة الوضوء.
 
 1. انوِ الوضوء بقلبك، ولا تتلفظ بالنية.
 2. قل: بسم الله.
@@ -31,26 +31,22 @@ window.SalahLessons = [
       },
       {
         title: 'Wudu essentials', arTitle: 'أساسيات الوضوء',
-        en: `Al-Ma’idah 5:6 tells believers to wash their faces, arms and feet and to wipe their heads. Start with the intention in your heart and say Bismillah. If you forget to say it, your wudu is still valid.
+        en: `Make the intention in your heart, then say Bismillah. If you forget Bismillah, your wudu still counts. Wash or wipe each part once in this order.
 
 1. Wash your face. Rinse your mouth and nose as part of this step.
 2. Wash your arms, including your elbows.
 3. Wipe your whole head and your ears.
 4. Wash both feet, including your ankles.
-5. Follow this order.
-6. Keep going from one part to the next without a long break.
 
-Wash each part at least once so the water reaches it all. Washing up to three times and starting with the right arm or foot are Sunnah.`,
-        ar: `أمر الله في المائدة (٦) بغسل الوجه واليدين والرجلين ومسح الرأس. انوِ الوضوء بقلبك وقل بسم الله عند البدء. إن نسيت التسمية فوضوؤك صحيح.
+Let the water reach the whole area you wash and keep going from one part to the next without a long break. Washing up to three times and starting with the right arm and foot are Sunnah.`,
+        ar: `انوِ الوضوء بقلبك ثم قل بسم الله. إن نسيت التسمية فوضوؤك صحيح. اغسل أو امسح كل عضو مرةً بهذا الترتيب.
 
 1. اغسل وجهك وتمضمض واستنشق.
 2. اغسل ذراعيك مع المرفقين.
 3. امسح رأسك كله وأذنيك.
 4. اغسل قدميك مع الكعبين.
-5. اتبع هذا الترتيب.
-6. انتقل من عضو إلى آخر دون فاصل طويل.
 
-يكفي غسل كل عضو مرةً إذا وصل الماء إلى جميعه. والتثليث والبدء باليمنى في اليدين والرجلين من السنة.`,
+أوصل الماء إلى جميع ما تغسله وانتقل من عضو إلى آخر دون فاصل طويل. والتثليث والبدء باليمنى في اليدين والرجلين من السنة.`,
         refs: [['Al-Ma’idah 5:6', 'https://quran.com/5/6'],
           ['Ibn Baz · How to perform wudu', 'https://binbaz.org.sa/fatwas/4022/بيان-كيفية-الوضوء-والصلاة', 'ابن باز · كيفية الوضوء']],
         comparisons: [
@@ -79,12 +75,12 @@ Wash each part at least once so the water reaches it all. Washing up to three ti
       },
       {
         title: 'Dhikr after wudu', arTitle: 'الذكر بعد الوضوء',
-        en: `Dhikr means remembering Allah. After doing wudu well, say the testimony of faith below. The Prophet ﷺ said that all eight gates of Paradise will open for the person who says it after wudu, and they may enter through whichever gate they wish.
+        en: `After finishing wudu, say the testimony of faith shown first below. The Prophet ﷺ said Allah opens all eight gates of Paradise for the person who does wudu well and then says it. They can enter through any of those gates.
 
-You can also say the du‘a below, asking Allah to make you among those who repent and keep themselves pure.`,
-        ar: `الذكر هو تذكّر الله وذكره باللسان. بعد إتمام الوضوء قل الشهادتين الآتيتين. أخبر النبي ﷺ أن من قالهما بعد الوضوء تُفتح له أبواب الجنة الثمانية فيدخل من أيها شاء.
+The second du‘a asks Allah to make you among those who repent and keep themselves pure.`,
+        ar: `بعد إتمام الوضوء قل الشهادتين المذكورتين أولاً أدناه. أخبر النبي ﷺ أن من أحسن الوضوء ثم قالهما فتح الله له أبواب الجنة الثمانية، فيدخل من أيها شاء.
 
-ويمكنك أيضاً أن تدعو بالدعاء الآتي، فتسأل الله أن يجعلك من التوابين والمتطهرين.`,
+وفي الدعاء الثاني تسأل الله أن يجعلك من التوابين والمتطهرين.`,
         refs: [['Muslim 234a', 'https://sunnah.com/muslim:234a'], ['Muslim 234b', 'https://sunnah.com/muslim:234b'], ['Al-Tirmidhi 55', 'https://sunnah.com/tirmidhi:55'],
           ['Ibn Baz · What to say after wudu', 'https://binbaz.org.sa/fatwas/2841/ذكر-الادعية-المشروعة-عند-الوضوء', 'ابن باز · ذكر الأدعية المشروعة عند الوضوء']]
       },
@@ -96,16 +92,16 @@ You can also say the du‘a below, asking Allah to make you among those who repe
 2. Sleeping so deeply that you lose awareness. Light dozing while still aware of your surroundings leaves your wudu valid.
 3. Losing consciousness, as when you faint.
 
-Do wudu after eating camel meat, following the hadith below. Scholars differ about touching your private parts with your bare hand. Renew your wudu if that happens. Ordinary skin contact, such as a handshake, leaves wudu valid according to many scholars.
+The Hanbali ruling is to repeat wudu after eating camel meat, following the hadith below. Scholars differ about direct contact with the private parts. Repeating wudu after that contact follows the stricter view. Many scholars say everyday skin contact, such as a handshake, leaves wudu valid.
 
-Many scholars hold that a nosebleed, bleeding from a cut or vomiting leaves wudu valid. Others require a new wudu if there is a lot of blood or vomit.`,
+Bleeding from a cut, a nosebleed or vomiting leaves wudu valid according to many scholars. Under another view, a large amount calls for a new wudu.`,
         ar: `توضأ من جديد بعد أيٍّ مما يأتي:
 
 1. قضاء الحاجة أو خروج الريح أو غير ذلك مما يخرج من موضع قضاء الحاجة.
 2. النوم العميق الذي يذهب معه الإحساس. أما النعاس الخفيف الذي تبقى معه مدركاً لما حولك فلا ينقض الوضوء.
 3. فقدان الوعي، كالإغماء.
 
-توضأ بعد أكل لحم الإبل، عملاً بالحديث الآتي. واختلف العلماء في مسّ الفرج باليد من غير حائل، فجدّد وضوءك إذا حصل ذلك. ومجرد لمس البشرة، كالمصافحة، لا ينقض الوضوء عند كثير من العلماء.
+عند الحنابلة تتوضأ بعد أكل لحم الإبل، عملاً بالحديث الآتي. واختلف العلماء في مسّ الفرج باليد من غير حائل، وتجديد الوضوء في هذه الحال عمل بالقول الأحوط. ومجرد لمس البشرة، كالمصافحة، لا ينقض الوضوء عند كثير من العلماء.
 
 الرعاف والدم من جرح والقيء لا تنقض الوضوء عند كثير من العلماء. ويرى آخرون وجوب إعادة الوضوء إذا كثر الدم أو القيء.`,
         refs: [['Al-Bukhari 135', 'https://sunnah.com/bukhari:135'],
@@ -183,43 +179,44 @@ Many scholars hold that a nosebleed, bleeding from a cut or vomiting leaves wudu
     id: 'prayer', arTitle: 'الصلاة', arDescription: 'صفة الصلاة كما جاءت في السنة', title: 'Prayer', description: 'How to pray according to the Sunnah',
     sections: [
       {
-        title: 'The guiding rule', arTitle: 'القاعدة الجامعة',
-        en: `The Prophet ﷺ said, ‘Pray as you have seen me pray.’ When he taught a man how to pray, he told him to pause in each position until his body was still.`,
-        ar: `قال النبي ﷺ: «صلوا كما رأيتموني أصلي». ولما علّم رجلاً كيف يصلي، أمره أن يطمئن في كل ركن حتى يستقر جسمه.`,
+        title: 'Pause in each position', arTitle: 'الطمأنينة في الصلاة',
+        en: `Let your body settle before you move on. The Prophet ﷺ taught a man to pause while bowing, after standing back up, during prostration and while sitting between the two prostrations.`,
+        ar: `استقرّ في كل وضع قبل أن تنتقل إلى ما بعده. علّم النبي ﷺ رجلاً أن يطمئن في الركوع، وفي القيام بعده، وفي السجود، وفي الجلوس بين السجدتين.`,
         refs: [['Al-Bukhari 631', 'https://sunnah.com/bukhari:631'], ['Al-Bukhari 757', 'https://sunnah.com/bukhari:757']]
       },
       {
         title: 'How to pray, step by step', arTitle: 'صفة الصلاة خطوة بخطوة',
-        en: `These steps describe praying on your own. A rak’ah is one unit of prayer. It includes standing, bowing and two prostrations. A prostration is when you lower yourself with your forehead on the ground. If you join a congregation, follow the imam. See Joining prayer late for more on that.
+        en: `These steps guide you through praying on your own. A rak’ah is one unit of the prayer. It includes standing, bowing and two prostrations, with a short sitting between them.
 
 1. Face the Qibla and intend the prayer in your heart.
 2. Begin by saying ‘Allahu akbar’ while standing if you are able. Raise your hands to the level of your shoulders or ears.
 3. Place your right hand over your left while standing. One way is to rest them on your chest. Look towards the place of prostration.
-4. Say an opening du‘a quietly. The Remembrance lesson gives examples.
-5. Seek refuge with Allah, say Bismillah and recite Al-Fatihah. In the first two rak’ahs, follow it with a surah or any other part of the Qur’an you know.
+4. You can say an opening du‘a quietly. The lesson ‘Words in and after prayer’ has examples.
+5. Seek refuge with Allah, say Bismillah and recite Al-Fatihah. In the first two rak’ahs, it is Sunnah to follow it with a surah or another passage from the Qur’an.
 6. Say ‘Allahu akbar’, raise your hands and bow. Keep your back level and place your palms on your knees. Say ‘Subhana rabbiyal-‘azim’, meaning ‘Glory be to my Lord, the Magnificent’. Saying it three times is recommended.
-7. As you rise from bowing, raise your hands and say ‘Sami‘a Allahu liman hamidah’, meaning ‘Allah hears the one who praises Him’. Stand fully upright, pause and say ‘Rabbana wa lakal-hamd’, meaning ‘Our Lord, to You belongs all praise’. When following an imam, say the words of praise as you rise.
-8. Say ‘Allahu akbar’ and prostrate. Rest on your forehead and nose, both hands, both knees and the toes of both feet. Say ‘Subhana rabbiyal-a‘la’, meaning ‘Glory be to my Lord, the Most High’. Three times is recommended. You can also make du‘a.
+7. Rise from bowing, raise your hands and say ‘Sami‘a Allahu liman hamidah’. It means ‘Allah hears the one who praises Him’. Stand upright. Say ‘Rabbana wa lakal-hamd’, meaning ‘Our Lord, all praise belongs to You’. When following an imam, say ‘Rabbana wa lakal-hamd’ as you rise.
+8. Say ‘Allahu akbar’ and lower yourself into prostration. Rest on your forehead and nose, both hands, both knees and the toes of both feet. Say ‘Subhana rabbiyal-a‘la’, meaning ‘Glory be to my Lord, the Most High’. Three times is recommended. You can also make du‘a.
 9. Say ‘Allahu akbar’ as you sit between the two prostrations. Sit on your left foot and keep the right foot upright if you can. Say ‘Rabbi ighfir li’, meaning ‘My Lord, forgive me’. You can repeat it.
-10. Say ‘Allahu akbar’ and prostrate a second time. When rising from it, say ‘Allahu akbar’ again. Stand for the next rak’ah if one remains, or sit for the tashahhud when it is due.
-11. In a prayer of three or four rak’ahs, sit after the second for the first tashahhud. These words include the testimony of faith. You can read them below. Say ‘Allahu akbar’ and raise your hands as you stand for the third rak’ah.
-12. In the final sitting, say the tashahhud and ask Allah to bless the Prophet ﷺ. Then use the du‘as shown under Before the salaam in the Remembrance lesson.
+10. Say ‘Allahu akbar’ and prostrate a second time. Say ‘Allahu akbar’ again as you come up. If you just finished the second or last rak’ah, sit for the tashahhud. Otherwise, stand for the next rak’ah.
+11. In a prayer of three or four rak’ahs, the sitting after the second rak’ah is the first tashahhud. Read the tashahhud shown below. Say ‘Allahu akbar’ and raise your hands as you stand for the third rak’ah.
+12. In the final sitting, read the tashahhud and ask Allah to bless the Prophet ﷺ. You can then read the du‘as under ‘Before the salaam’ in ‘Words in and after prayer’.
 13. End the prayer with the salaam. Say ‘As-salamu ‘alaykum wa rahmatullah’, meaning ‘Peace and Allah’s mercy be upon you’, turning first to the right and then to the left.`,
-        ar: `هذه صفة الصلاة لمن يصلي وحده. تتكوّن الركعة من قيام وركوع وسجدتين. والسجود أن تضع جبهتك على الأرض. ومن صلى مع الجماعة فليتابع الإمام، وانظر درس الدخول مع الإمام بعد بدء الصلاة.
+        ar: `هذه خطوات الصلاة لمن يصلّي وحده. تشمل الركعة القيام والركوع والسجود مرتين، وبين السجدتين جلوس قصير.
 
 1. استقبل القبلة وانوِ الصلاة بقلبك.
 2. قل «الله أكبر» لبدء الصلاة وأنت قائم إن استطعت، وارفع يديك حذو منكبيك أو أذنيك.
 3. ضع اليمنى على اليسرى في القيام. ومن صفات ذلك وضعهما على الصدر. وانظر إلى موضع سجودك.
-4. قل دعاء الاستفتاح سراً، وانظر أمثلته في درس الأذكار.
-5. تعوّذ بالله، وقل بسم الله، واقرأ الفاتحة. اقرأ بعدها في الركعتين الأوليين سورةً أو ما تيسّر من القرآن.
+4. يُستحب أن تقول دعاء الاستفتاح سراً. تجد أمثلته في درس أذكار الصلاة وما بعدها.
+5. تعوّذ بالله، وقل بسم الله، واقرأ الفاتحة. ويُستحب أن تقرأ بعدها في الركعتين الأوليين سورةً أو ما تيسّر من القرآن.
 6. كبّر وارفع يديك ثم اركع، وسوِّ ظهرك وضع كفيك على ركبتيك. قل «سبحان ربي العظيم». ويستحب تكرارها ثلاثاً.
 7. ارفع يديك عند الرفع من الركوع وقل «سمع الله لمن حمده»، ثم اعتدل قائماً واطمئن وقل «ربنا ولك الحمد». وإذا كنت مأموماً فقل التحميد عند رفعك من الركوع.
 8. كبّر واسجد على الجبهة والأنف والكفين والركبتين وأطراف القدمين. قل «سبحان ربي الأعلى». ويستحب تكرارها ثلاثاً، ولك أن تدعو.
 9. كبّر واجلس بين السجدتين على قدمك اليسرى وانصب اليمنى إن استطعت. قل «رب اغفر لي»، ولك أن تكررها.
-10. كبّر واسجد سجدة ثانية، وكبّر عند الرفع منها للقيام إلى الركعة التالية أو للجلوس للتشهد في موضعه.
+10. كبّر واسجد السجدة الثانية، ثم كبّر عند الرفع منها. فإن كانت هذه الركعة الثانية أو الأخيرة فاجلس للتشهد، وإلا فقم إلى الركعة التالية.
 11. في الصلاة الثلاثية أو الرباعية اجلس بعد الركعة الثانية للتشهد الأول. وستجد نصه أدناه. كبّر وارفع يديك عند القيام للركعة الثالثة.
-12. في الجلسة الأخيرة قل التشهد وصلِّ على النبي ﷺ، ثم اقرأ ما تيسّر من أدعية ما قبل السلام في درس الأذكار.
+12. في الجلسة الأخيرة قل التشهد وصلِّ على النبي ﷺ، ثم اقرأ ما تيسّر من أدعية ما قبل السلام في درس أذكار الصلاة وما بعدها.
 13. اختم الصلاة بقول «السلام عليكم ورحمة الله» عن يمينك ثم عن يسارك.`,
+        related: ['remembrance', 'joining-prayer'],
         refs: [['Al-Bukhari 739', 'https://sunnah.com/bukhari:739'], ['Al-Bukhari 740', 'https://sunnah.com/bukhari:740'], ['Al-Bukhari 756', 'https://sunnah.com/bukhari:756'], ['Al-Bukhari 812', 'https://sunnah.com/bukhari:812'], ['Al-Bukhari 831', 'https://sunnah.com/bukhari:831'], ['Al-Bukhari 3370', 'https://sunnah.com/bukhari:3370'], ['Muslim 482', 'https://sunnah.com/muslim:482'],
           ['Ibn Baz · Hand position while standing', 'https://binbaz.org.sa/fatwas/20512/حكم-ارسال-اليدين-حال-القيام-في-الصلاة', 'ابن باز · موضع اليدين حال القيام'],
           ['Ibn Baz · What to say when rising from bowing', 'https://binbaz.org.sa/fatwas/14869/الذكر-الوارد-عند-الرفع-من-الركوع', 'ابن باز · الذكر عند الرفع من الركوع']]
@@ -260,11 +257,11 @@ If you join late and the imam bows before you can finish Al-Fatihah, bow with hi
     ]
   },
   {
-    id: 'travel', arTitle: 'الجمع والقصر', arDescription: 'صلاة المسافر وأقوال أهل العلم', title: 'Combining and shortening prayers', description: 'Prayer while travelling and scholarly differences',
+    id: 'travel', arTitle: 'الجمع والقصر', arDescription: 'متى تقصر الصلاة ومتى تجمع بين صلاتين', title: 'Combining and shortening prayers', description: 'When you can shorten a prayer or pray two together',
     sections: [
       {
-        title: 'Shortening prayers and its evidence', arTitle: 'القصر: الأصل ودليله',
-        en: `When you travel, you may pray Dhuhr, Asr and Isha as two rak’ahs instead of four. This is called qasr. Fajr stays at two and Maghrib stays at three. If you pray behind an imam who is praying four, pray the full four with him.
+        title: 'Which prayers you can shorten', arTitle: 'الصلوات التي تُقصر في السفر',
+        en: `Shortening a prayer is called qasr. When travelling, you can shorten Dhuhr, Asr and Isha to two rak’ahs each. Fajr is two rak’ahs and Maghrib is three. Pray all four if the imam you follow is praying four.
 
 In An-Nisa 4:101, Allah allows travellers to shorten prayers. Umar asked the Prophet ﷺ about shortening when travel was safe. The Prophet ﷺ called it a gift from Allah and told people to accept it. Ibn Umar saw the Prophet ﷺ shorten the four-rak’ah prayers when travelling. Abu Bakr, Umar and Uthman did the same.`,
         ar: `يجوز للمسافر أن يصلي الظهر والعصر والعشاء ركعتين بدل أربع. وهذا هو القصر. أما الفجر فتبقى ركعتين والمغرب ثلاثاً. وإذا صليت خلف إمام يتم الصلاة فصلِّ أربعاً معه.
@@ -282,8 +279,8 @@ In An-Nisa 4:101, Allah allows travellers to shorten prayers. Umar asked the Pro
           views: [
             {
               title: 'About 80 km (50 miles) one way', arTitle: 'نحو ٨٠ كيلومتراً في اتجاه الذهاب',
-              en: 'The Maliki, Shafi‘i and Hanbali schools use a distance close to this. Ibn Baz gave about 80 km as a guide. Measure from the edge of the built-up area of your town or city to your destination.',
-              ar: 'هذا قريب من تقدير المالكية والشافعية والحنابلة. وقدّر ابن باز المسافة بنحو ٨٠ كيلومتراً. وتحسب المسافة من نهاية عمران بلدك إلى وجهتك.',
+              en: 'The Maliki, Shafi‘i and Hanbali schools use a distance close to this. Measure from the edge of the built-up area of your town or city to your destination.',
+              ar: 'هذا قريب من تقدير المالكية والشافعية والحنابلة. وتحسب المسافة من نهاية عمران بلدك إلى وجهتك.',
               refs: [['Ibn Baz · The distance for shortening', 'https://binbaz.org.sa/fatwas/20688/مسافة-القصر-ما-فوق-الثمانين-كيلو', 'ابن باز · مسافة القصر'],
                 ['IslamQA · How to measure the distance', 'https://islamqa.info/en/answers/105844', 'الإسلام سؤال وجواب · كيفية حساب مسافة القصر']]
             },
@@ -298,11 +295,9 @@ In An-Nisa 4:101, Allah allows travellers to shorten prayers. Umar asked the Pro
       },
       {
         title: 'When shortening starts and how long it lasts', arTitle: 'متى يبدأ القصر ومدة الإقامة',
-        en: `Begin shortening after you leave the built-up part of your town or city.
+        en: `You can start shortening once you leave the built-up part of your town or city.
 
-Scholars differ on whether a planned stay of more than four days ends the travel ruling.
-
-If you are waiting to finish something and do not know when you can leave, you can keep shortening as long as you are still a traveller.`,
+If you arrive knowing you will stay more than four days, scholars differ on whether to pray in full from your first day there. If you are waiting to finish something and cannot say when you will leave, you can keep shortening while you are still a traveller.`,
         ar: `يبدأ القصر بعد مغادرة عمران مدينتك أو بلدتك.
 
 اختلف العلماء في انقطاع حكم السفر بنية الإقامة أكثر من أربعة أيام.
@@ -330,15 +325,15 @@ If you are waiting to finish something and do not know when you can leave, you c
       },
       {
         title: 'When and how to combine prayers', arTitle: 'الجمع: أسبابه وكيفيته',
-        en: `Combining, or jam‘, means praying Dhuhr and Asr together, or Maghrib and Isha together, during the time of either prayer in the pair. Pray them in order. Fajr is prayed on its own.
+        en: `Combining, or jam‘, means praying two prayers one after the other in the same prayer time. For example, pray Dhuhr then Asr during Dhuhr time or during Asr time. The other pair is Maghrib then Isha. Pray Fajr in its own time.
 
 1. A traveller may combine when it helps. The Prophet ﷺ combined while travelling to Tabuk. If you have stopped and can pray each prayer at its own time without hardship, that is better.
-2. Heavy rain or mud can make it hard to return to the mosque. Some scholars allow the congregation to combine either pair. Others allow it for Maghrib and Isha only.
+2. If heavy rain or mud makes returning to the mosque hard, some scholars allow the congregation to combine either pair. Others allow the congregation to combine only Maghrib and Isha.
 3. A person who is ill may combine if praying at separate times causes hardship.
 4. Some scholars allow combining for a genuine need when separate prayers would cause hardship. This should be occasional. Ibn Abbas explained that the Prophet ﷺ combined in Madinah to spare people hardship.
 
 A resident with a reason to combine prays the full number of rak’ahs.`,
-        ar: `الجمع هو أداء الظهر والعصر معاً، أو المغرب والعشاء معاً، في وقت إحداهما. صلِّهما بالترتيب، وصلِّ الفجر في وقته منفرداً عن غيره.
+        ar: `الجمع أن تصلي صلاتين متتابعتين في وقت إحداهما. فتصلي الظهر ثم العصر في وقت الظهر أو في وقت العصر، أو تصلي المغرب ثم العشاء في وقت إحداهما. وصلِّ الفجر في وقته.
 
 1. للمسافر أن يجمع عند الحاجة. وقد جمع النبي ﷺ في سفر تبوك. فإذا نزلت وقدرت على أداء كل صلاة في وقتها بلا مشقة، فذلك أفضل.
 2. قد يشق الرجوع إلى المسجد عند المطر الشديد أو الوحل. ويجيز بعض العلماء للجماعة جمع الظهر مع العصر أو المغرب مع العشاء، ويخصّ آخرون الرخصة بالمغرب والعشاء.
@@ -356,16 +351,16 @@ A resident with a reason to combine prays the full number of rak’ahs.`,
     id: 'tayammum', arTitle: 'التيمم', arDescription: 'متى يُشرع التيمم وكيفيته ونواقضه', title: 'Tayammum', description: 'How to prepare for prayer when you cannot use water',
     sections: [
       {
-        title: 'Evidence for tayammum', arTitle: 'دليل التيمم',
-        en: `Tayammum is a way to prepare for prayer using clean earth when you cannot use water. Al-Ma’idah 5:6 tells you to wipe your face and hands. The Prophet ﷺ taught that the earth can be a place for prayer and a means of purification.`,
-        ar: `التيمم طهارة للصلاة بالصعيد الطيب عند تعذّر استعمال الماء. وفي سورة المائدة (٦) الأمر بمسح الوجه واليدين. وبيّن النبي ﷺ أن الله جعل له الأرض مكاناً للصلاة ووسيلةً للطهارة.`,
+        title: 'What tayammum is', arTitle: 'ما التيمم؟',
+        en: `When you cannot use water, tayammum can take the place of wudu or ghusl. You touch clean earth and wipe your face and hands.`,
+        ar: `عندما يتعذّر استعمال الماء، يقوم التيمم مقام الوضوء أو الغسل. تضرب بيديك على الصعيد الطيب وتمسح وجهك ويديك.`,
         refs: [['Al-Ma’idah 5:6', 'https://quran.com/5/6'], ['Al-Bukhari 335', 'https://sunnah.com/bukhari:335']]
       },
       {
         title: 'When you can perform tayammum', arTitle: 'الحالات التي يُشرع فيها',
         en: `1. You looked for water and could not find it, at home or while travelling.
 2. Using water would worsen an illness or injury, or slow your recovery.
-3. The water is dangerously cold, you cannot warm it and you have reason to fear harm. The Prophet ﷺ accepted tayammum after a severely cold night in the account of Amr ibn Al-As.
+3. The water is so cold that you have reason to fear harm, and you cannot warm it. Amr ibn Al-As did tayammum on a bitterly cold night. When he explained what happened, the Prophet ﷺ accepted what he had done.
 4. Using the only water you have would leave you without water you need for drinking or food.
 
 When you have a valid reason, tayammum can stand in for wudu or ghusl so you can pray.`,
@@ -437,12 +432,12 @@ When you have a valid reason, tayammum can stand in for wudu or ghusl so you can
         ]
       },
       {
-        title: 'What breaks tayammum', arTitle: 'نواقض التيمم',
-        en: `1. If you used tayammum instead of wudu, anything that breaks wudu breaks that tayammum.
-2. If you used tayammum instead of ghusl and then broke wudu, renew wudu. If you still cannot use water, do tayammum for wudu. Repeat purification for ghusl when something new requires ghusl.
-3. Tayammum ends when you can use water again. Use water for the wash you need before your next prayer.
+        title: 'When you need to renew tayammum', arTitle: 'متى تحتاج إلى تجديد التيمم؟',
+        en: `1. If you did tayammum in place of wudu, anything that breaks wudu also breaks that tayammum.
+2. If you did tayammum in place of ghusl and then only broke wudu, you need wudu again. If you still cannot use water, do tayammum in place of wudu. A new reason for ghusl calls for purification for ghusl again.
+3. Once you can use water again, use it for the wudu or ghusl you need before your next prayer.
 
-Scholars differ on whether you can use one tayammum for more than one obligatory prayer. You can do a fresh tayammum for your next prayer. If you prayed with valid tayammum and found water afterwards, the prayer counts even if its time has yet to end.`,
+Scholars differ on whether one tayammum can cover more than one obligatory prayer. You can do a fresh tayammum for the next prayer. If you find water after finishing a prayer with valid tayammum, that prayer counts even if there is time left.`,
         ar: `1. إذا تيممت للوضوء، نقض تيممَك ما ينقض الوضوء.
 2. إذا تيممت للغسل ثم انتقض وضوؤك فتوضأ، فإن بقي عذر استعمال الماء فتيمم للوضوء. وتعيد الطهارة عن الغسل إذا حدث موجب جديد للغسل.
 3. ينتهي حكم التيمم عندما تستطيع استعمال الماء. فتوضأ أو اغتسل بحسب ما يلزمك قبل الصلاة التالية.
@@ -471,21 +466,21 @@ Scholars differ on whether you can use one tayammum for more than one obligatory
     ]
   },
   {
-    id: 'without-purification', arTitle: 'فاقد الطهورين', arDescription: 'الصلاة عند العجز عن استعمال الماء والصعيد الطيب', title: 'Without purification materials', description: 'When you can use neither water nor clean earth',
+    id: 'without-purification', arTitle: 'عندما لا تستطيع الوضوء ولا التيمم', arDescription: 'كيف تصلّي عند العجز عن استعمال الماء والصعيد الطيب', title: 'When you cannot wash or do tayammum', description: 'How to pray when neither option is possible',
     sections: [
       {
-        title: 'Who does this apply to?', arTitle: 'من هو فاقد الطهورين؟',
-        en: `This is for someone who cannot use water or any suitable material for tayammum. An example is someone in hospital who cannot wash or reach clean earth and has nobody to help them before the prayer time ends.`,
+        title: 'When this applies', arTitle: 'متى ينطبق هذا الحكم؟',
+        en: `This applies if you cannot use water and you also cannot do tayammum. For example, you might be in hospital, unable to wash or reach clean earth, with nobody available to help before the prayer time ends.`,
         ar: `هذا حكم من تعذّر عليه استعمال الماء وما يصح التيمم به. ومثاله مريض في المستشفى لا يستطيع الاغتسال أو الوضوء أو الوصول إلى صعيد طيب، ولا يجد من يساعده قبل خروج وقت الصلاة.`
       },
       {
         title: 'How to pray in this situation', arTitle: 'حكم فاقد الطهورين',
-        en: `Pray on time as best you can. Scholars differ on whether you need to repeat the prayer once you can purify yourself.
+        en: `Pray within the time as best you can. Scholars differ on whether to repeat that prayer once you can wash or do tayammum.
 
-When some of the Companions had no water before tayammum was prescribed, they prayed as they were. The report about Aishah’s necklace records that they prayed without wudu.`,
-        ar: `صلِّ في الوقت بحسب استطاعتك. واختلف العلماء في وجوب إعادة الصلاة بعد القدرة على الطهارة.
+Before tayammum was prescribed, some Companions went to look for a necklace Aishah had lost. When prayer time came and they had no water, they prayed as they were.`,
+        ar: `صلِّ في الوقت بحسب استطاعتك. واختلف العلماء في وجوب إعادة تلك الصلاة إذا قدرت على الوضوء أو التيمم.
 
-عندما لم يجد بعض الصحابة الماء قبل مشروعية التيمم، صلّوا على حالهم. وفي خبر عقد عائشة رضي الله عنها أنهم صلّوا بغير وضوء.`,
+خرج بعض الصحابة يبحثون عن عقد فقدته عائشة رضي الله عنها، وكان ذلك قبل مشروعية التيمم. فلما حضرت الصلاة ولم يجدوا الماء، صلّوا على حالهم.`,
         refs: [['Al-Bukhari 336', 'https://sunnah.com/bukhari:336'], ['Al-Baqarah 2:286', 'https://quran.com/2/286'], ['Al-Bukhari 7288', 'https://sunnah.com/bukhari:7288'],
           ['IslamQA · Praying without water or earth', 'https://islamqa.info/en/answers/5430', 'الإسلام سؤال وجواب · الصلاة بلا وضوء ولا تيمم']],
         comparisons: [{
@@ -517,8 +512,8 @@ window.SalahLessons.push(
     sections: [
       {
         title: 'Opening supplications', arTitle: 'أدعية الاستفتاح بعد تكبيرة الإحرام',
-        en: `Say one of the two supplications below quietly after the opening takbeer and before Al-Fatihah. You can use either on different occasions.`,
-        ar: `قل أحد الدعاءين الآتيين سراً بعد تكبيرة الإحرام وقبل الفاتحة. ومن السنة التنويع بين أدعية الاستفتاح.`,
+        en: `After your first ‘Allahu akbar’ and before Al-Fatihah, you can quietly say either of the two opening du‘as below. You can use a different one the next time you pray.`,
+        ar: `بعد تكبيرة الإحرام وقبل الفاتحة، يُستحب أن تقول سرّاً أحد الدعاءين الآتيين. ولك أن تنوّع بينهما في صلواتك.`,
         refs: [['Al-Bukhari 744', 'https://sunnah.com/bukhari:744'], ['Abu Dawud 775', 'https://sunnah.com/abudawud:775'], ['Al-Tirmidhi 243', 'https://sunnah.com/tirmidhi:243']]
       },
       {
@@ -536,7 +531,7 @@ window.SalahLessons.push(
       },
       {
         title: 'Before the salaam', arTitle: 'قبل السلام في آخر التشهد',
-        en: `After the final tashahhud and before the salaam, ask Allah for protection from the four things described below. You can also say the du‘a for forgiveness the Prophet ﷺ taught Abu Bakr.
+        en: `When you finish the final tashahhud, you are still sitting. Before ending the prayer with the salaam, read the du‘a asking Allah for protection from the four trials. You can also say the du‘a for forgiveness taught to Abu Bakr.
 
 The Prophet ﷺ taught Mu‘adh to ask Allah for help remembering, thanking and worshipping Him. You can say this du‘a before or after the salaam.`,
         ar: `بعد التشهد الأخير وقبل السلام، استعذ بالله من الأمور الأربعة المذكورة أدناه. ولك أن تقول أيضاً دعاء المغفرة الذي علّمه النبي ﷺ لأبي بكر رضي الله عنه.
@@ -548,14 +543,18 @@ The Prophet ﷺ taught Mu‘adh to ask Allah for help remembering, thanking and 
       },
       {
         title: 'After the salaam', arTitle: 'بعد السلام من الصلاة',
-        en: `1. Ask Allah for forgiveness three times, saying Astaghfirullah. Then say the du‘a that begins Allahumma antas-salam.
-2. Say the words of tawhid, declaring that Allah alone deserves worship, followed by the du‘a that begins Allahumma la mani‘a lima a‘tayt.
-3. Say Subhanallah 33 times, Alhamdulillah 33 times and Allahu akbar 33 times. Complete the hundred with the words of tawhid. The hadith mentions forgiveness even for sins as plentiful as the foam of the sea.
+        en: `These are recommended words of remembrance to say after you finish an obligatory prayer.
+
+1. Say ‘Astaghfirullah’ three times to ask Allah for forgiveness. Then say the du‘a that starts ‘Allahumma antas-salam’.
+2. Say the words of tawhid below, declaring that Allah alone deserves worship. You can follow them with the du‘a that starts ‘Allahumma la mani‘a lima a‘tayt’.
+3. Say ‘Subhanallah’, ‘Alhamdulillah’ and ‘Allahu akbar’ 33 times each. That makes 99. Say the words of tawhid once more to make 100. The hadith mentions forgiveness even for sins as plentiful as the foam of the sea.
 4. Recite Ayat Al-Kursi after each obligatory prayer. The hadith describes the reward of entering Paradise after death.
 5. Recite Al-Ikhlas, Al-Falaq and An-Nas.
 
 Open Morning and evening adhkar in Learn to read Ayat Al-Kursi and the three surahs.`,
-        ar: `1. قل «أستغفر الله» ثلاثاً، ثم الدعاء الذي يبدأ بـ«اللهم أنت السلام».
+        ar: `هذه أذكار يُستحب أن تُقال بعد الفراغ من الصلاة المكتوبة.
+
+1. قل «أستغفر الله» ثلاثاً، ثم الدعاء الذي يبدأ بـ«اللهم أنت السلام».
 2. قل ذكر التوحيد، ثم الدعاء الذي يبدأ بـ«اللهم لا مانع لما أعطيت».
 3. قل «سبحان الله» ٣٣ مرة، و«الحمد لله» ٣٣ مرة، و«الله أكبر» ٣٣ مرة. وأتمّ المائة بذكر التوحيد. وفي الحديث مغفرة الخطايا ولو كانت مثل زبد البحر.
 4. اقرأ آية الكرسي بعد كل صلاة مكتوبة. وفي الحديث ذكر دخول الجنة بعد الموت لمن قرأها.
@@ -569,16 +568,16 @@ Open Morning and evening adhkar in Learn to read Ayat Al-Kursi and the three sur
     ]
   },
   {
-    id: 'al-mulk', arTitle: 'سورة الملك', arDescription: 'فضلها وقراءتها قبل النوم', title: 'Surah Al-Mulk', description: 'Its virtue and recitation before sleep',
+    id: 'al-mulk', arTitle: 'سورة الملك', arDescription: 'قراءتها وفضل تلاوتها في الليل', title: 'Surah Al-Mulk', description: 'Read the surah and learn why it is recited at night',
     sections: [
       {
         title: 'The virtue of Surah Al-Mulk', arTitle: 'فضل سورة الملك',
-        en: `The Prophet ﷺ described a surah of thirty verses that interceded for a man until he was forgiven. He named Surah Al-Mulk.
+        en: `The Prophet ﷺ said that a surah of thirty verses interceded for a man until Allah forgave him. That surah was Al-Mulk.
 
-Abdullah ibn Mas‘ud described the protection associated with reciting it every night. A report from Jabir describes the Prophet ﷺ reciting Al-Mulk and As-Sajdah before sleep. You can read Al-Mulk below.`,
+Abdullah ibn Mas‘ud said that reciting Al-Mulk every night protects a person from punishment in the grave. Jabir reported that the Prophet ﷺ recited Al-Mulk and As-Sajdah before sleeping.`,
         ar: `ذكر النبي ﷺ سورةً من ثلاثين آية شفعت لرجل حتى غُفر له، وذكر أنها سورة الملك.
 
-وذكر عبد الله بن مسعود رضي الله عنه ما فيها من الحفظ لمن يقرؤها كل ليلة. وروى جابر أن النبي ﷺ كان يقرأ الملك والسجدة قبل النوم. ويمكنك قراءة سورة الملك أدناه.`,
+وذكر عبد الله بن مسعود رضي الله عنه أن قراءة سورة الملك كل ليلة تقي من عذاب القبر. وروى جابر أن النبي ﷺ كان يقرأ الملك والسجدة قبل النوم.`,
         refs: [['Abu Dawud 1400', 'https://sunnah.com/abudawud:1400'], ['Al-Tirmidhi 2891', 'https://sunnah.com/tirmidhi:2891'], ['An-Nasa’i · Ibn Mas‘ud on reciting Al-Mulk', 'https://dorar.net/h/yIkiWl5d/osoul', 'النسائي · أثر ابن مسعود في قراءة الملك'], ['Al-Tirmidhi 2892', 'https://sunnah.com/tirmidhi:2892'],
           ['Ibn ‘Uthaymin · Reciting Al-Mulk at night', 'https://old.binothaimeen.net/content/11758', 'ابن عثيمين · قراءة الملك كل ليلة']]
       },
