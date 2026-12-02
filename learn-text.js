@@ -512,8 +512,8 @@ When some of the Companions had no water before tayammum was prescribed, they pr
 
 window.SalahLessons.push(
   {
-    id: 'remembrance', arTitle: 'الأذكار من القرآن والسنة', arDescription: 'أذكار الصلاة وما بعدها وأذكار الصباح والمساء', title: 'Remembrance from the Qur’an and Sunnah',
-    description: 'Supplications during and after prayer, and morning and evening dhikr',
+    id: 'remembrance', arTitle: 'أذكار الصلاة وما بعدها', arDescription: 'أدعية تقال في الصلاة وبعد السلام', title: 'Words in and after prayer',
+    description: 'Supplications during prayer and after the salaam',
     sections: [
       {
         title: 'Opening supplications', arTitle: 'أدعية الاستفتاح بعد تكبيرة الإحرام',
@@ -552,42 +552,19 @@ The Prophet ﷺ taught Mu‘adh to ask Allah for help remembering, thanking and 
 2. Say the words of tawhid, declaring that Allah alone deserves worship, followed by the du‘a that begins Allahumma la mani‘a lima a‘tayt.
 3. Say Subhanallah 33 times, Alhamdulillah 33 times and Allahu akbar 33 times. Complete the hundred with the words of tawhid. The hadith mentions forgiveness even for sins as plentiful as the foam of the sea.
 4. Recite Ayat Al-Kursi after each obligatory prayer. The hadith describes the reward of entering Paradise after death.
-5. Recite Al-Ikhlas, Al-Falaq and An-Nas. The separate morning and evening practice below uses three recitations of each.`,
+5. Recite Al-Ikhlas, Al-Falaq and An-Nas.
+
+Open Morning and evening adhkar in Learn to read Ayat Al-Kursi and the three surahs.`,
         ar: `1. قل «أستغفر الله» ثلاثاً، ثم الدعاء الذي يبدأ بـ«اللهم أنت السلام».
 2. قل ذكر التوحيد، ثم الدعاء الذي يبدأ بـ«اللهم لا مانع لما أعطيت».
 3. قل «سبحان الله» ٣٣ مرة، و«الحمد لله» ٣٣ مرة، و«الله أكبر» ٣٣ مرة. وأتمّ المائة بذكر التوحيد. وفي الحديث مغفرة الخطايا ولو كانت مثل زبد البحر.
 4. اقرأ آية الكرسي بعد كل صلاة مكتوبة. وفي الحديث ذكر دخول الجنة بعد الموت لمن قرأها.
-5. اقرأ الإخلاص والفلق والناس. ويأتي في أذكار الصباح والمساء تكرار كل سورة ثلاثاً.`,
+5. اقرأ الإخلاص والفلق والناس.
+
+تجد نص آية الكرسي والسور الثلاث في أذكار الصباح والمساء بقسم التعلّم.`,
         refs: [['Muslim 591', 'https://sunnah.com/muslim:591'], ['Al-Bukhari 844', 'https://sunnah.com/bukhari:844'], ['Muslim 597a', 'https://sunnah.com/muslim:597a'], ['Ayat Al-Kursi 2:255', 'https://quran.com/2/255'],
           ['Dorar · Ayat Al-Kursi after obligatory prayer', 'https://dorar.net/hadith/sharh/114045', 'الدرر السنية · آية الكرسي دبر الصلاة المكتوبة'],
           ['Abu Dawud 1523', 'https://sunnah.com/abudawud:1523']]
-      },
-      {
-        title: 'Morning and evening dhikr', arTitle: 'من أذكار الصباح والمساء',
-        en: `1. Sayyid Al-Istighfar is a du‘a for forgiveness. The hadith promises Paradise to a person who says it with certainty in the morning and dies before evening, or says it at night and dies before morning.
-2. Recite Ayat Al-Kursi in the morning and evening. The report from Ubayy ibn Ka‘b describes protection from the jinn until the next morning or evening.
-3. Recite Al-Ikhlas, Al-Falaq and An-Nas three times each in the morning and evening. The Prophet ﷺ taught that they would suffice the person who recites them.
-4. Say the du‘a about entering the morning or evening and all dominion belonging to Allah. See Muslim 2723a for the full wording.
-5. Use the morning and evening wordings from Abu Dawud below. Both end by remembering the resurrection.
-6. Say the du‘a that begins Bismillah alladhi la yadurru three times in the morning and evening. The hadith mentions protection from sudden harm until the next morning or evening.
-7. Say the words of being content with Allah as your Lord, Islam as your religion and Muhammad ﷺ as your Prophet. One report gives three repetitions in the morning and evening.
-8. Say the words of reliance on Allah from Qur’an 9:129. A report from Abu Al-Darda mentions saying them seven times in the morning and evening.
-9. Say Subhanallahi wa bihamdihi one hundred times in the morning and one hundred times in the evening. The hadith describes a great reward for this on the Day of Resurrection.`,
-        ar: `1. سيد الاستغفار دعاء للمغفرة. وفي الحديث أن من قاله موقناً به في الصباح ومات قبل المساء، أو قاله في الليل ومات قبل الصباح، كان من أهل الجنة.
-2. اقرأ آية الكرسي صباحاً ومساءً. وفي حديث أُبيّ بن كعب ذكر الحفظ من الجن إلى الصباح أو المساء التالي.
-3. اقرأ الإخلاص والفلق والناس ثلاث مرات لكل سورة صباحاً ومساءً. وعلّم النبي ﷺ أنها تكفي من قرأها.
-4. قل دعاء الصباح أو المساء الذي يبدأ بذكر أن الملك لله. وانظر لفظه كاملاً في صحيح مسلم (٢٧٢٣).
-5. قل دعاء الصباح أو المساء باللفظين الآتيين من سنن أبي داود. ويختم كل منهما بذكر النشور.
-6. قل الدعاء الذي يبدأ بـ«بسم الله الذي لا يضر» ثلاث مرات صباحاً ومساءً. وفي الحديث الحفظ من فجأة البلاء إلى الصباح أو المساء التالي.
-7. قل ذكر الرضا بالله رباً وبالإسلام ديناً وبمحمد ﷺ نبياً. وجاء في رواية تكراره ثلاثاً صباحاً ومساءً.
-8. قل كلمات التوكّل على الله من سورة التوبة (١٢٩). وفي أثر عن أبي الدرداء أنها تُقال سبع مرات صباحاً ومساءً.
-9. قل «سبحان الله وبحمده» مائة مرة صباحاً ومائة مرة مساءً. وفي الحديث ذكر عظيم أجر ذلك يوم القيامة.`,
-        refs: [['Al-Bukhari 6306', 'https://sunnah.com/bukhari:6306'], ['Abu Dawud 5082', 'https://sunnah.com/abudawud:5082'], ['Muslim 2723a', 'https://sunnah.com/muslim:2723a'], ['Abu Dawud 5068', 'https://sunnah.com/abudawud:5068'], ['Abu Dawud 5088', 'https://sunnah.com/abudawud:5088'],
-          ['Al-Tirmidhi 3388', 'https://sunnah.com/tirmidhi:3388'], ['Ibn Majah 3870', 'https://sunnah.com/ibnmajah:3870'], ['Abu Dawud 5081', 'https://sunnah.com/abudawud:5081'], ['Qur’an 9:129', 'https://quran.com/9/129'], ['Muslim 2692', 'https://sunnah.com/muslim:2692'],
-          ['Dorar · Ayat Al-Kursi in the morning and evening', 'https://dorar.net/h/UA2ZPwXk', 'الدرر السنية · آية الكرسي صباحاً ومساءً'],
-          ['Ahmad 18967 · Saying “I am content” three times', 'https://dorar.net/h/UuyC8dhT/osoul', 'أحمد ١٨٩٦٧ · تكرار ذكر الرضا ثلاث مرات'],
-          ['Ibn Baz · Saying “I am content”', 'https://binbaz.org.sa/fatwas/8195/متى-يقال-رضيت-بالله-ربا-وبالاسلام-دينا-وبمحمد-رسولا', 'ابن باز · متى يقال رضيت بالله رباً؟'],
-          ['Ibn Baz · Report from Abu Al-Darda', 'https://binbaz.org.sa/fatwas/2508/دعـاء-الصبـاح-والمسـاء', 'ابن باز · أثر أبي الدرداء']]
       }
     ]
   },

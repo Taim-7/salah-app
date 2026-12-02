@@ -4,17 +4,16 @@
   const $ = id => document.getElementById(id);
   const dialog = $('remembranceDialog');
   const list = $('remembranceList');
-  const picker = $('remembrancePicker');
-  const periodButtons = [...dialog.querySelectorAll('[data-remembrance-period]')];
+  const switcher = dialog.querySelector('.remembrance-switch');
+  const periodButtons = [...switcher.querySelectorAll('[data-remembrance-period]')];
   let translate, arabic, numbers;
   let entries, request, failed = false;
   let readerPeriod = 'morning', selectedEntry;
 
   const words = (value, period) => typeof value === 'string' ? value : value[period];
-  const reference = entry => arabic ? entry.arReference : entry.reference;
-  const span = (tag, text, className) => {
+  const element = (tag, text, className) => {
     const node = document.createElement(tag);
-    node.textContent = text;
+    if (text) node.textContent = text;
     if (className) node.className = className;
     return node;
   };
@@ -26,56 +25,70 @@
     return morning ? 'morning' : 'evening';
   }
 
+  function readingPart(title, text, className, language) {
+    const part = element('div', '', className);
+    const para = element('p', text, language === 'ar' ? 'remembrance-arabic' : '');
+    para.lang = language;
+    para.dir = language === 'ar' ? 'rtl' : 'ltr';
+    if (title) part.append(element('span', translate(title), 'remembrance-label'));
+    part.append(para);
+    return part;
+  }
+
+  function renderEntry(entry) {
+    const item = element('section', '', 'remembrance-entry');
+    item.dataset.adhkar = entry.id;
+    const header = document.createElement('header');
+    header.append(element('h3', arabic ? entry.arTitle : entry.title));
+    if (entry.repeat) header.append(element('span',
+      translate('Repeat {count} times', { count:numbers.format(entry.repeat) }), 'remembrance-badge'));
+    item.append(header);
+
+    const text = element('div', '', 'remembrance-text');
+    text.append(readingPart(arabic ? '' : 'Arabic', words(entry.ar, readerPeriod), 'remembrance-original', 'ar'));
+    if (!arabic) text.append(
+      readingPart('Transliteration', words(entry.transliteration, readerPeriod), 'remembrance-reading', 'en-GB'),
+      readingPart('English translation', words(entry.en, readerPeriod), 'remembrance-meaning', 'en-GB')
+    );
+    item.append(text);
+
+    const background = arabic ? entry.arBackground : entry.background;
+    if (background) {
+      const context = element('aside', '', 'remembrance-background');
+      context.append(element('strong', translate('Background')), element('p', background));
+      item.append(context);
+    }
+    const note = arabic ? entry.arNote : entry.note;
+    if (note) item.append(element('p', note, 'remembrance-note'));
+    const footer = element('div', '', 'remembrance-footer');
+    for (const ref of [entry, entry.evidence].filter(Boolean)) {
+      const source = element('a', arabic ? ref.arReference : ref.reference);
+      source.href = ref.url;
+      source.target = '_blank';
+      source.rel = 'noopener noreferrer';
+      footer.append(source);
+    }
+    item.append(footer);
+    return item;
+  }
+
   function renderReader() {
-    for (const button of periodButtons)
+    const target = selectedEntry && entries?.find(entry => entry.id === selectedEntry);
+    if (target && target.period !== 'both') readerPeriod = target.period;
+    const general = readerPeriod === 'general';
+    $('remembranceTitle').textContent = translate(general ? 'Anytime remembrance' : 'Morning and evening adhkar');
+    switcher.hidden = general;
+    for (const button of periodButtons) {
       button.setAttribute('aria-pressed', button.dataset.remembrancePeriod === readerPeriod);
+    }
     list.scrollTop = 0;
-    picker.hidden = !entries;
     if (!entries) {
       const status = failed ? 'Could not load remembrance. Reopen Salah and try again.' : 'Loading remembrance…';
-      list.replaceChildren(span('p', translate(status)));
+      list.replaceChildren(element('p', translate(status)));
       return;
     }
-    const readings = entries.filter(entry => !entry.period || entry.period === readerPeriod);
-    picker.replaceChildren(new Option(translate('Jump to a reading'), ''),
-      ...readings.map(entry => new Option(arabic ? entry.arTitle : entry.title, entry.id)));
-    list.replaceChildren(...readings.map(entry => {
-      const item = document.createElement('section');
-      item.className = 'remembrance-entry';
-      item.dataset.adhkar = entry.id;
-      const header = document.createElement('header');
-      header.append(span('h3', arabic ? entry.arTitle : entry.title));
-      if (entry.repeat) header.append(span('span',
-        translate('Repeat {count} times', { count:numbers.format(entry.repeat) }), 'remembrance-repeat'));
-      item.append(header);
-      if (arabic) {
-        const quote = span('p', words(entry.ar, readerPeriod), 'remembrance-arabic');
-        quote.lang = 'ar';
-        quote.dir = 'rtl';
-        item.append(quote);
-      } else {
-        const reading = document.createElement('div');
-        reading.className = 'remembrance-reading';
-        reading.append(span('span', 'Transliteration', 'remembrance-label'),
-          span('p', words(entry.transliteration, readerPeriod), 'remembrance-transliteration'));
-        const meaning = document.createElement('div');
-        meaning.className = 'remembrance-meaning';
-        meaning.append(span('span', 'Meaning', 'remembrance-label'), span('p', words(entry.en, readerPeriod)));
-        item.append(reading, meaning);
-      }
-      const footer = document.createElement('div');
-      footer.className = 'remembrance-footer';
-      for (const ref of [entry, entry.evidence].filter(Boolean)) {
-        const source = span('a', reference(ref));
-        source.href = ref.url;
-        source.target = '_blank';
-        source.rel = 'noopener noreferrer';
-        footer.append(source);
-      }
-      item.append(footer);
-      if (entry.note) item.append(span('p', (arabic && entry.arNote) || entry.note, 'remembrance-note'));
-      return item;
-    }));
+    const readings = entries.filter(entry => entry.period === readerPeriod || (!general && entry.period === 'both'));
+    list.replaceChildren(...readings.map(renderEntry));
   }
 
   function revealEntry() {
@@ -83,12 +96,6 @@
     const entry = [...list.children].find(item => item.dataset.adhkar === selectedEntry);
     selectedEntry = null;
     if (!entry) return;
-    const previous = list.querySelector('.remembrance-selected');
-    if (previous) {
-      previous.classList.remove('remembrance-selected');
-      previous.removeAttribute('tabindex');
-    }
-    picker.value = entry.dataset.adhkar;
     entry.tabIndex = -1;
     entry.classList.add('remembrance-selected');
     entry.focus({ preventScroll:true });
@@ -100,8 +107,8 @@
   }
 
   function open(period, entry) {
-    readerPeriod = period;
-    selectedEntry = entry;
+    readerPeriod = period || 'morning';
+    selectedEntry = entry === 'worship-allah-alone' ? 'sovereignty' : entry;
     renderReader();
     if (!dialog.open) dialog.showModal();
     revealEntry();
@@ -136,10 +143,6 @@
     arabic = isArabic;
     numbers = new Intl.NumberFormat(locale === 'ar' ? 'ar-u-nu-arab' : locale);
     $('closeRemembrance').addEventListener('click', close);
-    picker.addEventListener('change', () => {
-      selectedEntry = picker.value;
-      revealEntry();
-    });
     for (const button of periodButtons) button.addEventListener('click', () => {
       readerPeriod = button.dataset.remembrancePeriod;
       selectedEntry = null;

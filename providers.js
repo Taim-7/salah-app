@@ -129,11 +129,12 @@
   function buildUrl(kind, key, lat, lon, zone) {
     const spec = specs[kind];
     if (!spec) throw Error('Unknown provider');
-    const qs = new URLSearchParams({ latitude: String(lat), longitude: String(lon),
+    const parameters = { latitude: String(lat), longitude: String(lon),
       method: String(spec.method), school:'0',
-      timezonestring: zone, iso8601: 'true' });
-    if (spec.shafaq) qs.set('shafaq', spec.shafaq);
-    return 'https://api.aladhan.com/v1/timings/' + key.split('-').reverse().join('-') + '?' + qs;
+      timezonestring: zone, iso8601: 'true' };
+    if (spec.shafaq) parameters.shafaq = spec.shafaq;
+    const query = Object.entries(parameters).map(([field, value]) => field + '=' + encodeURIComponent(value)).join('&');
+    return 'https://api.aladhan.com/v1/timings/' + key.split('-').reverse().join('-') + '?' + query;
   }
   function decode(kind, key, zone, json, requested = {}) {
     const spec = specs[kind];

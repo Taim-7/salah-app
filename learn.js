@@ -9,9 +9,9 @@
     { id:'purification', title:'Purification', arTitle:'الطهارة',
       topics:['wudu', 'ghusl', 'tayammum', 'without-purification'] },
     { id:'prayer', title:'Prayer and its rulings', arTitle:'الصلاة وأحكامها',
-      topics:['prayer', 'joining-prayer', 'sujood-al-sahw', 'travel', 'praying-while-ill', 'night-prayer'] },
+      topics:['prayer', 'joining-prayer', 'sujood-al-sahw', 'travel', 'praying-while-ill', 'night-prayer', 'remembrance'] },
     { id:'remembrance', title:'Remembrance and Qur’an', arTitle:'الأذكار والقرآن',
-      topics:['remembrance', 'al-mulk'] }
+      topics:['al-mulk'] }
   ];
   let activeTopic;
   let topicListScroll = 0;
@@ -154,28 +154,36 @@
     return button;
   }
 
+  function readerButton(id, title, description, isArabic) {
+    const button = element('button');
+    button.id = id;
+    button.className = 'learn-topic';
+    button.type = 'button';
+    button.setAttribute('aria-haspopup', 'dialog');
+    const arrow = element('span', isArabic ? '‹' : '›');
+    arrow.setAttribute('aria-hidden', 'true');
+    button.append(element('strong', title), element('small', description), arrow);
+    return button;
+  }
+
   function init(isArabic) {
     const directory = document.getElementById('learnTopics');
     const unlisted = new Map(window.SalahLessons.map(topic => [topic.id, topic]));
     for (const group of groups) {
       const list = element('div');
       list.className = 'learn-topics';
+      if (group.id === 'remembrance') {
+        list.append(
+          readerButton('openRemembrance', isArabic ? 'أذكار الصباح والمساء' : 'Morning and evening adhkar',
+            isArabic ? 'اختر الصباح أو المساء للقراءة' : 'Choose morning or evening to read', isArabic),
+          readerButton('openGeneralRemembrance', isArabic ? 'أذكار في أي وقت' : 'Anytime remembrance',
+            isArabic ? 'أذكار وأدعية عامة' : 'Dhikr and du‘as to say at any time', isArabic)
+        );
+      }
       for (const id of group.topics) {
         const topic = unlisted.get(id);
         if (!topic) continue;
         list.append(topicButton(topic, isArabic));
-        if (id === 'remembrance') {
-          const reader = element('button');
-          reader.id = 'openRemembrance';
-          reader.className = 'learn-topic';
-          reader.type = 'button';
-          reader.setAttribute('aria-haspopup', 'dialog');
-          const arrow = element('span', isArabic ? '‹' : '›');
-          arrow.setAttribute('aria-hidden', 'true');
-          reader.append(element('strong', isArabic ? 'أذكار الصباح والمساء' : 'Morning and evening adhkar'),
-            element('small', isArabic ? 'الأذكار ومعانيها والمصادر' : 'Read the adhkar, meanings and sources'), arrow);
-          list.append(reader);
-        }
         unlisted.delete(id);
       }
       if (!list.childElementCount) continue;

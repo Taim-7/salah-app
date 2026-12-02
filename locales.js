@@ -8,6 +8,12 @@ Choose a set of adhkar|اختر مجموعة الأذكار
 Close remembrance|إغلاق الأذكار
 Evening|المساء
 Morning|الصباح
+Morning and evening adhkar|أذكار الصباح والمساء
+Anytime remembrance|أذكار في أي وقت
+Background|السياق
+Arabic|النص العربي
+Transliteration|النطق بالحروف اللاتينية
+English translation|الترجمة الإنجليزية
 Remembrance|الأذكار
 Repeat {count} times|التكرار: {count}
 Loading remembrance…|جارٍ تحميل الأذكار…
@@ -180,7 +186,13 @@ Open the icon page in Safari to add it to your Home Screen.|افتح صفحة ا
 Other dates for worship|مواسم عبادة أخرى
 Pause 30 seconds|إيقاف مؤقت لمدة 30 ثانية
 Phone notifications|إشعارات الهاتف
-Jump to a reading|انتقل إلى ذكر
+iPhone widgets|أدوات شاشة آيفون
+Copy your location and prayer settings, then open Salah in Scriptable and choose Import Salah settings.|انسخ موقعك وإعدادات الصلاة، ثم افتح صلاح في Scriptable واختر استيراد إعدادات صلاح.
+Copy widget settings|نسخ إعدادات الأدوات
+iPhone widget settings|إعدادات أدوات شاشة آيفون
+Use my location before copying widget settings.|استخدم موقعك أولًا ثم انسخ إعدادات الأدوات.
+Copied. Open Scriptable and choose Import Salah settings.|تم النسخ. افتح Scriptable واختر استيراد إعدادات صلاح.
+Copy the selected settings and open Scriptable.|انسخ الإعدادات المحددة وافتح Scriptable.
 Prayer status notification|إشعار حالة الصلاة
 Shows the current prayer, when it ends and a countdown to the next prayer.|يعرض الصلاة الحالية ووقت انتهائها والوقت المتبقي حتى الصلاة القادمة.
 Prayer status settings|إعدادات إشعار حالة الصلاة

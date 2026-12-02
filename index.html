@@ -464,6 +464,12 @@
     <p><strong>Local relative</strong> uses annual local twilight fractions and five-minute steps at either end of the period. <strong>Last valid day</strong> carries forward the last crossing’s clock time.</p>
     <p><strong>Seasonal Tayba</strong> estimates the missing prayer using Tayba. <strong>Crossings only</strong> leaves the time blank.</p>
   </details>
+</section><section class="settings-group" id="iphoneWidgetSettings" hidden>
+  <h3>iPhone widgets</h3>
+  <p class="setting-hint">Copy your location and prayer settings, then open Salah in Scriptable and choose Import Salah settings.</p>
+  <div class="setting-action-row"><button class="secondary-button" type="button" id="copyWidgetSettings">Copy widget settings</button></div>
+  <input id="widgetSettingsText" type="text" aria-label="iPhone widget settings" readonly hidden/>
+  <p id="widgetSettingsStatus" class="form-note" role="status"></p>
 </section></div>
 <footer class="dialog-actions"><p id="settingsStatus" class="form-note" role="status"></p><button class="primary-button" id="saveSettings" type="button">Save settings</button></footer></form></section></main>
 </div>
@@ -515,7 +521,6 @@
     <button type="button" class="secondary-button" data-remembrance-period="morning" aria-pressed="true">Morning</button>
     <button type="button" class="secondary-button" data-remembrance-period="evening" aria-pressed="false">Evening</button>
   </div>
-  <select class="remembrance-picker" id="remembrancePicker" aria-label="Jump to a reading" hidden></select>
   <div class="occasion-dialog-body remembrance-list" id="remembranceList"></div>
 </dialog>
 <script src="./locales.js"></script><script src="./region.js"></script><script src="./solar.js"></script><script src="./providers.js"></script><script src="./timetable.js"></script><script src="./hijri.js"></script><script src="./audio.js"></script><script src="./compass.js"></script><script src="./alerts.js"></script><script src="./platform.js"></script>

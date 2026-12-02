@@ -2,9 +2,6 @@
   'use strict';
 
   const proof = (name, ar, en) => ({ name, ar, en });
-  const kursi = proof('Ayat Al-Kursi · Qur’an 2:255',
-    'اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ',
-    'Allah, none has the right to be worshipped except Him, the Ever-Living, the Sustainer of all. Neither drowsiness nor sleep overtakes Him. All that is in the heavens and the earth belongs to Him. Who can intercede with Him except with His permission? He knows what is before them and what is behind them. They grasp only what He wills of His knowledge. His Kursi extends over the heavens and the earth. Preserving them does not tire Him. He is the Most High, the Magnificent.');
   const tawhid = 'لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ';
   const tawhidMeaning = 'None has the right to be worshipped except Allah alone, without partner. To Him belong the dominion and all praise, and He has power over all things.';
   const glorifying = proof('Muslim 772','سُبْحَانَ رَبِّيَ الْعَظِيمِ · سُبْحَانَ رَبِّيَ الْأَعْلَى','Glory be to my Lord, the Magnificent · Glory be to my Lord, the Most High.');
@@ -118,29 +115,7 @@
         proof('Al-Bukhari 844',tawhid+'، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ',
           tawhidMeaning+' O Allah, none can hold back what You give, and none can give what You hold back. Before You, a person’s wealth and rank cannot benefit them.'),
         proof('Muslim 597a','سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَاللَّهُ أَكْبَرُ … '+tawhid,
-          'Glory be to Allah, praise belongs to Allah, and Allah is the Greatest … '+tawhidMeaning),
-        kursi
-      ],
-      [
-        proof('Al-Bukhari 6306','اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ',
-          'O Allah, You are my Lord, and none has the right to be worshipped except You. You created me and I am Your servant. I keep to Your covenant and promise as far as I can. I seek refuge in You from the evil I have done. I acknowledge Your favour to me and I acknowledge my sin. Forgive me, for none forgives sins except You.'),
-        kursi,
-        proof('Abu Dawud 5082','قُلْ هُوَ اللَّهُ أَحَدٌ وَالْمُعَوِّذَتَيْنِ حِينَ تُمْسِي وَحِينَ تُصْبِحُ ثَلَاثَ مَرَّاتٍ تَكْفِيكَ مِنْ كُلِّ شَيْءٍ',
-          'Recite Al-Ikhlas and the two protecting surahs in the evening and morning, three times. They will suffice you against everything.'),
-        proof('Muslim 2723a','أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ …',
-          'We have entered the evening and all dominion belongs to Allah. All praise belongs to Allah. None has the right to be worshipped except Allah alone, without partner …'),
-        { ...proof('Abu Dawud 5068 (morning)','اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ',
-          'O Allah, by You we enter the morning and by You we enter the evening. By You we live and by You we die. To You we will be raised.'),
-          arName:'أبو داود ٥٠٦٨ (الصباح)' },
-        { ...proof('Abu Dawud 5068 (evening)','اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ',
-          'O Allah, by You we enter the evening. By You we live and by You we die. To You we will be raised.'),
-          arName:'أبو داود ٥٠٦٨ (المساء)' },
-        proof('Abu Dawud 5088','بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ',
-          'In the name of Allah, with whose name nothing on earth or in the heavens can harm. He is the All-Hearing, the All-Knowing.'),
-        proof('Ibn Majah 3870','رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ نَبِيًّا','I am content with Allah as my Lord, Islam as my religion and Muhammad as my Prophet.'),
-        proof('Qur’an 9:129','حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ',
-          'Allah is enough for me. None has the right to be worshipped except Him. In Him I put my trust. He is the Lord of the Mighty Throne.'),
-        proof('Muslim 2692','سُبْحَانَ اللَّهِ وَبِحَمْدِهِ','Glory and praise be to Allah.')
+          'Glory be to Allah, praise belongs to Allah, and Allah is the Greatest … '+tawhidMeaning)
       ]
     ],
     'al-mulk':[

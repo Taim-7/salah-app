@@ -967,6 +967,31 @@
   });
   $('homeIconPage').hidden = !!native || isStandalone();
   $('copyIconPage').hidden = !!native || !isStandalone();
+  $('iphoneWidgetSettings').hidden = !!native;
+  $('copyWidgetSettings').addEventListener('click', async () => {
+    const response = $('widgetSettingsStatus');
+    if (!currentPlace) {
+      response.textContent = translate('Use my location before copying widget settings.');
+      return;
+    }
+    const { lat, lng, location:placeName } = currentPlace;
+    const { accent, language, method, fajrAngle, ishaAngle, activeSource, highLatRule, ishaLimit } = cfg;
+    const website = location.protocol === 'https:' ? location.origin + location.pathname : '';
+    const field = $('widgetSettingsText');
+    field.value = JSON.stringify({ kind:'salah-widget', version:1, website,
+      lat, lng, name:displayLocation(currentPlace) || placeName, accent, language, method, fajrAngle,
+      ishaAngle, activeSource, highLatRule, ishaLimit });
+    try {
+      await navigator.clipboard.writeText(field.value);
+      field.hidden = true;
+      response.textContent = translate('Copied. Open Scriptable and choose Import Salah settings.');
+    } catch {
+      field.hidden = false;
+      field.focus();
+      field.select();
+      response.textContent = translate('Copy the selected settings and open Scriptable.');
+    }
+  });
   $('homeIconHelp').hidden = !!native;
   if (native) $('iconFastingBackup').querySelector('.setting-hint').hidden = true;
   $('copyIconPage').addEventListener('click', async () => {
@@ -2610,8 +2635,9 @@
     SalahRemembrance.open(period || SalahRemembrance.periodAt(getDay(todayKey()), Date.now()), entry);
   }
   $('openRemembrance').addEventListener('click', () => openRemembrance());
+  $('openGeneralRemembrance').addEventListener('click', () => openRemembrance('general'));
   function openWidgetScreen(screen) {
-    const reader = /^remembrance(?:-(morning|evening)(?:\/([a-z0-9-]{1,40}))?)?$/.exec(screen);
+    const reader = /^remembrance(?:-(morning|evening|general)(?:\/([a-z0-9-]{1,40}))?)?$/.exec(screen);
     if (reader) {
       showScreen('learn');
       SalahLearn.close();
