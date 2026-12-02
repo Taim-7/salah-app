@@ -370,6 +370,16 @@
   </div>
 </section>
 <section aria-labelledby="settingsTitle" class="app-screen settings-screen" data-screen="settings" hidden="" id="settingsDialog"><form class="settings-sheet"><header class="dialog-heading"><div><h2 id="settingsTitle">Settings</h2></div></header><div class="dialog-scroll">
+<section class="settings-group" id="softwareUpdates" aria-labelledby="updateTitle" hidden>
+  <h3 id="updateTitle">Updates</h3>
+  <p class="update-version"><span>Installed version</span> <bdi id="installedVersion">—</bdi></p>
+  <div class="setting-action-row">
+    <button class="secondary-button" type="button" id="checkUpdates">Check for updates</button>
+    <a class="primary-button" id="downloadUpdate" target="_blank" rel="noopener noreferrer" hidden>Download update</a>
+    <button class="primary-button" type="button" id="applyWebUpdate" hidden>Update website</button>
+  </div>
+  <p class="form-note" id="updateStatus" role="status"></p>
+</section>
 <details class="settings-group settings-comparison" id="comparisonPanel">
   <summary>Compare prayer times</summary>
   <div aria-label="Choose main timetable source" class="source-picker" id="sourcePicker" role="group"></div>
@@ -524,6 +534,6 @@
   <div class="occasion-dialog-body remembrance-list" id="remembranceList"></div>
 </dialog>
 <script src="./locales.js"></script><script src="./region.js"></script><script src="./solar.js"></script><script src="./providers.js"></script><script src="./timetable.js"></script><script src="./hijri.js"></script><script src="./audio.js"></script><script src="./compass.js"></script><script src="./alerts.js"></script><script src="./platform.js"></script>
-<script src="./al-mulk.js"></script><script src="./learn-text.js"></script><script src="./learn-topics.js"></script><script src="./learn-evidence.js"></script><script src="./learn.js"></script><script src="./remembrance.js"></script><script src="./app.js"></script>
+<script src="./al-mulk.js"></script><script src="./learn-text.js"></script><script src="./learn-topics.js"></script><script src="./learn-evidence.js"></script><script src="./learn.js"></script><script src="./remembrance.js"></script><script src="./build-info.js"></script><script src="./updates.js"></script><script src="./app.js"></script>
 </body>
 </html>

@@ -9,7 +9,19 @@ Close remembrance|إغلاق الأذكار
 Evening|المساء
 Morning|الصباح
 Morning and evening adhkar|أذكار الصباح والمساء
-Anytime remembrance|أذكار في أي وقت
+Updates|التحديثات
+Installed version|الإصدار المثبّت
+Check for updates|التحقّق من التحديثات
+Download update|تنزيل التحديث
+Update website|تحديث الموقع
+Checking for updates…|جارٍ التحقّق من التحديثات…
+No update information is published yet.|لم تُنشر معلومات التحديث بعد.
+Published update information is invalid.|معلومات التحديث المنشورة غير صالحة.
+You have the latest version.|لديك أحدث إصدار.
+Version {version} is available.|الإصدار {version} متاح.
+Could not check for updates. Try again when online.|تعذّر التحقّق من التحديثات. حاول مرة أخرى عند الاتصال بالإنترنت.
+Updating the website…|جارٍ تحديث الموقع…
+The website update is not ready yet. Try again shortly.|تحديث الموقع غير جاهز بعد. حاول مرة أخرى بعد قليل.
 Background|السياق
 Arabic|النص العربي
 Transliteration|النطق بالحروف اللاتينية

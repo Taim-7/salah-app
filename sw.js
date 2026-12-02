@@ -1,6 +1,8 @@
+importScripts('./build-info.js');
+
 const BASE = new URL(self.registration.scope);
 const PREFIX = 'salah-static:' + BASE.pathname + ':';
-const CACHE_NAME = PREFIX + 'v54';
+const CACHE_NAME = PREFIX + 'build-' + SalahBuild.versionCode;
 const legacyIcons = ['ocean', 'midnight', 'sand', 'slate', 'mihrab', 'minaret', 'compass', 'mat'];
 const palettes = ['forest', 'ocean', 'midnight', 'sand', 'slate'];
 const iconDesigns = ['crescent', 'mihrab', 'minaret', 'compass', 'mat'];
@@ -11,7 +13,7 @@ const iconFiles = palettes.flatMap(palette => iconDesigns.flatMap(icon => [
 ]));
 const FILES = [
   './', './index.html', './styles.css', './locales.js', './region.js', './solar.js', './providers.js', './timetable.js',
-  './audio.js', './hijri.js', './compass.js', './alerts.js', './platform.js', './app.js',
+  './audio.js', './hijri.js', './compass.js', './alerts.js', './platform.js', './build-info.js', './updates.js', './app.js',
   './al-mulk.js', './learn-text.js', './learn-topics.js', './learn-evidence.js', './learn.js', './remembrance.js', './remembrance.json', './media/damascus.mp3',
   './manifest.webmanifest', './vendor/magvar/magvar.mjs', './vendor/magvar/utils.mjs', './vendor/magvar/WMMCOF2025.mjs',
   './install/icon.js', ...['forest', ...legacyIcons].map(name => './install/' + name + '.html'),
@@ -34,11 +36,15 @@ self.addEventListener('activate', event => {
       } catch {}
     }));
 });
+self.addEventListener('message', event => {
+  if (event.data === 'salah-version') event.ports[0]?.postMessage(SalahBuild.versionCode);
+  if (event.data === 'salah-activate') event.waitUntil(self.skipWaiting());
+});
 self.addEventListener('fetch', event => {
   const { request } = event;
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== BASE.origin || !url.pathname.startsWith(BASE.pathname) ||
-      url.pathname.startsWith(BASE.pathname + 'api/')) return;
+      url.pathname.startsWith(BASE.pathname + 'api/') || url.pathname.startsWith(BASE.pathname + 'updates/')) return;
   url.search = '';
   const asset = url.href;
   event.respondWith(caches.open(CACHE_NAME).then(async cache => {

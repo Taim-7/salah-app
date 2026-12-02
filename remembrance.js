@@ -76,7 +76,7 @@
     const target = selectedEntry && entries?.find(entry => entry.id === selectedEntry);
     if (target && target.period !== 'both') readerPeriod = target.period;
     const general = readerPeriod === 'general';
-    $('remembranceTitle').textContent = translate(general ? 'Anytime remembrance' : 'Morning and evening adhkar');
+    $('remembranceTitle').textContent = translate(general ? 'Remembrance' : 'Morning and evening adhkar');
     switcher.hidden = general;
     for (const button of periodButtons) {
       button.setAttribute('aria-pressed', button.dataset.remembrancePeriod === readerPeriod);

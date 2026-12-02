@@ -6,9 +6,13 @@ The timetable uses a 12-hour clock. The red Forbidden rows show when to avoid ge
 
 The app starts in English. You can change the language to Arabic in Settings, including place names and GPS labels. In English lessons and date details, Arabic verses and narrations appear above their English meanings. Open Scholarly views to compare rulings. Open References in Learn or Further reading in Dates for source links.
 
-In Learn, open Morning and evening adhkar and choose the time you want to read for. Open Anytime remembrance to read du‘as and dhikr without a set time. Both readers show Arabic, transliteration and English meaning in English mode. Arabic mode shows the Arabic text. Read Background where it appears for the story behind a reading. The address ending in #remembrance opens the first reader. Use #remembrance-general to open the second.
+In Learn, open Morning and evening adhkar and choose the time you want to read for. Open Remembrance to read du‘as and dhikr without a set time. Both readers show Arabic, transliteration and English meaning in English mode. Arabic mode shows the Arabic text. Read Background where it appears for the story behind a reading. The address ending in #remembrance opens the first reader. Use #remembrance-general to open the second.
 
 The `Salah-iPhone-Widgets` script is included in the website ZIP. Open it in Scriptable on iPhone. In Salah, open Settings and choose Copy widget settings, then choose Import Salah settings in Scriptable. The script can also save your current UK or Ireland location. Add a Scriptable Home Screen widget and choose this script. Use `next`, `countdown`, `timetable`, `dashboard` or `remembrance` in its Parameter field. Run the script and choose Preview widgets for sample data or Preview at saved location for your prayer times.
+
+Under Settings → Updates, you can see the version you are running and check for a newer one. On the website, choose Update website when it appears. On Android, choose Download update and open the downloaded APK to confirm the installation.
+
+To publish a release, extract the website ZIP to the root of the Taim-7/salah-app repository. Publish the files in the updates folder along with the rest of the site. Android reads updates/release.json from the main branch and downloads the signed APK listed there.
 
 The iPhone prayer widgets calculate times with Salah’s settings and the location saved in the script. The local calculation works offline. If you import the Moonsighting source, the script uses saved or requested times and displays local estimates if it cannot get them. Copy the settings again after changing location or prayer calculation settings. iOS controls when the widget refreshes.
 

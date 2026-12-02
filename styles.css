@@ -474,6 +474,8 @@ body:has(:is(.occasion-dialog, .permission-dialog)[open]) { overflow: hidden; }
 .dialog-scroll { padding: 0 clamp(13px,3.3vw,26px); }
 .settings-group { padding: 15px 0; border-top: 1px solid var(--line); }
 .settings-group h3 { margin-bottom: 9px; }
+.update-version { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; color: var(--muted); font-size: 13px; }
+.update-version bdi { color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; }
 .settings-group > p:not([class]):not([id]) { color: var(--muted); font-size: 13px; margin-bottom: 8px; }
 .settings-group .block-label:not(:first-child) { margin-top: 8px; }
 .field-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 7px; margin-top: 8px; }

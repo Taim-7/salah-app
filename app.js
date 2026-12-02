@@ -127,6 +127,7 @@
   const { t:translate, uiLocale, isArabic } = SalahLocale.start(cfg.language);
   SalahLearn.init(isArabic);
   SalahRemembrance.init(translate, isArabic, uiLocale);
+  window.SalahUpdates?.init(translate, native);
   const store = () => {
     try { localStorage.setItem('salah-config', JSON.stringify(cfg)); } catch {}
     if (nativeReady) queueMicrotask(checkPrayerReminders);
@@ -2826,7 +2827,8 @@
   window.addEventListener('offline', () => { $('offlineIndicator').hidden=false; render(); });
 
   renderQibla();
-  if (!native && 'serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('./sw.js').catch(() => {});
+  if (!native && 'serviceWorker' in navigator && location.protocol !== 'file:')
+    navigator.serviceWorker.register('./sw.js', { updateViaCache:'none' }).catch(() => {});
   render(); startTracking();
   if (!cfg.permissionSetupDone && (canUseLocation || canAskForMotion) && typeof permissionSetup.showModal === 'function') {
     $('permissionLocation').hidden = !canUseLocation;

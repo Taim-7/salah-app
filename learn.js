@@ -176,7 +176,7 @@
         list.append(
           readerButton('openRemembrance', isArabic ? 'أذكار الصباح والمساء' : 'Morning and evening adhkar',
             isArabic ? 'اختر الصباح أو المساء للقراءة' : 'Choose morning or evening to read', isArabic),
-          readerButton('openGeneralRemembrance', isArabic ? 'أذكار' : 'Remembrance',
+          readerButton('openGeneralRemembrance', isArabic ? 'الأذكار' : 'Remembrance',
             isArabic ? 'أذكار وأدعية عامة' : 'Dhikr and du‘as to say at any time', isArabic)
         );
       }
